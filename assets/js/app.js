@@ -31,6 +31,8 @@
     generatedAt: null,
     totalFetched: 0,
     loaded: false,
+    view: "directory",
+    setView: null,
   };
 
   const $ = (id) => document.getElementById(id);
@@ -385,6 +387,7 @@
 
   function toggleCap(key) {
     if (!key || !els.grid) return;
+    if (state.view === "index" && state.setView) state.setView("directory", true);
     if (state.caps.has(key)) state.caps.delete(key);
     else state.caps.add(key);
     renderGrid();
@@ -535,6 +538,64 @@
     });
   }
 
+  /* ---------- view switch (Directory / Index) ---------- */
+
+  function initViewSwitch() {
+    const tabs = document.querySelectorAll("[data-view-tab]");
+    if (!tabs.length) return;
+    const directory = $("models");
+    const index = $("all-models");
+
+    function setView(view, updateUrl) {
+      const showIndex = view === "index";
+      state.view = showIndex ? "index" : "directory";
+      tabs.forEach((tab) => {
+        const active = tab.getAttribute("data-view-tab") === state.view;
+        tab.classList.toggle("is-active", active);
+        tab.setAttribute("aria-pressed", String(active));
+      });
+      if (directory) directory.hidden = showIndex;
+      if (index) index.hidden = !showIndex;
+      if (updateUrl) {
+        try {
+          const url = new URL(window.location.href);
+          if (showIndex) url.searchParams.set("view", "index");
+          else url.searchParams.delete("view");
+          url.hash = "";
+          window.history.replaceState(
+            null,
+            "",
+            url.pathname + (url.search || "")
+          );
+        } catch {
+          /* ignore */
+        }
+      }
+    }
+
+    state.setView = setView;
+    tabs.forEach((tab) => {
+      tab.addEventListener("click", () => {
+        setView(tab.getAttribute("data-view-tab") || "directory", true);
+      });
+    });
+
+    let initial = "directory";
+    try {
+      const params = new URLSearchParams(window.location.search);
+      if (params.get("view") === "index") initial = "index";
+      if (
+        window.location.hash === "#all-models" ||
+        window.location.hash === "#index"
+      ) {
+        initial = "index";
+      }
+    } catch {
+      /* ignore */
+    }
+    setView(initial, false);
+  }
+
   /* ---------- links / load ---------- */
 
   function initLinks() {
@@ -630,6 +691,7 @@
     initLinks();
     applyQueryParam();
     bindEvents();
+    initViewSwitch();
     initAds();
     loadData();
   }

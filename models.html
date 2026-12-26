@@ -80,10 +80,14 @@
       </div>
       <h1>Free AI <span class="gradient-text">Models</span></h1>
       <p class="hero-sub">
-        Search and filter every free model by reasoning, tool calling, vision and thinking support — then copy the model ID in one click.
+        Search and filter every free model by reasoning, tool calling, vision and thinking support — or switch to the A–Z index.
       </p>
       <div class="hero-stats" id="hero-stats" aria-label="Directory summary"></div>
       <p class="hero-meta"><span id="updated-at" class="updated-at">Loading model directory…</span></p>
+      <div class="view-switch glass" role="group" aria-label="Switch models view">
+        <button class="view-tab is-active" type="button" data-view-tab="directory" aria-pressed="true" aria-controls="models">Directory</button>
+        <button class="view-tab" type="button" data-view-tab="index" aria-pressed="false" aria-controls="all-models">Index</button>
+      </div>
     </section>
 
     <div class="container">
@@ -159,7 +163,7 @@
     </section>
 
     <!-- SEO:ALL-MODELS:START -->
-    <section id="all-models" class="container info-section" aria-labelledby="all-models-title">
+    <section id="all-models" class="container info-section" aria-labelledby="all-models-title" hidden>
       <div class="section-head">
         <div>
           <span class="section-kicker">Index</span>
