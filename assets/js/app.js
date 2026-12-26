@@ -1,0 +1,632 @@
+(() => {
+  "use strict";
+
+  const CONFIG = window.SITE_CONFIG || {};
+  const CAPS = [
+    { key: "reasoning", label: "Reasoning" },
+    { key: "tool_calling", label: "Tool calling" },
+    { key: "vision", label: "Vision" },
+    { key: "thinking", label: "Thinking" },
+  ];
+
+  const ICONS = {
+    reasoning:
+      '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 0 0-4 10.5V16h8v-2.5A6 6 0 0 0 12 3Z"/><path d="M9 19h6"/><path d="M10 22h4"/></svg>',
+    tool_calling:
+      '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M7 9l3 3-3 3"/><path d="M13 15h4"/></svg>',
+    vision:
+      '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>',
+    thinking:
+      '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3Z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8L19 15Z"/></svg>',
+    copy:
+      '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A2.5 2.5 0 0 1 7.5 4H15"/></svg>',
+  };
+
+  const state = {
+    models: [],
+    query: "",
+    provider: "",
+    caps: new Set(),
+    sort: "provider",
+    generatedAt: null,
+    totalFetched: 0,
+    loaded: false,
+  };
+
+  const $ = (id) => document.getElementById(id);
+  const els = {
+    stats: $("hero-stats"),
+    updatedAt: $("updated-at"),
+    search: $("search"),
+    clearSearch: $("clear-search"),
+    provider: $("provider-filter"),
+    sort: $("sort-by"),
+    capFilters: $("capability-filters"),
+    reset: $("reset-filters"),
+    grid: $("models-grid"),
+    empty: $("empty-state"),
+    emptyTitle: $("empty-title"),
+    emptyText: $("empty-text"),
+    emptyAction: $("empty-action"),
+    resultCount: $("result-count"),
+    showcaseGrid: $("showcase-grid"),
+    showcaseEmpty: $("showcase-empty"),
+    toast: $("toast"),
+    year: $("year"),
+  };
+
+  /* ---------- helpers ---------- */
+
+  function escapeHtml(value) {
+    return String(value ?? "").replace(/[&<>"']/g, (ch) => {
+      switch (ch) {
+        case "&":
+          return "&amp;";
+        case "<":
+          return "&lt;";
+        case ">":
+          return "&gt;";
+        case '"':
+          return "&quot;";
+        default:
+          return "&#39;";
+      }
+    });
+  }
+
+  function providerHue(name) {
+    let hash = 0;
+    for (let i = 0; i < name.length; i += 1) {
+      hash = (hash * 31 + name.charCodeAt(i)) >>> 0;
+    }
+    return hash % 360;
+  }
+
+  function capCount(model) {
+    return CAPS.reduce((total, cap) => total + (model[cap.key] ? 1 : 0), 0);
+  }
+
+  function formatGeneratedAt(iso) {
+    const date = new Date(iso);
+    if (Number.isNaN(date.getTime())) return "Unknown";
+    try {
+      return new Intl.DateTimeFormat(undefined, { dateStyle: "medium" }).format(
+        date
+      );
+    } catch {
+      return date.toLocaleDateString();
+    }
+  }
+
+  function showToast(message) {
+    if (!els.toast) return;
+    els.toast.textContent = message;
+    els.toast.classList.add("is-visible");
+    window.clearTimeout(showToast.timer);
+    showToast.timer = window.setTimeout(() => {
+      els.toast.classList.remove("is-visible");
+    }, 1900);
+  }
+
+  async function copyText(text) {
+    if (navigator.clipboard && window.isSecureContext) {
+      try {
+        await navigator.clipboard.writeText(text);
+        return true;
+      } catch {
+        /* fall through to legacy copy */
+      }
+    }
+    const area = document.createElement("textarea");
+    area.value = text;
+    area.setAttribute("readonly", "");
+    area.style.position = "fixed";
+    area.style.top = "-1000px";
+    area.style.opacity = "0";
+    document.body.appendChild(area);
+    area.select();
+    let ok = false;
+    try {
+      ok = document.execCommand("copy");
+    } catch {
+      ok = false;
+    }
+    area.remove();
+    return ok;
+  }
+
+  /* ---------- rendering ---------- */
+
+  function renderCapFilters() {
+    if (!els.capFilters) return;
+    els.capFilters.innerHTML = CAPS.map(
+      (cap) =>
+        `<button class="filter-chip" type="button" data-cap="${cap.key}" aria-pressed="false">${ICONS[cap.key]}<span>${cap.label}</span></button>`
+    ).join("");
+  }
+
+  function renderLegendIcons() {
+    document.querySelectorAll(".legend-icon[data-cap]").forEach((el) => {
+      const key = el.getAttribute("data-cap");
+      if (ICONS[key]) el.innerHTML = ICONS[key];
+    });
+  }
+
+  function renderStats() {
+    if (!els.stats) return;
+    const models = state.models;
+    const providers = new Set(models.map((m) => m.provider)).size;
+    const interactive = Boolean(els.grid);
+    const parts = [
+      `<div class="stat-pill"><span class="stat-value">${models.length}</span><span class="stat-label">Models</span></div>`,
+      `<div class="stat-pill"><span class="stat-value">${providers}</span><span class="stat-label">Providers</span></div>`,
+      ...CAPS.map((cap) => {
+        const count = models.filter((m) => m[cap.key]).length;
+        const inner = `<span class="stat-dot" aria-hidden="true"></span><span class="stat-value">${count}</span><span class="stat-label">${cap.label}</span>`;
+        if (!interactive) {
+          return `<div class="stat-pill" data-cap="${cap.key}">${inner}</div>`;
+        }
+        const pressed = state.caps.has(cap.key) ? "true" : "false";
+        return `<button class="stat-pill" type="button" data-cap="${cap.key}" aria-pressed="${pressed}" title="Filter by ${cap.label}">${inner}</button>`;
+      }),
+    ];
+    els.stats.innerHTML = parts.join("");
+  }
+
+  function renderProviderOptions() {
+    if (!els.provider) return;
+    const providers = [...new Set(state.models.map((m) => m.provider))]
+      .filter(Boolean)
+      .sort((a, b) => a.localeCompare(b));
+    els.provider.innerHTML =
+      '<option value="">All providers</option>' +
+      providers
+        .map((p) => `<option value="${escapeHtml(p)}">${escapeHtml(p)}</option>`)
+        .join("");
+    if (!providers.includes(state.provider)) state.provider = "";
+    els.provider.value = state.provider;
+  }
+
+  function renderMeta() {
+    if (!els.updatedAt) return;
+    if (!state.generatedAt) {
+      const n = state.models.length;
+      els.updatedAt.textContent = `${n} free model${n === 1 ? "" : "s"} indexed`;
+      return;
+    }
+    const scanned = state.totalFetched
+      ? ` · ${state.totalFetched} models scanned`
+      : "";
+    els.updatedAt.innerHTML = `Data refreshed <time datetime="${escapeHtml(
+      state.generatedAt
+    )}">${escapeHtml(formatGeneratedAt(state.generatedAt))}</time>${escapeHtml(
+      scanned
+    )}`;
+  }
+
+  function filteredModels() {
+    const query = state.query.trim().toLowerCase();
+    const list = state.models.filter((model) => {
+      if (state.provider && model.provider !== state.provider) return false;
+      for (const cap of state.caps) {
+        if (!model[cap]) return false;
+      }
+      if (!query) return true;
+      return `${model.provider || ""} ${model.model_id || ""}`
+        .toLowerCase()
+        .includes(query);
+    });
+
+    const byProvider = (a, b) =>
+      String(a.provider || "").localeCompare(String(b.provider || "")) ||
+      String(a.model_id || "").localeCompare(String(b.model_id || ""));
+    const byModel = (a, b) =>
+      String(a.model_id || "").localeCompare(String(b.model_id || "")) ||
+      byProvider(a, b);
+
+    if (state.sort === "model") list.sort(byModel);
+    else if (state.sort === "capabilities") {
+      list.sort((a, b) => capCount(b) - capCount(a) || byProvider(a, b));
+    } else list.sort(byProvider);
+
+    return list;
+  }
+
+  function cardHtml(model, index) {
+    const provider = String(model.provider || "unknown");
+    const modelId = String(model.model_id || "");
+    const hue = providerHue(provider);
+    const initial = provider.trim().charAt(0).toUpperCase() || "?";
+    const count = capCount(model);
+    const chips = CAPS.map((cap) => {
+      const on = Boolean(model[cap.key]);
+      return `<span class="cap-chip ${on ? "is-on" : "is-off"}" data-cap="${cap.key}" title="${cap.label} ${
+        on ? "supported" : "not supported"
+      }">${ICONS[cap.key]}<span>${cap.label}</span></span>`;
+    }).join("");
+
+    return `
+      <article class="model-card glass" style="--delay:${Math.min(index, 12) * 45}ms; --hue:${hue}">
+        <div class="card-top">
+          <div class="provider">
+            <span class="provider-avatar" aria-hidden="true">${escapeHtml(initial)}</span>
+            <div class="provider-meta">
+              <span class="provider-name" title="${escapeHtml(provider)}">${escapeHtml(provider)}</span>
+              <span class="cap-count">${count}/${CAPS.length} capabilities</span>
+            </div>
+          </div>
+          <span class="model-index" aria-hidden="true">#${String(index + 1).padStart(2, "0")}</span>
+        </div>
+        <h3 class="model-name">${escapeHtml(modelId)}</h3>
+        <div class="cap-grid">${chips}</div>
+        <button class="copy-btn" type="button" data-model="${escapeHtml(modelId)}" aria-label="Copy model ID ${escapeHtml(modelId)}">${ICONS.copy}<span>Copy model ID</span></button>
+      </article>`;
+  }
+
+  function renderGrid() {
+    if (!els.grid) return;
+    const list = filteredModels();
+    const total = state.models.length;
+    const hasFilters =
+      state.query.trim() !== "" || state.provider !== "" || state.caps.size > 0;
+
+    if (els.resultCount) {
+      els.resultCount.textContent =
+        total === 0
+          ? ""
+          : list.length === total
+          ? `${total} model${total === 1 ? "" : "s"}`
+          : `${list.length} of ${total} models`;
+    }
+
+    if (els.reset) els.reset.hidden = !hasFilters;
+    if (els.clearSearch) els.clearSearch.hidden = state.query === "";
+
+    if (els.capFilters) {
+      els.capFilters.querySelectorAll(".filter-chip").forEach((btn) => {
+        const active = state.caps.has(btn.dataset.cap);
+        btn.classList.toggle("is-active", active);
+        btn.setAttribute("aria-pressed", String(active));
+      });
+    }
+    if (els.stats) {
+      els.stats.querySelectorAll("button.stat-pill[data-cap]").forEach((btn) => {
+        btn.setAttribute(
+          "aria-pressed",
+          String(state.caps.has(btn.dataset.cap))
+        );
+      });
+    }
+
+    if (list.length === 0) {
+      els.grid.innerHTML = "";
+      els.grid.hidden = true;
+      els.grid.setAttribute("aria-busy", "false");
+      if (els.empty) {
+        els.empty.hidden = false;
+        if (total === 0) {
+          els.emptyTitle.textContent = "No free models found yet";
+          els.emptyText.textContent =
+            "No models are listed yet. Please check back soon.";
+          els.emptyAction.hidden = true;
+        } else {
+          els.emptyTitle.textContent = "No models match those filters";
+          els.emptyText.textContent =
+            "Try a different search term or clear a capability filter.";
+          els.emptyAction.hidden = false;
+          els.emptyAction.textContent = "Clear filters";
+        }
+      }
+      return;
+    }
+
+    if (els.empty) els.empty.hidden = true;
+    els.grid.hidden = false;
+    els.grid.innerHTML = list.map(cardHtml).join("");
+    els.grid.setAttribute("aria-busy", "false");
+  }
+
+  function showcaseHtml(model, index) {
+    const provider = String(model.provider || "unknown");
+    const modelId = String(model.model_id || "");
+    const hue = providerHue(provider);
+    const caps = CAPS.filter((cap) => model[cap.key])
+      .map(
+        (cap) =>
+          `<span class="showcase-cap" data-cap="${cap.key}" title="${cap.label}">${ICONS[cap.key]}</span>`
+      )
+      .join("");
+
+    return `
+      <a class="showcase-card glass" href="models.html?q=${encodeURIComponent(
+        modelId
+      )}" style="--delay:${Math.min(index, 8) * 50}ms; --hue:${hue}">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2.5l2.4 7.1 7.1 2.4-7.1 2.4L12 21.5l-2.4-7.1L2.5 12l7.1-2.4L12 2.5z" fill="currentColor"/></svg></span>
+        <span class="showcase-info">
+          <span class="showcase-name" title="${escapeHtml(modelId)}">${escapeHtml(modelId)}</span>
+          <span class="showcase-meta"><span class="free-badge">Free</span></span>
+        </span>
+        <span class="showcase-caps" aria-hidden="true">${caps}</span>
+        <span class="showcase-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></span>
+      </a>`;
+  }
+
+  function renderShowcase() {
+    if (!els.showcaseGrid) return;
+    const featured = [...state.models]
+      .sort(
+        (a, b) =>
+          capCount(b) - capCount(a) ||
+          String(a.provider || "").localeCompare(String(b.provider || "")) ||
+          String(a.model_id || "").localeCompare(String(b.model_id || ""))
+      )
+      .slice(0, 6);
+
+    if (featured.length === 0) {
+      els.showcaseGrid.innerHTML = "";
+      if (els.showcaseEmpty) els.showcaseEmpty.hidden = false;
+      return;
+    }
+    if (els.showcaseEmpty) els.showcaseEmpty.hidden = true;
+    els.showcaseGrid.innerHTML = featured.map(showcaseHtml).join("");
+  }
+
+  /* ---------- filters ---------- */
+
+  function toggleCap(key) {
+    if (!key || !els.grid) return;
+    if (state.caps.has(key)) state.caps.delete(key);
+    else state.caps.add(key);
+    renderGrid();
+  }
+
+  function resetFilters() {
+    state.query = "";
+    state.provider = "";
+    state.caps.clear();
+    state.sort = "provider";
+    if (els.search) els.search.value = "";
+    if (els.provider) els.provider.value = "";
+    if (els.sort) els.sort.value = "provider";
+    renderGrid();
+  }
+
+  function applyQueryParam() {
+    if (!els.search) return;
+    try {
+      const q = new URLSearchParams(window.location.search).get("q");
+      if (q) {
+        state.query = q;
+        els.search.value = q;
+      }
+    } catch {
+      /* ignore malformed query strings */
+    }
+  }
+
+  function bindEvents() {
+    if (els.search) {
+      els.search.addEventListener("input", () => {
+        state.query = els.search.value;
+        renderGrid();
+      });
+    }
+
+    if (els.clearSearch) {
+      els.clearSearch.addEventListener("click", () => {
+        state.query = "";
+        els.search.value = "";
+        els.search.focus();
+        renderGrid();
+      });
+    }
+
+    if (els.provider) {
+      els.provider.addEventListener("change", () => {
+        state.provider = els.provider.value;
+        renderGrid();
+      });
+    }
+
+    if (els.sort) {
+      els.sort.addEventListener("change", () => {
+        state.sort = els.sort.value;
+        renderGrid();
+      });
+    }
+
+    if (els.capFilters) {
+      els.capFilters.addEventListener("click", (event) => {
+        const btn = event.target.closest(".filter-chip");
+        if (btn) toggleCap(btn.dataset.cap);
+      });
+    }
+
+    if (els.stats && els.grid) {
+      els.stats.addEventListener("click", (event) => {
+        const btn = event.target.closest("button.stat-pill[data-cap]");
+        if (btn) toggleCap(btn.dataset.cap);
+      });
+    }
+
+    if (els.reset) els.reset.addEventListener("click", resetFilters);
+
+    if (els.emptyAction) {
+      els.emptyAction.addEventListener("click", () => {
+        if (state.loaded) resetFilters();
+        else loadData();
+      });
+    }
+
+    if (els.grid) {
+      els.grid.addEventListener("click", async (event) => {
+        const btn = event.target.closest(".copy-btn");
+        if (!btn) return;
+        const modelId = btn.dataset.model || "";
+        const ok = await copyText(modelId);
+        if (!ok) {
+          showToast("Could not copy — select the model ID manually");
+          return;
+        }
+        const label = btn.querySelector("span");
+        btn.classList.add("is-copied");
+        if (label) label.textContent = "Copied!";
+        window.setTimeout(() => {
+          btn.classList.remove("is-copied");
+          if (label) label.textContent = "Copy model ID";
+        }, 1500);
+        showToast(`Copied ${modelId}`);
+      });
+    }
+  }
+
+  /* ---------- ads ---------- */
+
+  function adsEnabled() {
+    const ads = CONFIG.adsense || {};
+    return Boolean(
+      ads.enabled && /^ca-pub-\d{16}$/.test(String(ads.client || ""))
+    );
+  }
+
+  function initAds() {
+    if (!adsEnabled()) return;
+    const ads = CONFIG.adsense;
+
+    const meta = document.createElement("meta");
+    meta.name = "google-adsense-account";
+    meta.content = ads.client;
+    document.head.appendChild(meta);
+
+    const script = document.createElement("script");
+    script.async = true;
+    script.src =
+      "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=" +
+      encodeURIComponent(ads.client);
+    script.crossOrigin = "anonymous";
+    document.head.appendChild(script);
+
+    document.querySelectorAll("[data-ad-region]").forEach((region) => {
+      const key = region.getAttribute("data-ad-region");
+      const slot = String((ads.slots && ads.slots[key]) || "");
+      if (!slot || /^0+$/.test(slot)) return;
+      region.innerHTML = `
+        <div class="ad-shell glass">
+          <span class="ad-label">Advertisement</span>
+          <ins class="adsbygoogle"
+               style="display:block"
+               data-ad-client="${escapeHtml(ads.client)}"
+               data-ad-slot="${escapeHtml(slot)}"
+               data-ad-format="auto"
+               data-full-width-responsive="true"></ins>
+        </div>`;
+      region.removeAttribute("aria-hidden");
+      (window.adsbygoogle = window.adsbygoogle || []).push({});
+    });
+  }
+
+  /* ---------- links / load ---------- */
+
+  function initLinks() {
+    if (els.year) els.year.textContent = String(new Date().getFullYear());
+    const url = String(CONFIG.githubUrl || "").trim();
+    if (!url) return;
+    ["github-link", "github-link-footer"].forEach((id) => {
+      const el = document.getElementById(id);
+      if (el) {
+        el.href = url;
+        el.hidden = false;
+      }
+    });
+  }
+
+  function applyData(data) {
+    state.models = Array.isArray(data.models) ? data.models : [];
+    state.generatedAt = data.generated_at || null;
+    state.totalFetched = Number(data.total_fetched) || state.models.length;
+    state.loaded = true;
+    renderProviderOptions();
+    renderStats();
+    renderMeta();
+    renderGrid();
+    renderShowcase();
+  }
+
+  function showLoadError(error) {
+    state.loaded = false;
+    if (els.grid) {
+      els.grid.hidden = true;
+      els.grid.innerHTML = "";
+      els.grid.setAttribute("aria-busy", "false");
+    }
+    if (els.resultCount) els.resultCount.textContent = "";
+    if (els.empty) {
+      els.empty.hidden = false;
+      if (els.emptyTitle) {
+        els.emptyTitle.textContent = "Could not load the model directory";
+      }
+      if (els.emptyText) {
+        els.emptyText.textContent =
+          "The model list could not be loaded. Please refresh the page and try again.";
+      }
+      if (els.emptyAction) {
+        els.emptyAction.hidden = false;
+        els.emptyAction.textContent = "Try again";
+      }
+    }
+    if (els.updatedAt) {
+      els.updatedAt.textContent = els.grid
+        ? "Directory unavailable — retry below"
+        : "Directory unavailable — please refresh the page";
+    }
+    if (els.showcaseGrid) els.showcaseGrid.innerHTML = "";
+    if (els.showcaseEmpty) {
+      els.showcaseEmpty.hidden = false;
+      els.showcaseEmpty.textContent =
+        "The model list could not be loaded. Please refresh the page.";
+    }
+    console.error("Failed to load model data:", error);
+  }
+
+  async function loadData() {
+    if (els.grid) els.grid.setAttribute("aria-busy", "true");
+    if (els.empty) els.empty.hidden = true;
+
+    const embedded = window.MODELS_DATA;
+    const hasEmbedded = Boolean(embedded && typeof embedded === "object");
+
+    // When opened straight from disk, fetch() is blocked; use the embedded copy.
+    if (location.protocol === "file:" && hasEmbedded) {
+      applyData(embedded);
+      return;
+    }
+
+    try {
+      const response = await fetch("data/models.json", { cache: "no-store" });
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      applyData(await response.json());
+    } catch (error) {
+      if (hasEmbedded) {
+        applyData(embedded);
+        return;
+      }
+      showLoadError(error);
+    }
+  }
+
+  function init() {
+    renderCapFilters();
+    renderLegendIcons();
+    initLinks();
+    applyQueryParam();
+    bindEvents();
+    initAds();
+    loadData();
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", init);
+  } else {
+    init();
+  }
+})();

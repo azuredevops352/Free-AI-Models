@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Models — Free AI Models</title>
+  <meta name="description" content="Browse and filter every free AI model by reasoning, tool calling, vision and thinking support. Copy the model ID in one click." />
+  <meta name="theme-color" content="#05070d" />
+  <meta property="og:title" content="Models — Free AI Models" />
+  <meta property="og:description" content="Browse and filter every free AI model by reasoning, tool calling, vision and thinking support." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <!--
+    Google AdSense is loaded from assets/js/app.js only after you enable it in
+    assets/js/config.js (set enabled: true and fill in your publisher/slot IDs).
+  -->
+</head>
+<body>
+  <a class="skip-link" href="#models">Skip to models</a>
+
+  <div class="bg-aurora" aria-hidden="true">
+    <span class="blob blob-a"></span>
+    <span class="blob blob-b"></span>
+    <span class="blob blob-c"></span>
+  </div>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Free AI Models home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.4 7.1 7.1 2.4-7.1 2.4L12 21.5l-2.4-7.1L2.5 12l7.1-2.4L12 2.5z" fill="currentColor"/></svg>
+        </span>
+        <span class="brand-text">Free AI <span class="gradient-text">Models</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="models.html" class="is-active" aria-current="page">Models</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#faq">FAQ</a>
+        <a class="nav-cta" id="github-link" href="#" target="_blank" rel="noopener noreferrer" hidden>GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-head container">
+      <div class="eyebrow glass-pill">
+        <span class="pulse-dot" aria-hidden="true"></span>
+        Auto-updated free model directory
+      </div>
+      <h1>Free AI <span class="gradient-text">Models</span></h1>
+      <p class="hero-sub">
+        Search and filter every free model by reasoning, tool calling, vision and thinking support — then copy the model ID in one click.
+      </p>
+      <div class="hero-stats" id="hero-stats" aria-label="Directory summary"></div>
+      <p class="hero-meta"><span id="updated-at" class="updated-at">Loading model directory…</span></p>
+    </section>
+
+    <div class="container">
+      <div id="ad-top" class="ad-region" data-ad-region="top" aria-hidden="true"></div>
+    </div>
+
+    <section id="models" class="container models-section" aria-labelledby="models-title">
+      <div class="section-head">
+        <div>
+          <span class="section-kicker">Directory</span>
+          <h2 id="models-title">Browse free models</h2>
+          <p class="section-sub">Capability filters are requirements — select more than one to narrow the list.</p>
+        </div>
+        <div class="result-count" id="result-count" aria-live="polite"></div>
+      </div>
+
+      <div class="toolbar glass">
+        <div class="search-field">
+          <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.2-3.2"/></svg>
+          <input id="search" type="search" placeholder="Search models or providers…" autocomplete="off" spellcheck="false" aria-label="Search models or providers" />
+          <button id="clear-search" class="icon-btn" type="button" aria-label="Clear search" hidden>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+          </button>
+        </div>
+
+        <div class="toolbar-row">
+          <div class="field">
+            <label for="provider-filter">Provider</label>
+            <div class="select-wrap">
+              <select id="provider-filter">
+                <option value="">All providers</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="sort-by">Sort by</label>
+            <div class="select-wrap">
+              <select id="sort-by">
+                <option value="provider">Provider A–Z</option>
+                <option value="model">Model A–Z</option>
+                <option value="capabilities">Most capabilities</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field field-chips">
+            <span class="field-label">Must have</span>
+            <div class="filter-chips" id="capability-filters" role="group" aria-label="Filter by capability"></div>
+          </div>
+
+          <button id="reset-filters" class="btn ghost reset-btn" type="button" hidden>Reset filters</button>
+        </div>
+      </div>
+
+      <div id="models-grid" class="models-grid" aria-live="polite" aria-busy="true">
+        <div class="skeleton-card glass" aria-hidden="true"><span class="sk sk-badge"></span><span class="sk sk-title"></span><span class="sk sk-line"></span><span class="sk sk-chips"></span></div>
+        <div class="skeleton-card glass" aria-hidden="true"><span class="sk sk-badge"></span><span class="sk sk-title"></span><span class="sk sk-line"></span><span class="sk sk-chips"></span></div>
+        <div class="skeleton-card glass" aria-hidden="true"><span class="sk sk-badge"></span><span class="sk sk-title"></span><span class="sk sk-line"></span><span class="sk sk-chips"></span></div>
+        <div class="skeleton-card glass" aria-hidden="true"><span class="sk sk-badge"></span><span class="sk sk-title"></span><span class="sk sk-line"></span><span class="sk sk-chips"></span></div>
+        <div class="skeleton-card glass" aria-hidden="true"><span class="sk sk-badge"></span><span class="sk sk-title"></span><span class="sk sk-line"></span><span class="sk sk-chips"></span></div>
+        <div class="skeleton-card glass" aria-hidden="true"><span class="sk sk-badge"></span><span class="sk sk-title"></span><span class="sk sk-line"></span><span class="sk sk-chips"></span></div>
+      </div>
+
+      <div id="empty-state" class="empty-state glass" hidden>
+        <div class="empty-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.2-3.2"/></svg>
+        </div>
+        <h3 id="empty-title">No models match those filters</h3>
+        <p id="empty-text">Try a different search term or clear a capability filter.</p>
+        <button id="empty-action" class="btn primary" type="button">Clear filters</button>
+      </div>
+    </section>
+
+    <div class="container">
+      <div id="ad-mid" class="ad-region" data-ad-region="mid" aria-hidden="true"></div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a class="brand small" href="index.html" aria-label="Free AI Models home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.4 7.1 7.1 2.4-7.1 2.4L12 21.5l-2.4-7.1L2.5 12l7.1-2.4L12 2.5z" fill="currentColor"/></svg>
+          </span>
+          <span class="brand-text">Free AI <span class="gradient-text">Models</span></span>
+        </a>
+        <p class="footer-note">An independent directory of free AI models. Not affiliated with any model provider.</p>
+      </div>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="index.html">Home</a>
+        <a href="models.html">Models</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#faq">FAQ</a>
+        <a href="privacy.html">Privacy</a>
+        <a id="github-link-footer" href="#" target="_blank" rel="noopener noreferrer" hidden>GitHub</a>
+      </nav>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="year">2026</span> Free AI Models</span>
+      <span>Data is provided as-is; availability changes frequently.</span>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data/models.js"></script>
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

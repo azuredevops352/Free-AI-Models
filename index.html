@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free AI Models — Reasoning, Vision &amp; Tool Calling</title>
+  <meta name="description" content="Discover free AI models with reasoning, tool calling, vision and thinking support. Explore featured picks, then browse the full directory on the Models page." />
+  <meta name="theme-color" content="#05070d" />
+  <meta property="og:title" content="Free AI Models" />
+  <meta property="og:description" content="Discover free AI models with reasoning, tool calling, vision and thinking support." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <!--
+    Google AdSense is loaded from assets/js/app.js only after you enable it in
+    assets/js/config.js (set enabled: true and fill in your publisher/slot IDs).
+  -->
+</head>
+<body>
+  <a class="skip-link" href="#showcase">Skip to featured models</a>
+
+  <div class="bg-aurora" aria-hidden="true">
+    <span class="blob blob-a"></span>
+    <span class="blob blob-b"></span>
+    <span class="blob blob-c"></span>
+  </div>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Free AI Models home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.4 7.1 7.1 2.4-7.1 2.4L12 21.5l-2.4-7.1L2.5 12l7.1-2.4L12 2.5z" fill="currentColor"/></svg>
+        </span>
+        <span class="brand-text">Free AI <span class="gradient-text">Models</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html" class="is-active" aria-current="page">Home</a>
+        <a href="models.html">Models</a>
+        <a href="#about">About</a>
+        <a href="#faq">FAQ</a>
+        <a class="nav-cta" id="github-link" href="#" target="_blank" rel="noopener noreferrer" hidden>GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="eyebrow glass-pill">
+        <span class="pulse-dot" aria-hidden="true"></span>
+        Auto-updated free model directory
+      </div>
+      <h1>Every free AI model,<br /> <span class="gradient-text">in one glossy index.</span></h1>
+      <p class="hero-sub">
+        Discover free AI models with reasoning, tool calling, vision and thinking support — then head to the Models page to search, filter and copy model IDs.
+      </p>
+
+      <div class="hero-stats" id="hero-stats" aria-label="Directory summary"></div>
+      <p class="hero-meta"><span id="updated-at" class="updated-at">Loading model directory…</span></p>
+
+      <div class="hero-actions">
+        <a class="btn primary cta-btn" href="models.html">Check out the Models page <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
+        <a class="btn ghost" href="#showcase">See featured models</a>
+      </div>
+    </section>
+
+    <div class="container">
+      <div id="ad-top" class="ad-region" data-ad-region="top" aria-hidden="true"></div>
+    </div>
+
+    <section id="showcase" class="container showcase-section" aria-labelledby="showcase-title">
+      <div class="section-head">
+        <div>
+          <span class="section-kicker">Showcase</span>
+          <h2 id="showcase-title">Featured free models</h2>
+          <p class="section-sub">A few of the best free models available right now — every model shown here is free.</p>
+        </div>
+      </div>
+
+      <div id="showcase-grid" class="showcase-grid" aria-live="polite"></div>
+      <p id="showcase-empty" class="section-sub" hidden>No free models are listed yet. Please check back soon.</p>
+
+      <div class="home-cta glass">
+        <div>
+          <h3>Ready to explore the full list?</h3>
+          <p>Check out the Models page to browse every free model, filter by capabilities and copy model IDs in one click.</p>
+        </div>
+        <a class="btn primary cta-btn" href="models.html">Check out the Models page <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </section>
+
+    <div class="container">
+      <div id="ad-mid" class="ad-region" data-ad-region="mid" aria-hidden="true"></div>
+    </div>
+
+    <section id="about" class="container info-section" aria-labelledby="about-title">
+      <div class="section-head">
+        <div>
+          <span class="section-kicker">About</span>
+          <h2 id="about-title">What is Free AI Models?</h2>
+        </div>
+      </div>
+
+      <div class="about-grid">
+        <div class="glass panel prose">
+          <p>
+            Free AI Models is a lightweight directory of AI models that are available for free — the entries whose model ID ends in <code>:free</code>. It pulls the latest list from the model catalog and turns it into a fast, searchable page.
+          </p>
+          <p>
+            Every card shows the provider, the bare model ID, and four capability flags so you can tell at a glance which models can reason, call tools, understand images, or expose extended thinking. Copy the model ID and use it with any OpenAI-compatible client.
+          </p>
+          <p>
+            The site is fully static: the model list is refreshed automatically, and your browser renders it. That means no server, no database, and free hosting on GitHub Pages. Model availability changes often, so check the refresh date at the top of the page for the latest update.
+          </p>
+        </div>
+
+        <div class="cap-legend">
+          <div class="legend-card glass">
+            <span class="legend-icon" data-cap="reasoning" aria-hidden="true"></span>
+            <div>
+              <h3>Reasoning</h3>
+              <p>Works through multi-step problems before giving an answer.</p>
+            </div>
+          </div>
+          <div class="legend-card glass">
+            <span class="legend-icon" data-cap="tool_calling" aria-hidden="true"></span>
+            <div>
+              <h3>Tool calling</h3>
+              <p>Can invoke functions, APIs and external tools.</p>
+            </div>
+          </div>
+          <div class="legend-card glass">
+            <span class="legend-icon" data-cap="vision" aria-hidden="true"></span>
+            <div>
+              <h3>Vision</h3>
+              <p>Can read images, screenshots, charts and diagrams.</p>
+            </div>
+          </div>
+          <div class="legend-card glass">
+            <span class="legend-icon" data-cap="thinking" aria-hidden="true"></span>
+            <div>
+              <h3>Thinking</h3>
+              <p>Supports extended thinking or chain-of-thought modes.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="glass panel snippet-panel">
+        <div class="snippet-head">
+          <span class="snippet-dot" aria-hidden="true"></span>
+          Use a model ID with an OpenAI-compatible client
+        </div>
+        <pre><code>curl "$OPENAI_BASE_URL/chat/completions" \
+  -H "Authorization: Bearer $OPENAI_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "model": "glm-5.3",
+    "messages": [{"role": "user", "content": "Hello!"}]
+  }'</code></pre>
+      </div>
+    </section>
+
+    <section id="faq" class="container info-section" aria-labelledby="faq-title">
+      <div class="section-head">
+        <div>
+          <span class="section-kicker">FAQ</span>
+          <h2 id="faq-title">Questions, answered</h2>
+        </div>
+      </div>
+
+      <div class="faq-list">
+        <details class="glass faq-item" open>
+          <summary>What does “:free” mean?</summary>
+          <p>Free models are marked with a <code>:free</code> suffix on the model ID (for example <code>provider/model:free</code>). This directory keeps only those entries and displays the bare model name, such as <code>glm-5.3</code>.</p>
+        </details>
+        <details class="glass faq-item">
+          <summary>How often is the list updated?</summary>
+          <p>The model list is refreshed automatically on a schedule. The date at the top of the page shows the last successful refresh; reload the page to see the latest data.</p>
+        </details>
+        <details class="glass faq-item">
+          <summary>Why is a model missing from the list?</summary>
+          <p>The model may no longer be offered for free, the provider may have changed its availability, or the model ID may no longer end in <code>:free</code>. Check back after the next refresh.</p>
+        </details>
+        <details class="glass faq-item">
+          <summary>What do the capability flags mean?</summary>
+          <p>They are read from each model's capability metadata in the catalog. <strong>Reasoning</strong>, <strong>tool calling</strong> and <strong>vision</strong> map directly to those flags; <strong>thinking</strong> also accepts <code>supportsThinking</code> or a top-level <code>thinking</code> flag for compatibility.</p>
+        </details>
+        <details class="glass faq-item">
+          <summary>Is this site affiliated with the model providers?</summary>
+          <p>No. It is an independent, read-only directory of publicly reported model metadata. All model names and trademarks belong to their respective owners.</p>
+        </details>
+        <details class="glass faq-item">
+          <summary>Can I use these models commercially?</summary>
+          <p>Check the terms and license of each provider and model before commercial use. “Free” here only means the catalog reports the model with a <code>:free</code> suffix at the time of the last refresh.</p>
+        </details>
+      </div>
+    </section>
+
+    <div class="container">
+      <div id="ad-footer" class="ad-region" data-ad-region="footer" aria-hidden="true"></div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a class="brand small" href="index.html" aria-label="Free AI Models home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.4 7.1 7.1 2.4-7.1 2.4L12 21.5l-2.4-7.1L2.5 12l7.1-2.4L12 2.5z" fill="currentColor"/></svg>
+          </span>
+          <span class="brand-text">Free AI <span class="gradient-text">Models</span></span>
+        </a>
+        <p class="footer-note">An independent directory of free AI models. Not affiliated with any model provider.</p>
+      </div>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="index.html">Home</a>
+        <a href="models.html">Models</a>
+        <a href="#about">About</a>
+        <a href="#faq">FAQ</a>
+        <a href="privacy.html">Privacy</a>
+        <a id="github-link-footer" href="#" target="_blank" rel="noopener noreferrer" hidden>GitHub</a>
+      </nav>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="year">2026</span> Free AI Models</span>
+      <span>Data is provided as-is; availability changes frequently.</span>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data/models.js"></script>
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
