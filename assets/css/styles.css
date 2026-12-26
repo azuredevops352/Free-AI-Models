@@ -2233,48 +2233,38 @@ button.stat-pill[aria-pressed="true"] {
   transform: translateY(-1px);
 }
 
-.all-models-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
-  gap: 14px;
-  align-items: start;
+.index-directory {
+  position: relative;
+  padding: 4px 22px;
+  border-radius: var(--radius);
+  overflow: hidden;
 }
 .alpha-group {
-  position: relative;
-  overflow: hidden;
-  padding: 16px 14px 10px;
-  border-radius: 20px;
+  display: grid;
+  grid-template-columns: 78px minmax(0, 1fr);
+  gap: 18px;
+  align-items: start;
+  padding: 18px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
   scroll-margin-top: 100px;
 }
-.alpha-group::before {
-  content: attr(data-letter);
-  position: absolute;
-  top: -22px;
-  right: 8px;
-  font-size: 7rem;
-  font-weight: 800;
-  line-height: 1;
-  letter-spacing: -0.06em;
-  color: rgba(255, 255, 255, 0.035);
-  pointer-events: none;
-  user-select: none;
+.alpha-group:first-child {
+  border-top: 0;
 }
 .alpha-head {
-  position: relative;
   display: flex;
-  align-items: center;
-  gap: 10px;
-  margin-bottom: 10px;
-  padding: 0 2px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
 }
 .alpha-letter {
   display: grid;
   place-items: center;
-  width: 34px;
-  height: 34px;
+  width: 42px;
+  height: 42px;
   margin: 0;
-  border-radius: 11px;
-  font-size: 1rem;
+  border-radius: 13px;
+  font-size: 1.12rem;
   font-weight: 800;
   letter-spacing: -0.02em;
   color: #fff;
@@ -2284,15 +2274,16 @@ button.stat-pill[aria-pressed="true"] {
     0 10px 20px -12px rgba(46, 230, 246, 0.8);
 }
 .alpha-count {
-  font-size: 0.72rem;
+  font-size: 0.67rem;
   font-weight: 600;
   letter-spacing: 0.04em;
   color: var(--muted-2);
+  white-space: nowrap;
 }
 .alpha-list {
-  position: relative;
   display: grid;
-  gap: 3px;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 4px 12px;
   margin: 0;
   padding: 0;
   list-style: none;
@@ -2301,18 +2292,22 @@ button.stat-pill[aria-pressed="true"] {
   display: flex;
   align-items: center;
   gap: 10px;
-  padding: 7px 9px;
+  min-height: 34px;
+  padding: 6px 9px;
   border-radius: 10px;
+  border: 1px solid transparent;
   color: #cbd5ee;
   font-size: 0.84rem;
   font-weight: 550;
   text-decoration: none;
   overflow-wrap: anywhere;
-  transition: color 0.2s ease, background 0.2s ease, transform 0.2s ease;
+  transition: color 0.2s ease, background 0.2s ease, border-color 0.2s ease,
+    transform 0.2s ease;
 }
 .index-model:hover {
   color: #fff;
-  background: rgba(255, 255, 255, 0.07);
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(255, 255, 255, 0.08);
   transform: translateX(2px);
 }
 .index-model-name {
@@ -2381,8 +2376,30 @@ button.stat-pill[aria-pressed="true"] {
   .index-panels {
     grid-template-columns: 1fr;
   }
-  .all-models-grid {
-    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+}
+
+@media (max-width: 720px) {
+  .index-directory {
+    padding: 4px 16px;
+  }
+  .alpha-group {
+    grid-template-columns: 1fr;
+    gap: 10px;
+    padding: 16px 0;
+  }
+  .alpha-head {
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+  }
+  .alpha-letter {
+    width: 34px;
+    height: 34px;
+    border-radius: 11px;
+    font-size: 0.95rem;
+  }
+  .alpha-list {
+    grid-template-columns: 1fr;
   }
 }
 
