@@ -49,6 +49,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://freeaimodels.dpdns.org/providers/dash.anyapi.ai.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://freeaimodels.dpdns.org/providers/electronhub.html</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>

@@ -1,7 +1,8 @@
 {
-  "updated_at": "2026-12-26T18:10:47Z",
+  "updated_at": "2026-12-26T19:22:38Z",
   "providers": {
     "cline": "https://cline.bot",
+    "dash.anyapi.ai": "https://anyapi.ai",
     "electronhub": "https://electronhub.ai",
     "fastrouter": "https://fastrouter.ai",
     "naga-ac": "https://naga.ac",

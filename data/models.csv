@@ -5,6 +5,10 @@ cline,glm-5.3,True,True,False,False
 cline,glm-latest,True,True,False,False
 cline,toolcall,True,True,False,False
 combo,coding,True,True,False,True
+dash.anyapi.ai,gemma-4-26b-a4b-it,True,True,False,False
+dash.anyapi.ai,nemotron-3-nano-omni-30b-a3b-reasoning,True,True,False,False
+dash.anyapi.ai,nemotron-3-ultra-550b-a55b,True,True,False,False
+dash.anyapi.ai,nemotron-3.5-lightning,True,True,False,False
 electronhub,deepseek-v3.2,True,True,False,False
 electronhub,deepseek-v4-flash,True,True,False,True
 electronhub,deepseek-v4-flash-0731,True,True,False,True

@@ -1,11 +1,12 @@
 window.MODELS_DATA = {
-  "generated_at": "2026-12-26T18:11:16Z",
+  "generated_at": "2026-12-26T19:22:29Z",
   "source": "Free AI Models",
-  "total_fetched": 13262,
-  "count": 239,
+  "total_fetched": 13349,
+  "count": 243,
   "providers": [
     "cline",
     "combo",
+    "dash.anyapi.ai",
     "electronhub",
     "fastrouter",
     "naga-ac",
@@ -83,6 +84,50 @@ window.MODELS_DATA = {
       "thinking": true,
       "slug": "coding",
       "provider_slug": "combo"
+    },
+    {
+      "provider": "dash.anyapi.ai",
+      "model_id": "gemma-4-26b-a4b-it",
+      "reasoning": true,
+      "tool_calling": true,
+      "vision": false,
+      "thinking": false,
+      "slug": "gemma-4-26b-a4b-it",
+      "provider_slug": "dash.anyapi.ai",
+      "provider_url": "https://anyapi.ai"
+    },
+    {
+      "provider": "dash.anyapi.ai",
+      "model_id": "nemotron-3-nano-omni-30b-a3b-reasoning",
+      "reasoning": true,
+      "tool_calling": true,
+      "vision": false,
+      "thinking": false,
+      "slug": "nemotron-3-nano-omni-30b-a3b-reasoning",
+      "provider_slug": "dash.anyapi.ai",
+      "provider_url": "https://anyapi.ai"
+    },
+    {
+      "provider": "dash.anyapi.ai",
+      "model_id": "nemotron-3-ultra-550b-a55b",
+      "reasoning": true,
+      "tool_calling": true,
+      "vision": false,
+      "thinking": false,
+      "slug": "nemotron-3-ultra-550b-a55b",
+      "provider_slug": "dash.anyapi.ai",
+      "provider_url": "https://anyapi.ai"
+    },
+    {
+      "provider": "dash.anyapi.ai",
+      "model_id": "nemotron-3.5-lightning",
+      "reasoning": true,
+      "tool_calling": true,
+      "vision": false,
+      "thinking": false,
+      "slug": "nemotron-3.5-lightning",
+      "provider_slug": "dash.anyapi.ai",
+      "provider_url": "https://anyapi.ai"
     },
     {
       "provider": "electronhub",
