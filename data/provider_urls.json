@@ -1,0 +1,17 @@
+{
+  "updated_at": "2026-12-26T17:08:42Z",
+  "providers": {
+    "cline": "https://cline.bot",
+    "electronhub": "https://electronhub.ai",
+    "fastrouter": "https://fastrouter.ai",
+    "naga-ac": "https://naga.ac",
+    "numes": "https://numes.ai",
+    "openrouter": "https://openrouter.ai",
+    "sandbase": "https://sandbase.ai",
+    "tokenharbor": "https://tokenharbor.ai",
+    "tokenrouter": "https://www.tokenrouter.com",
+    "unorouter": "https://unorouter.com",
+    "wowrouter": "https://wowrouter.org",
+    "zerolimitai": "https://zerolimitai.com"
+  }
+}

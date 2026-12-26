@@ -1,7 +1,7 @@
 window.MODELS_DATA = {
-  "generated_at": "2026-12-26T16:40:48Z",
+  "generated_at": "2026-12-26T17:09:39Z",
   "source": "Free AI Models",
-  "total_fetched": 13288,
+  "total_fetched": 13256,
   "count": 240,
   "providers": [
     "cline",
@@ -27,7 +27,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "gemma-4-26b-a4b-it",
-      "provider_slug": "cline"
+      "provider_slug": "cline",
+      "provider_url": "https://cline.bot"
     },
     {
       "provider": "cline",
@@ -37,7 +38,8 @@ window.MODELS_DATA = {
       "vision": true,
       "thinking": true,
       "slug": "gemma-4-31b-it",
-      "provider_slug": "cline"
+      "provider_slug": "cline",
+      "provider_url": "https://cline.bot"
     },
     {
       "provider": "cline",
@@ -47,7 +49,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "glm-5.3",
-      "provider_slug": "cline"
+      "provider_slug": "cline",
+      "provider_url": "https://cline.bot"
     },
     {
       "provider": "cline",
@@ -57,7 +60,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "glm-latest",
-      "provider_slug": "cline"
+      "provider_slug": "cline",
+      "provider_url": "https://cline.bot"
     },
     {
       "provider": "cline",
@@ -67,7 +71,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "toolcall",
-      "provider_slug": "cline"
+      "provider_slug": "cline",
+      "provider_url": "https://cline.bot"
     },
     {
       "provider": "combo",
@@ -87,7 +92,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "deepseek-v3.2",
-      "provider_slug": "electronhub"
+      "provider_slug": "electronhub",
+      "provider_url": "https://electronhub.ai"
     },
     {
       "provider": "electronhub",
@@ -97,7 +103,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": true,
       "slug": "deepseek-v4-flash",
-      "provider_slug": "electronhub"
+      "provider_slug": "electronhub",
+      "provider_url": "https://electronhub.ai"
     },
     {
       "provider": "electronhub",
@@ -107,7 +114,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": true,
       "slug": "deepseek-v4-flash-0731",
-      "provider_slug": "electronhub"
+      "provider_slug": "electronhub",
+      "provider_url": "https://electronhub.ai"
     },
     {
       "provider": "electronhub",
@@ -117,7 +125,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "deepseek-v4.1-flash",
-      "provider_slug": "electronhub"
+      "provider_slug": "electronhub",
+      "provider_url": "https://electronhub.ai"
     },
     {
       "provider": "electronhub",
@@ -127,7 +136,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "deepseek-v4.1-flash-1017",
-      "provider_slug": "electronhub"
+      "provider_slug": "electronhub",
+      "provider_url": "https://electronhub.ai"
     },
     {
       "provider": "electronhub",
@@ -137,7 +147,8 @@ window.MODELS_DATA = {
       "vision": true,
       "thinking": false,
       "slug": "gemini-3-flash-preview",
-      "provider_slug": "electronhub"
+      "provider_slug": "electronhub",
+      "provider_url": "https://electronhub.ai"
     },
     {
       "provider": "electronhub",
@@ -147,7 +158,8 @@ window.MODELS_DATA = {
       "vision": true,
       "thinking": true,
       "slug": "gemini-3.5-flash-lite",
-      "provider_slug": "electronhub"
+      "provider_slug": "electronhub",
+      "provider_url": "https://electronhub.ai"
     },
     {
       "provider": "electronhub",
@@ -157,7 +169,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "gemma-3-27b-it",
-      "provider_slug": "electronhub"
+      "provider_slug": "electronhub",
+      "provider_url": "https://electronhub.ai"
     },
     {
       "provider": "electronhub",
@@ -167,7 +180,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "gemma-4-26b-a4b-it",
-      "provider_slug": "electronhub"
+      "provider_slug": "electronhub",
+      "provider_url": "https://electronhub.ai"
     },
     {
       "provider": "electronhub",
@@ -177,7 +191,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "gemma-4-31b-it",
-      "provider_slug": "electronhub"
+      "provider_slug": "electronhub",
+      "provider_url": "https://electronhub.ai"
     },
     {
       "provider": "electronhub",
@@ -187,7 +202,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "glm-4.7",
-      "provider_slug": "electronhub"
+      "provider_slug": "electronhub",
+      "provider_url": "https://electronhub.ai"
     },
     {
       "provider": "electronhub",
@@ -197,7 +213,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "glm-4.7-flash",
-      "provider_slug": "electronhub"
+      "provider_slug": "electronhub",
+      "provider_url": "https://electronhub.ai"
     },
     {
       "provider": "electronhub",
@@ -207,7 +224,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": true,
       "slug": "glm-5.2",
-      "provider_slug": "electronhub"
+      "provider_slug": "electronhub",
+      "provider_url": "https://electronhub.ai"
     },
     {
       "provider": "electronhub",
@@ -217,7 +235,8 @@ window.MODELS_DATA = {
       "vision": true,
       "thinking": true,
       "slug": "glm-5.3-flash",
-      "provider_slug": "electronhub"
+      "provider_slug": "electronhub",
+      "provider_url": "https://electronhub.ai"
     },
     {
       "provider": "electronhub",
@@ -227,7 +246,8 @@ window.MODELS_DATA = {
       "vision": true,
       "thinking": true,
       "slug": "gpt-5.6-luna",
-      "provider_slug": "electronhub"
+      "provider_slug": "electronhub",
+      "provider_url": "https://electronhub.ai"
     },
     {
       "provider": "electronhub",
@@ -237,7 +257,8 @@ window.MODELS_DATA = {
       "vision": true,
       "thinking": true,
       "slug": "gpt-6-luna",
-      "provider_slug": "electronhub"
+      "provider_slug": "electronhub",
+      "provider_url": "https://electronhub.ai"
     },
     {
       "provider": "electronhub",
@@ -247,7 +268,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "gpt-oss-120b",
-      "provider_slug": "electronhub"
+      "provider_slug": "electronhub",
+      "provider_url": "https://electronhub.ai"
     },
     {
       "provider": "electronhub",
@@ -257,7 +279,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "gpt-oss-20b",
-      "provider_slug": "electronhub"
+      "provider_slug": "electronhub",
+      "provider_url": "https://electronhub.ai"
     },
     {
       "provider": "electronhub",
@@ -267,7 +290,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "hermes-4-70b",
-      "provider_slug": "electronhub"
+      "provider_slug": "electronhub",
+      "provider_url": "https://electronhub.ai"
     },
     {
       "provider": "electronhub",
@@ -277,7 +301,8 @@ window.MODELS_DATA = {
       "vision": true,
       "thinking": false,
       "slug": "mimo-v2.6-flash",
-      "provider_slug": "electronhub"
+      "provider_slug": "electronhub",
+      "provider_url": "https://electronhub.ai"
     },
     {
       "provider": "electronhub",
@@ -287,7 +312,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": true,
       "slug": "minimax-m2.5",
-      "provider_slug": "electronhub"
+      "provider_slug": "electronhub",
+      "provider_url": "https://electronhub.ai"
     },
     {
       "provider": "electronhub",
@@ -297,7 +323,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": true,
       "slug": "minimax-m2.7",
-      "provider_slug": "electronhub"
+      "provider_slug": "electronhub",
+      "provider_url": "https://electronhub.ai"
     },
     {
       "provider": "electronhub",
@@ -307,7 +334,8 @@ window.MODELS_DATA = {
       "vision": true,
       "thinking": true,
       "slug": "minimax-m3.1-flash",
-      "provider_slug": "electronhub"
+      "provider_slug": "electronhub",
+      "provider_url": "https://electronhub.ai"
     },
     {
       "provider": "electronhub",
@@ -317,7 +345,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "ministral-14b-2512",
-      "provider_slug": "electronhub"
+      "provider_slug": "electronhub",
+      "provider_url": "https://electronhub.ai"
     },
     {
       "provider": "electronhub",
@@ -327,7 +356,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "ministral-3-8b-instruct",
-      "provider_slug": "electronhub"
+      "provider_slug": "electronhub",
+      "provider_url": "https://electronhub.ai"
     },
     {
       "provider": "electronhub",
@@ -337,7 +367,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "ministral-3b-2512",
-      "provider_slug": "electronhub"
+      "provider_slug": "electronhub",
+      "provider_url": "https://electronhub.ai"
     },
     {
       "provider": "electronhub",
@@ -347,7 +378,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "qwen3-30b-a3b-instruct-2507",
-      "provider_slug": "electronhub"
+      "provider_slug": "electronhub",
+      "provider_url": "https://electronhub.ai"
     },
     {
       "provider": "electronhub",
@@ -357,7 +389,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "qwen3-coder-30-a3b-instruct",
-      "provider_slug": "electronhub"
+      "provider_slug": "electronhub",
+      "provider_url": "https://electronhub.ai"
     },
     {
       "provider": "electronhub",
@@ -367,7 +400,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "qwen3.8-27b",
-      "provider_slug": "electronhub"
+      "provider_slug": "electronhub",
+      "provider_url": "https://electronhub.ai"
     },
     {
       "provider": "fastrouter",
@@ -377,7 +411,8 @@ window.MODELS_DATA = {
       "vision": true,
       "thinking": false,
       "slug": "gemma4-26b",
-      "provider_slug": "fastrouter"
+      "provider_slug": "fastrouter",
+      "provider_url": "https://fastrouter.ai"
     },
     {
       "provider": "fastrouter",
@@ -387,7 +422,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "gpt-oss-120b",
-      "provider_slug": "fastrouter"
+      "provider_slug": "fastrouter",
+      "provider_url": "https://fastrouter.ai"
     },
     {
       "provider": "fastrouter",
@@ -397,7 +433,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "gpt-oss-20b",
-      "provider_slug": "fastrouter"
+      "provider_slug": "fastrouter",
+      "provider_url": "https://fastrouter.ai"
     },
     {
       "provider": "fastrouter",
@@ -407,7 +444,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "nemotron-3-nano-30b",
-      "provider_slug": "fastrouter"
+      "provider_slug": "fastrouter",
+      "provider_url": "https://fastrouter.ai"
     },
     {
       "provider": "fastrouter",
@@ -417,7 +455,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "nemotron-3-super",
-      "provider_slug": "fastrouter"
+      "provider_slug": "fastrouter",
+      "provider_url": "https://fastrouter.ai"
     },
     {
       "provider": "fastrouter",
@@ -427,7 +466,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "sarvam-105b",
-      "provider_slug": "fastrouter"
+      "provider_slug": "fastrouter",
+      "provider_url": "https://fastrouter.ai"
     },
     {
       "provider": "naga-ac",
@@ -437,7 +477,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "flint-v1.1",
-      "provider_slug": "naga-ac"
+      "provider_slug": "naga-ac",
+      "provider_url": "https://naga.ac"
     },
     {
       "provider": "naga-ac",
@@ -447,7 +488,8 @@ window.MODELS_DATA = {
       "vision": true,
       "thinking": false,
       "slug": "gemini-3.8-flash-lite-tts",
-      "provider_slug": "naga-ac"
+      "provider_slug": "naga-ac",
+      "provider_url": "https://naga.ac"
     },
     {
       "provider": "naga-ac",
@@ -457,7 +499,8 @@ window.MODELS_DATA = {
       "vision": true,
       "thinking": false,
       "slug": "gemini-3.8-flash-tts",
-      "provider_slug": "naga-ac"
+      "provider_slug": "naga-ac",
+      "provider_url": "https://naga.ac"
     },
     {
       "provider": "naga-ac",
@@ -467,7 +510,8 @@ window.MODELS_DATA = {
       "vision": true,
       "thinking": false,
       "slug": "gemma-4-26b-a4b-it",
-      "provider_slug": "naga-ac"
+      "provider_slug": "naga-ac",
+      "provider_url": "https://naga.ac"
     },
     {
       "provider": "naga-ac",
@@ -477,7 +521,8 @@ window.MODELS_DATA = {
       "vision": true,
       "thinking": false,
       "slug": "gemma-4-31b-it",
-      "provider_slug": "naga-ac"
+      "provider_slug": "naga-ac",
+      "provider_url": "https://naga.ac"
     },
     {
       "provider": "naga-ac",
@@ -487,7 +532,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "glm-5.3",
-      "provider_slug": "naga-ac"
+      "provider_slug": "naga-ac",
+      "provider_url": "https://naga.ac"
     },
     {
       "provider": "naga-ac",
@@ -497,7 +543,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "heygen-voice-1-turbo",
-      "provider_slug": "naga-ac"
+      "provider_slug": "naga-ac",
+      "provider_url": "https://naga.ac"
     },
     {
       "provider": "naga-ac",
@@ -507,7 +554,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "intellect-4",
-      "provider_slug": "naga-ac"
+      "provider_slug": "naga-ac",
+      "provider_url": "https://naga.ac"
     },
     {
       "provider": "naga-ac",
@@ -517,7 +565,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "lfm-3-1.7b",
-      "provider_slug": "naga-ac"
+      "provider_slug": "naga-ac",
+      "provider_url": "https://naga.ac"
     },
     {
       "provider": "naga-ac",
@@ -527,7 +576,8 @@ window.MODELS_DATA = {
       "vision": true,
       "thinking": false,
       "slug": "nemotron-3-nano-omni-30b-a3b-reasoning",
-      "provider_slug": "naga-ac"
+      "provider_slug": "naga-ac",
+      "provider_url": "https://naga.ac"
     },
     {
       "provider": "naga-ac",
@@ -537,7 +587,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "nemotron-3-ultra-550b-a55b",
-      "provider_slug": "naga-ac"
+      "provider_slug": "naga-ac",
+      "provider_url": "https://naga.ac"
     },
     {
       "provider": "naga-ac",
@@ -547,7 +598,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "nemotron-3.5-embed-1b",
-      "provider_slug": "naga-ac"
+      "provider_slug": "naga-ac",
+      "provider_url": "https://naga.ac"
     },
     {
       "provider": "naga-ac",
@@ -557,7 +609,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "nemotron-3.5-embed-8b",
-      "provider_slug": "naga-ac"
+      "provider_slug": "naga-ac",
+      "provider_url": "https://naga.ac"
     },
     {
       "provider": "naga-ac",
@@ -567,7 +620,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "nemotron-3.5-lightning",
-      "provider_slug": "naga-ac"
+      "provider_slug": "naga-ac",
+      "provider_url": "https://naga.ac"
     },
     {
       "provider": "naga-ac",
@@ -577,7 +631,8 @@ window.MODELS_DATA = {
       "vision": true,
       "thinking": false,
       "slug": "nemotron-3.5-super-vl",
-      "provider_slug": "naga-ac"
+      "provider_slug": "naga-ac",
+      "provider_url": "https://naga.ac"
     },
     {
       "provider": "naga-ac",
@@ -587,7 +642,8 @@ window.MODELS_DATA = {
       "vision": true,
       "thinking": false,
       "slug": "particle-1",
-      "provider_slug": "naga-ac"
+      "provider_slug": "naga-ac",
+      "provider_url": "https://naga.ac"
     },
     {
       "provider": "naga-ac",
@@ -597,7 +653,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "s2.1-pro-free",
-      "provider_slug": "naga-ac"
+      "provider_slug": "naga-ac",
+      "provider_url": "https://naga.ac"
     },
     {
       "provider": "naga-ac",
@@ -607,7 +664,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "s3-pro",
-      "provider_slug": "naga-ac"
+      "provider_slug": "naga-ac",
+      "provider_url": "https://naga.ac"
     },
     {
       "provider": "naga-ac",
@@ -617,7 +675,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "toolcall",
-      "provider_slug": "naga-ac"
+      "provider_slug": "naga-ac",
+      "provider_url": "https://naga.ac"
     },
     {
       "provider": "naga-ac",
@@ -627,7 +686,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "toolcall-fast",
-      "provider_slug": "naga-ac"
+      "provider_slug": "naga-ac",
+      "provider_url": "https://naga.ac"
     },
     {
       "provider": "numes",
@@ -637,7 +697,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "deepseek-v4.1-flash",
-      "provider_slug": "numes"
+      "provider_slug": "numes",
+      "provider_url": "https://numes.ai"
     },
     {
       "provider": "openrouter",
@@ -647,7 +708,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "flint-latest",
-      "provider_slug": "openrouter"
+      "provider_slug": "openrouter",
+      "provider_url": "https://openrouter.ai"
     },
     {
       "provider": "openrouter",
@@ -657,7 +719,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "flint-v1.1",
-      "provider_slug": "openrouter"
+      "provider_slug": "openrouter",
+      "provider_url": "https://openrouter.ai"
     },
     {
       "provider": "openrouter",
@@ -667,7 +730,8 @@ window.MODELS_DATA = {
       "vision": true,
       "thinking": false,
       "slug": "gemma-4-26b-a4b-it",
-      "provider_slug": "openrouter"
+      "provider_slug": "openrouter",
+      "provider_url": "https://openrouter.ai"
     },
     {
       "provider": "openrouter",
@@ -677,7 +741,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "glm-5.3",
-      "provider_slug": "openrouter"
+      "provider_slug": "openrouter",
+      "provider_url": "https://openrouter.ai"
     },
     {
       "provider": "openrouter",
@@ -687,7 +752,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "glm-latest",
-      "provider_slug": "openrouter"
+      "provider_slug": "openrouter",
+      "provider_url": "https://openrouter.ai"
     },
     {
       "provider": "openrouter",
@@ -697,7 +763,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "intellect-4",
-      "provider_slug": "openrouter"
+      "provider_slug": "openrouter",
+      "provider_url": "https://openrouter.ai"
     },
     {
       "provider": "openrouter",
@@ -707,7 +774,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "lfm-3-1.7b",
-      "provider_slug": "openrouter"
+      "provider_slug": "openrouter",
+      "provider_url": "https://openrouter.ai"
     },
     {
       "provider": "openrouter",
@@ -717,7 +785,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "lingdt-decision-fast-1.0",
-      "provider_slug": "openrouter"
+      "provider_slug": "openrouter",
+      "provider_url": "https://openrouter.ai"
     },
     {
       "provider": "openrouter",
@@ -727,7 +796,8 @@ window.MODELS_DATA = {
       "vision": true,
       "thinking": false,
       "slug": "nemotron-3-nano-omni-30b-a3b-reasoning",
-      "provider_slug": "openrouter"
+      "provider_slug": "openrouter",
+      "provider_url": "https://openrouter.ai"
     },
     {
       "provider": "openrouter",
@@ -737,7 +807,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "nemotron-3-ultra-550b-a55b",
-      "provider_slug": "openrouter"
+      "provider_slug": "openrouter",
+      "provider_url": "https://openrouter.ai"
     },
     {
       "provider": "openrouter",
@@ -747,7 +818,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "nemotron-3.5-decision-8b",
-      "provider_slug": "openrouter"
+      "provider_slug": "openrouter",
+      "provider_url": "https://openrouter.ai"
     },
     {
       "provider": "openrouter",
@@ -757,7 +829,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "nemotron-3.5-lightning",
-      "provider_slug": "openrouter"
+      "provider_slug": "openrouter",
+      "provider_url": "https://openrouter.ai"
     },
     {
       "provider": "openrouter",
@@ -767,7 +840,8 @@ window.MODELS_DATA = {
       "vision": true,
       "thinking": false,
       "slug": "nemotron-3.5-super-vl",
-      "provider_slug": "openrouter"
+      "provider_slug": "openrouter",
+      "provider_url": "https://openrouter.ai"
     },
     {
       "provider": "openrouter",
@@ -777,7 +851,8 @@ window.MODELS_DATA = {
       "vision": true,
       "thinking": false,
       "slug": "particle-1",
-      "provider_slug": "openrouter"
+      "provider_slug": "openrouter",
+      "provider_url": "https://openrouter.ai"
     },
     {
       "provider": "openrouter",
@@ -787,7 +862,8 @@ window.MODELS_DATA = {
       "vision": true,
       "thinking": false,
       "slug": "pplx-decider-flash-latest",
-      "provider_slug": "openrouter"
+      "provider_slug": "openrouter",
+      "provider_url": "https://openrouter.ai"
     },
     {
       "provider": "openrouter",
@@ -797,7 +873,8 @@ window.MODELS_DATA = {
       "vision": true,
       "thinking": false,
       "slug": "pplx-decider-flash-v1.3",
-      "provider_slug": "openrouter"
+      "provider_slug": "openrouter",
+      "provider_url": "https://openrouter.ai"
     },
     {
       "provider": "openrouter",
@@ -807,7 +884,8 @@ window.MODELS_DATA = {
       "vision": true,
       "thinking": false,
       "slug": "pplx-decider-latest",
-      "provider_slug": "openrouter"
+      "provider_slug": "openrouter",
+      "provider_url": "https://openrouter.ai"
     },
     {
       "provider": "openrouter",
@@ -817,7 +895,8 @@ window.MODELS_DATA = {
       "vision": true,
       "thinking": false,
       "slug": "pplx-decider-v1.3",
-      "provider_slug": "openrouter"
+      "provider_slug": "openrouter",
+      "provider_url": "https://openrouter.ai"
     },
     {
       "provider": "openrouter",
@@ -827,7 +906,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "raven-1",
-      "provider_slug": "openrouter"
+      "provider_slug": "openrouter",
+      "provider_url": "https://openrouter.ai"
     },
     {
       "provider": "openrouter",
@@ -837,7 +917,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "span-01-lite",
-      "provider_slug": "openrouter"
+      "provider_slug": "openrouter",
+      "provider_url": "https://openrouter.ai"
     },
     {
       "provider": "openrouter",
@@ -847,7 +928,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "toolcall",
-      "provider_slug": "openrouter"
+      "provider_slug": "openrouter",
+      "provider_url": "https://openrouter.ai"
     },
     {
       "provider": "sandbase",
@@ -857,7 +939,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "deepseek-v4.1-flash",
-      "provider_slug": "sandbase"
+      "provider_slug": "sandbase",
+      "provider_url": "https://sandbase.ai"
     },
     {
       "provider": "sandbase",
@@ -867,7 +950,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "deepseek-v4.1-flash-1214",
-      "provider_slug": "sandbase"
+      "provider_slug": "sandbase",
+      "provider_url": "https://sandbase.ai"
     },
     {
       "provider": "tokenharbor",
@@ -877,7 +961,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": true,
       "slug": "deepseek-v4-flash",
-      "provider_slug": "tokenharbor"
+      "provider_slug": "tokenharbor",
+      "provider_url": "https://tokenharbor.ai"
     },
     {
       "provider": "tokenharbor",
@@ -887,7 +972,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "deepseek-v4.1-flash",
-      "provider_slug": "tokenharbor"
+      "provider_slug": "tokenharbor",
+      "provider_url": "https://tokenharbor.ai"
     },
     {
       "provider": "tokenharbor",
@@ -897,7 +983,8 @@ window.MODELS_DATA = {
       "vision": true,
       "thinking": false,
       "slug": "mimo-v2.5",
-      "provider_slug": "tokenharbor"
+      "provider_slug": "tokenharbor",
+      "provider_url": "https://tokenharbor.ai"
     },
     {
       "provider": "tokenharbor",
@@ -907,7 +994,8 @@ window.MODELS_DATA = {
       "vision": true,
       "thinking": false,
       "slug": "mimo-v2.6-flash",
-      "provider_slug": "tokenharbor"
+      "provider_slug": "tokenharbor",
+      "provider_url": "https://tokenharbor.ai"
     },
     {
       "provider": "tokenrouter",
@@ -917,7 +1005,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "nemotron-3-nano-omni-30b-a3b-reasoning",
-      "provider_slug": "tokenrouter"
+      "provider_slug": "tokenrouter",
+      "provider_url": "https://www.tokenrouter.com"
     },
     {
       "provider": "unorouter",
@@ -927,7 +1016,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "absolutereality",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -937,7 +1027,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "albedobase-xl-31",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -947,7 +1038,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "albedobase-xl-sdxl",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -957,7 +1049,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "amponyxl",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -967,7 +1060,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "anything-v5",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -977,7 +1071,8 @@ window.MODELS_DATA = {
       "vision": true,
       "thinking": true,
       "slug": "claude-haiku-5-5",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -987,7 +1082,8 @@ window.MODELS_DATA = {
       "vision": true,
       "thinking": false,
       "slug": "claude-haiku-5-5",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -997,7 +1093,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "cohere-command-a",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1007,7 +1104,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "cyberrealistic-pony",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1017,7 +1115,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "deliberate",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1027,7 +1126,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "dreamshaper",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1037,7 +1137,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "flat-2d-animerge",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1047,7 +1148,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "fustercluck",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1057,7 +1159,8 @@ window.MODELS_DATA = {
       "vision": true,
       "thinking": false,
       "slug": "gemini-3.1-flash-lite",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1067,7 +1170,8 @@ window.MODELS_DATA = {
       "vision": true,
       "thinking": true,
       "slug": "gemini-3.5-flash-lite",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1077,7 +1181,8 @@ window.MODELS_DATA = {
       "vision": true,
       "thinking": false,
       "slug": "gemini-3.6-flash",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1087,7 +1192,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "gemini-flash-lite-latest",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1097,7 +1203,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "gemma-4-26b",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1107,7 +1214,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "gemma-4-26b-a4b-it-chimerax",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1117,7 +1225,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "gemma-4-26b-a4b-it-darksoul",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1127,7 +1236,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "gemma-4-26b-a4b-it-luminous",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1137,7 +1247,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "gemma-4-26b-a4b-it-meromero",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1147,7 +1258,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "gemma-4-26b-a4b-it-moonlight",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1157,7 +1269,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "gemma-4-31b",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1167,7 +1280,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "glm-4.5-flash",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1177,7 +1291,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "glm-4.7-flash",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1187,7 +1302,8 @@ window.MODELS_DATA = {
       "vision": true,
       "thinking": true,
       "slug": "glm-5.3-flash",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1197,7 +1313,8 @@ window.MODELS_DATA = {
       "vision": true,
       "thinking": false,
       "slug": "gpt-4.1",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1207,7 +1324,8 @@ window.MODELS_DATA = {
       "vision": true,
       "thinking": false,
       "slug": "gpt-4.1-mini",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1217,7 +1335,8 @@ window.MODELS_DATA = {
       "vision": true,
       "thinking": true,
       "slug": "gpt-5.4-mini",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1227,7 +1346,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "gpt-6",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1237,7 +1357,8 @@ window.MODELS_DATA = {
       "vision": true,
       "thinking": true,
       "slug": "gpt-6-luna",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1247,7 +1368,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "gpt-oss-120b",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1257,7 +1379,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "gpt-oss-20b",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1267,7 +1390,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "gpt-oss-safeguard-20b",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1277,7 +1401,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "granite-4.0-micro",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1287,7 +1412,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "grok-4.7",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1297,7 +1423,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "icbinp-i-cant-believe-its-not-photography",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1307,7 +1434,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "index-homura-2b",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1317,7 +1445,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "index-homura-9b",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1327,7 +1456,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "index-nailong-2b",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1337,7 +1467,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "index-nailong-9b",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1347,7 +1478,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "index-translate-2b",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1357,7 +1489,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "index-translate-35b-a3b",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1367,7 +1500,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "index-translate-9b",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1377,7 +1511,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "jina-code-embeddings-0.5b",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1387,7 +1522,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "jina-code-embeddings-1.5b",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1397,7 +1533,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "juggernaut-xl",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1407,7 +1544,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "k2-horizon",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1417,7 +1555,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "laguna-xs-2.1",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1427,7 +1566,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "lfm-3-1.7b",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1437,7 +1577,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "manta-mini-1.0",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1447,7 +1588,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "minicpm5-2b",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1457,7 +1599,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "mistral-small",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1467,7 +1610,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "mistral-small-4-119b-2603",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1477,7 +1621,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "nemotron-3-nano-omni-30b-a3b-reasoning",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1487,7 +1632,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "nemotron-3.5-bolt-e4b",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1497,7 +1643,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "nemotron-3.5-lightning-30b-a3b",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1507,7 +1654,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "nemotron-3.5-super-vl",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1517,7 +1665,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "nemotron-sea-lion-v4.8-120b-a12b",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1527,7 +1676,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "nova-anime-xl",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1537,7 +1687,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "nova-furry-pony",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1547,7 +1698,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "ntr-mix-il-noob-xl",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1557,7 +1709,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "plamo-3.0-prime",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1567,7 +1720,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "plamo-3.1-prime",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1577,7 +1731,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "prefect-pony",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1587,7 +1742,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "quiet-goodnight-xl",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1597,7 +1753,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "qwen-sea-lion-v4.5-27b-it",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1607,7 +1764,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "qwen-sea-lion-v5-27b",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1617,7 +1775,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "qwen-sea-lion-v5-397b-a17b-plus-nvfp4",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1627,7 +1786,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "qwen2.5-coder-32b",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1637,7 +1797,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "qwen3.8-27b",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1647,7 +1808,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "qwen3.8-flash-next",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1657,7 +1819,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "qwen4-35b-a3b",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1667,7 +1830,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "rev-animated",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1677,7 +1841,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "riva-translate-4b-instruct-v2",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1687,7 +1852,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "sea-lion-modernbert-embedding-300m",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1697,7 +1863,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "sea-lion-modernbert-embedding-600m",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1707,7 +1874,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "sensenova-6.8-flash-lite",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1717,7 +1885,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "swamponyxl",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1727,7 +1896,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "swe-1-6-slow",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1737,7 +1907,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "tagflow-code-27b",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1747,7 +1918,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "tunix-pony",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1757,7 +1929,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "typhoon-v2.5-30b-a3b-instruct",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1767,7 +1940,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "voyage-4",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1777,7 +1951,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "voyage-4-large",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1787,7 +1962,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "voyage-4-lite",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1797,7 +1973,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "voyage-code-2",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1807,7 +1984,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "voyage-code-4",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1817,7 +1995,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "voyage-finance-2",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1827,7 +2006,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "voyage-law-2",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1837,7 +2017,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "voyage-multilingual-2",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1847,7 +2028,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "wai-cute-pony",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "unorouter",
@@ -1857,7 +2039,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "wai-nsfw-illustrious-sdxl",
-      "provider_slug": "unorouter"
+      "provider_slug": "unorouter",
+      "provider_url": "https://unorouter.com"
     },
     {
       "provider": "wowrouter",
@@ -1867,7 +2050,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "deepseek-v4-flash-0731",
-      "provider_slug": "wowrouter"
+      "provider_slug": "wowrouter",
+      "provider_url": "https://wowrouter.org"
     },
     {
       "provider": "wowrouter",
@@ -1877,7 +2061,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "deepseek-v4.1-flash",
-      "provider_slug": "wowrouter"
+      "provider_slug": "wowrouter",
+      "provider_url": "https://wowrouter.org"
     },
     {
       "provider": "wowrouter",
@@ -1887,7 +2072,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "ernie-5.5-flash-preview",
-      "provider_slug": "wowrouter"
+      "provider_slug": "wowrouter",
+      "provider_url": "https://wowrouter.org"
     },
     {
       "provider": "wowrouter",
@@ -1897,7 +2083,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "flint-latest",
-      "provider_slug": "wowrouter"
+      "provider_slug": "wowrouter",
+      "provider_url": "https://wowrouter.org"
     },
     {
       "provider": "wowrouter",
@@ -1907,7 +2094,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "flint-v1.1",
-      "provider_slug": "wowrouter"
+      "provider_slug": "wowrouter",
+      "provider_url": "https://wowrouter.org"
     },
     {
       "provider": "wowrouter",
@@ -1917,7 +2105,8 @@ window.MODELS_DATA = {
       "vision": true,
       "thinking": false,
       "slug": "gemma-3-12b-it",
-      "provider_slug": "wowrouter"
+      "provider_slug": "wowrouter",
+      "provider_url": "https://wowrouter.org"
     },
     {
       "provider": "wowrouter",
@@ -1927,7 +2116,8 @@ window.MODELS_DATA = {
       "vision": true,
       "thinking": false,
       "slug": "gemma-4-26b-a4b-it",
-      "provider_slug": "wowrouter"
+      "provider_slug": "wowrouter",
+      "provider_url": "https://wowrouter.org"
     },
     {
       "provider": "wowrouter",
@@ -1937,7 +2127,8 @@ window.MODELS_DATA = {
       "vision": true,
       "thinking": false,
       "slug": "gemma-4-31b-it",
-      "provider_slug": "wowrouter"
+      "provider_slug": "wowrouter",
+      "provider_url": "https://wowrouter.org"
     },
     {
       "provider": "wowrouter",
@@ -1947,7 +2138,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "glm-4-6v-flash",
-      "provider_slug": "wowrouter"
+      "provider_slug": "wowrouter",
+      "provider_url": "https://wowrouter.org"
     },
     {
       "provider": "wowrouter",
@@ -1957,7 +2149,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "glm-4.7-flash",
-      "provider_slug": "wowrouter"
+      "provider_slug": "wowrouter",
+      "provider_url": "https://wowrouter.org"
     },
     {
       "provider": "wowrouter",
@@ -1967,7 +2160,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "glm-5.3",
-      "provider_slug": "wowrouter"
+      "provider_slug": "wowrouter",
+      "provider_url": "https://wowrouter.org"
     },
     {
       "provider": "wowrouter",
@@ -1977,7 +2171,8 @@ window.MODELS_DATA = {
       "vision": true,
       "thinking": false,
       "slug": "glm-5.3-flash",
-      "provider_slug": "wowrouter"
+      "provider_slug": "wowrouter",
+      "provider_url": "https://wowrouter.org"
     },
     {
       "provider": "wowrouter",
@@ -1987,7 +2182,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "glm-latest",
-      "provider_slug": "wowrouter"
+      "provider_slug": "wowrouter",
+      "provider_url": "https://wowrouter.org"
     },
     {
       "provider": "wowrouter",
@@ -1997,7 +2193,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "heygen-voice-1-turbo",
-      "provider_slug": "wowrouter"
+      "provider_slug": "wowrouter",
+      "provider_url": "https://wowrouter.org"
     },
     {
       "provider": "wowrouter",
@@ -2007,7 +2204,8 @@ window.MODELS_DATA = {
       "vision": true,
       "thinking": false,
       "slug": "inkling-2-mini",
-      "provider_slug": "wowrouter"
+      "provider_slug": "wowrouter",
+      "provider_url": "https://wowrouter.org"
     },
     {
       "provider": "wowrouter",
@@ -2017,7 +2215,8 @@ window.MODELS_DATA = {
       "vision": true,
       "thinking": false,
       "slug": "inkling-2-small",
-      "provider_slug": "wowrouter"
+      "provider_slug": "wowrouter",
+      "provider_url": "https://wowrouter.org"
     },
     {
       "provider": "wowrouter",
@@ -2027,7 +2226,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "intellect-4",
-      "provider_slug": "wowrouter"
+      "provider_slug": "wowrouter",
+      "provider_url": "https://wowrouter.org"
     },
     {
       "provider": "wowrouter",
@@ -2037,7 +2237,8 @@ window.MODELS_DATA = {
       "vision": true,
       "thinking": false,
       "slug": "kimi-k3.1-pro",
-      "provider_slug": "wowrouter"
+      "provider_slug": "wowrouter",
+      "provider_url": "https://wowrouter.org"
     },
     {
       "provider": "wowrouter",
@@ -2047,7 +2248,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "laguna-xs-2-1",
-      "provider_slug": "wowrouter"
+      "provider_slug": "wowrouter",
+      "provider_url": "https://wowrouter.org"
     },
     {
       "provider": "wowrouter",
@@ -2057,7 +2259,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "lfm-3-1.7b",
-      "provider_slug": "wowrouter"
+      "provider_slug": "wowrouter",
+      "provider_url": "https://wowrouter.org"
     },
     {
       "provider": "wowrouter",
@@ -2067,7 +2270,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "lingdt-decision-fast-1.0",
-      "provider_slug": "wowrouter"
+      "provider_slug": "wowrouter",
+      "provider_url": "https://wowrouter.org"
     },
     {
       "provider": "wowrouter",
@@ -2077,7 +2281,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "minimax-m2.7",
-      "provider_slug": "wowrouter"
+      "provider_slug": "wowrouter",
+      "provider_url": "https://wowrouter.org"
     },
     {
       "provider": "wowrouter",
@@ -2087,7 +2292,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "nemotron-3-5-bolt-e4b",
-      "provider_slug": "wowrouter"
+      "provider_slug": "wowrouter",
+      "provider_url": "https://wowrouter.org"
     },
     {
       "provider": "wowrouter",
@@ -2097,7 +2303,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "nemotron-3-5-lightning-30b-a3b",
-      "provider_slug": "wowrouter"
+      "provider_slug": "wowrouter",
+      "provider_url": "https://wowrouter.org"
     },
     {
       "provider": "wowrouter",
@@ -2107,7 +2314,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "nemotron-3-5-lightning-30b-a3b-uncensored",
-      "provider_slug": "wowrouter"
+      "provider_slug": "wowrouter",
+      "provider_url": "https://wowrouter.org"
     },
     {
       "provider": "wowrouter",
@@ -2117,7 +2325,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "nemotron-3-5-super-vl-120b-a12b",
-      "provider_slug": "wowrouter"
+      "provider_slug": "wowrouter",
+      "provider_url": "https://wowrouter.org"
     },
     {
       "provider": "wowrouter",
@@ -2127,7 +2336,8 @@ window.MODELS_DATA = {
       "vision": true,
       "thinking": false,
       "slug": "nemotron-3-nano-omni-30b-a3b-reasoning",
-      "provider_slug": "wowrouter"
+      "provider_slug": "wowrouter",
+      "provider_url": "https://wowrouter.org"
     },
     {
       "provider": "wowrouter",
@@ -2137,7 +2347,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "nemotron-3-ultra-550b-a55b",
-      "provider_slug": "wowrouter"
+      "provider_slug": "wowrouter",
+      "provider_url": "https://wowrouter.org"
     },
     {
       "provider": "wowrouter",
@@ -2147,7 +2358,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "nemotron-3-ultra-550b-a55b-uncensored",
-      "provider_slug": "wowrouter"
+      "provider_slug": "wowrouter",
+      "provider_url": "https://wowrouter.org"
     },
     {
       "provider": "wowrouter",
@@ -2157,7 +2369,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "nemotron-3.5-decision-8b",
-      "provider_slug": "wowrouter"
+      "provider_slug": "wowrouter",
+      "provider_url": "https://wowrouter.org"
     },
     {
       "provider": "wowrouter",
@@ -2167,7 +2380,8 @@ window.MODELS_DATA = {
       "vision": true,
       "thinking": false,
       "slug": "nemotron-3.5-embed-1b",
-      "provider_slug": "wowrouter"
+      "provider_slug": "wowrouter",
+      "provider_url": "https://wowrouter.org"
     },
     {
       "provider": "wowrouter",
@@ -2177,7 +2391,8 @@ window.MODELS_DATA = {
       "vision": true,
       "thinking": false,
       "slug": "nemotron-3.5-embed-8b",
-      "provider_slug": "wowrouter"
+      "provider_slug": "wowrouter",
+      "provider_url": "https://wowrouter.org"
     },
     {
       "provider": "wowrouter",
@@ -2187,7 +2402,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "nemotron-3.5-lightning",
-      "provider_slug": "wowrouter"
+      "provider_slug": "wowrouter",
+      "provider_url": "https://wowrouter.org"
     },
     {
       "provider": "wowrouter",
@@ -2197,7 +2413,8 @@ window.MODELS_DATA = {
       "vision": true,
       "thinking": false,
       "slug": "nemotron-3.5-super-vl",
-      "provider_slug": "wowrouter"
+      "provider_slug": "wowrouter",
+      "provider_url": "https://wowrouter.org"
     },
     {
       "provider": "wowrouter",
@@ -2207,7 +2424,8 @@ window.MODELS_DATA = {
       "vision": true,
       "thinking": false,
       "slug": "particle-1",
-      "provider_slug": "wowrouter"
+      "provider_slug": "wowrouter",
+      "provider_url": "https://wowrouter.org"
     },
     {
       "provider": "wowrouter",
@@ -2217,7 +2435,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "particle-1-uncensored",
-      "provider_slug": "wowrouter"
+      "provider_slug": "wowrouter",
+      "provider_url": "https://wowrouter.org"
     },
     {
       "provider": "wowrouter",
@@ -2227,7 +2446,8 @@ window.MODELS_DATA = {
       "vision": true,
       "thinking": false,
       "slug": "pplx-decider-flash-latest",
-      "provider_slug": "wowrouter"
+      "provider_slug": "wowrouter",
+      "provider_url": "https://wowrouter.org"
     },
     {
       "provider": "wowrouter",
@@ -2237,7 +2457,8 @@ window.MODELS_DATA = {
       "vision": true,
       "thinking": false,
       "slug": "pplx-decider-flash-v1.3",
-      "provider_slug": "wowrouter"
+      "provider_slug": "wowrouter",
+      "provider_url": "https://wowrouter.org"
     },
     {
       "provider": "wowrouter",
@@ -2247,7 +2468,8 @@ window.MODELS_DATA = {
       "vision": true,
       "thinking": false,
       "slug": "pplx-decider-latest",
-      "provider_slug": "wowrouter"
+      "provider_slug": "wowrouter",
+      "provider_url": "https://wowrouter.org"
     },
     {
       "provider": "wowrouter",
@@ -2257,7 +2479,8 @@ window.MODELS_DATA = {
       "vision": true,
       "thinking": false,
       "slug": "pplx-decider-v1.3",
-      "provider_slug": "wowrouter"
+      "provider_slug": "wowrouter",
+      "provider_url": "https://wowrouter.org"
     },
     {
       "provider": "wowrouter",
@@ -2267,7 +2490,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "raven-1",
-      "provider_slug": "wowrouter"
+      "provider_slug": "wowrouter",
+      "provider_url": "https://wowrouter.org"
     },
     {
       "provider": "wowrouter",
@@ -2277,7 +2501,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "recursive-flint-latest",
-      "provider_slug": "wowrouter"
+      "provider_slug": "wowrouter",
+      "provider_url": "https://wowrouter.org"
     },
     {
       "provider": "wowrouter",
@@ -2287,7 +2512,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "s2.1-pro-free",
-      "provider_slug": "wowrouter"
+      "provider_slug": "wowrouter",
+      "provider_url": "https://wowrouter.org"
     },
     {
       "provider": "wowrouter",
@@ -2297,7 +2523,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "s3-pro",
-      "provider_slug": "wowrouter"
+      "provider_slug": "wowrouter",
+      "provider_url": "https://wowrouter.org"
     },
     {
       "provider": "wowrouter",
@@ -2307,7 +2534,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "solar-mini4",
-      "provider_slug": "wowrouter"
+      "provider_slug": "wowrouter",
+      "provider_url": "https://wowrouter.org"
     },
     {
       "provider": "wowrouter",
@@ -2317,7 +2545,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "span-01-lite",
-      "provider_slug": "wowrouter"
+      "provider_slug": "wowrouter",
+      "provider_url": "https://wowrouter.org"
     },
     {
       "provider": "wowrouter",
@@ -2327,7 +2556,8 @@ window.MODELS_DATA = {
       "vision": true,
       "thinking": false,
       "slug": "step-5",
-      "provider_slug": "wowrouter"
+      "provider_slug": "wowrouter",
+      "provider_url": "https://wowrouter.org"
     },
     {
       "provider": "wowrouter",
@@ -2337,7 +2567,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "toolcall",
-      "provider_slug": "wowrouter"
+      "provider_slug": "wowrouter",
+      "provider_url": "https://wowrouter.org"
     },
     {
       "provider": "wowrouter",
@@ -2347,7 +2578,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "transcribe-2-pro",
-      "provider_slug": "wowrouter"
+      "provider_slug": "wowrouter",
+      "provider_url": "https://wowrouter.org"
     },
     {
       "provider": "zerolimitai",
@@ -2357,7 +2589,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "ernie-5.5-flash-preview",
-      "provider_slug": "zerolimitai"
+      "provider_slug": "zerolimitai",
+      "provider_url": "https://zerolimitai.com"
     },
     {
       "provider": "zerolimitai",
@@ -2367,7 +2600,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "flint-latest",
-      "provider_slug": "zerolimitai"
+      "provider_slug": "zerolimitai",
+      "provider_url": "https://zerolimitai.com"
     },
     {
       "provider": "zerolimitai",
@@ -2377,7 +2611,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "flint-v1.1",
-      "provider_slug": "zerolimitai"
+      "provider_slug": "zerolimitai",
+      "provider_url": "https://zerolimitai.com"
     },
     {
       "provider": "zerolimitai",
@@ -2387,7 +2622,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "gemma-4-26b-a4b-it",
-      "provider_slug": "zerolimitai"
+      "provider_slug": "zerolimitai",
+      "provider_url": "https://zerolimitai.com"
     },
     {
       "provider": "zerolimitai",
@@ -2397,7 +2633,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "gemma-4-31b-it",
-      "provider_slug": "zerolimitai"
+      "provider_slug": "zerolimitai",
+      "provider_url": "https://zerolimitai.com"
     },
     {
       "provider": "zerolimitai",
@@ -2407,7 +2644,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "particle-1",
-      "provider_slug": "zerolimitai"
+      "provider_slug": "zerolimitai",
+      "provider_url": "https://zerolimitai.com"
     },
     {
       "provider": "zerolimitai",
@@ -2417,7 +2655,8 @@ window.MODELS_DATA = {
       "vision": false,
       "thinking": false,
       "slug": "toolcall",
-      "provider_slug": "zerolimitai"
+      "provider_slug": "zerolimitai",
+      "provider_url": "https://zerolimitai.com"
     }
   ]
 };
