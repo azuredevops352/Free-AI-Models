@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# After publishing, add your sitemap URL here if you create one, e.g.:
-# Sitemap: https://<username>.github.io/<repo>/sitemap.xml
+Sitemap: https://freeaimodels.dpdns.org/sitemap.xml

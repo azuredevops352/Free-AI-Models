@@ -82,6 +82,18 @@
     return hash % 360;
   }
 
+  function modelSlug(model) {
+    if (model && model.slug) return String(model.slug);
+    return String((model && model.model_id) || "")
+      .toLowerCase()
+      .replace(/[^a-z0-9.-]+/g, "-")
+      .replace(/^[-.]+|[-.]+$/g, "");
+  }
+
+  function modelUrl(model) {
+    return `models/${encodeURIComponent(modelSlug(model))}.html`;
+  }
+
   function capCount(model) {
     return CAPS.reduce((total, cap) => total + (model[cap.key] ? 1 : 0), 0);
   }
@@ -257,7 +269,7 @@
           </div>
           <span class="model-index" aria-hidden="true">#${String(index + 1).padStart(2, "0")}</span>
         </div>
-        <h3 class="model-name">${escapeHtml(modelId)}</h3>
+        <h3 class="model-name"><a href="${escapeHtml(modelUrl(model))}">${escapeHtml(modelId)}</a></h3>
         <div class="cap-grid">${chips}</div>
         <button class="copy-btn" type="button" data-model="${escapeHtml(modelId)}" aria-label="Copy model ID ${escapeHtml(modelId)}">${ICONS.copy}<span>Copy model ID</span></button>
       </article>`;
@@ -338,9 +350,7 @@
       .join("");
 
     return `
-      <a class="showcase-card glass" href="models.html?q=${encodeURIComponent(
-        modelId
-      )}" style="--delay:${Math.min(index, 8) * 50}ms; --hue:${hue}">
+      <a class="showcase-card glass" href="${escapeHtml(modelUrl(model))}" style="--delay:${Math.min(index, 8) * 50}ms; --hue:${hue}">
         <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2.5l2.4 7.1 7.1 2.4-7.1 2.4L12 21.5l-2.4-7.1L2.5 12l7.1-2.4L12 2.5z" fill="currentColor"/></svg></span>
         <span class="showcase-info">
           <span class="showcase-name" title="${escapeHtml(modelId)}">${escapeHtml(modelId)}</span>
