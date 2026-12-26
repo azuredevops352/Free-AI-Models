@@ -20,6 +20,8 @@
       '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3Z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8L19 15Z"/></svg>',
     copy:
       '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A2.5 2.5 0 0 1 7.5 4H15"/></svg>',
+    external:
+      '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M19 14v4.5A1.5 1.5 0 0 1 17.5 20h-12A1.5 1.5 0 0 1 4 18.5v-12A1.5 1.5 0 0 1 5.5 5H10"/></svg>',
   };
 
   const state = {
@@ -259,6 +261,11 @@
       }">${ICONS[cap.key]}<span>${cap.label}</span></span>`;
     }).join("");
 
+    const providerUrl = String(model.provider_url || "").trim();
+    const action = providerUrl
+      ? `<a class="copy-btn visit-btn" href="${escapeHtml(providerUrl)}" target="_blank" rel="noopener noreferrer" aria-label="Visit ${escapeHtml(provider)} website (opens in a new tab)">${ICONS.external}<span>Visit Website</span></a>`
+      : `<button class="copy-btn" type="button" data-model="${escapeHtml(modelId)}" aria-label="Copy model ID ${escapeHtml(modelId)}">${ICONS.copy}<span>Copy model ID</span></button>`;
+
     return `
       <article class="model-card glass" style="--delay:${Math.min(index, 12) * 45}ms; --hue:${hue}">
         <div class="card-top">
@@ -273,7 +280,7 @@
         </div>
         <h3 class="model-name"><a href="${escapeHtml(modelUrl(model))}">${escapeHtml(modelId)}</a></h3>
         <div class="cap-grid">${chips}</div>
-        <button class="copy-btn" type="button" data-model="${escapeHtml(modelId)}" aria-label="Copy model ID ${escapeHtml(modelId)}">${ICONS.copy}<span>Copy model ID</span></button>
+        ${action}
       </article>`;
   }
 
@@ -473,7 +480,7 @@
 
     if (els.grid) {
       els.grid.addEventListener("click", async (event) => {
-        const btn = event.target.closest(".copy-btn");
+        const btn = event.target.closest("button.copy-btn");
         if (!btn) return;
         const modelId = btn.dataset.model || "";
         const ok = await copyText(modelId);
