@@ -71,7 +71,6 @@ openrouter,lfm-3-1.7b,True,True,False,False
 openrouter,lingdt-decision-fast-1.0,True,True,False,False
 openrouter,nemotron-3-nano-omni-30b-a3b-reasoning,True,True,True,False
 openrouter,nemotron-3-ultra-550b-a55b,True,True,False,False
-openrouter,nemotron-3.5-decision-8b,True,True,False,False
 openrouter,nemotron-3.5-lightning,True,True,False,False
 openrouter,nemotron-3.5-super-vl,True,True,True,False
 openrouter,particle-1,True,True,True,False

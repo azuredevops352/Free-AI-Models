@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-26T17:09:39Z",
+  "generated_at": "2026-12-26T18:11:16Z",
   "source": "Free AI Models",
-  "total_fetched": 13256,
-  "count": 240,
+  "total_fetched": 13262,
+  "count": 239,
   "providers": [
     "cline",
     "combo",
@@ -807,17 +807,6 @@
       "vision": false,
       "thinking": false,
       "slug": "nemotron-3-ultra-550b-a55b",
-      "provider_slug": "openrouter",
-      "provider_url": "https://openrouter.ai"
-    },
-    {
-      "provider": "openrouter",
-      "model_id": "nemotron-3.5-decision-8b",
-      "reasoning": true,
-      "tool_calling": true,
-      "vision": false,
-      "thinking": false,
-      "slug": "nemotron-3.5-decision-8b",
       "provider_slug": "openrouter",
       "provider_url": "https://openrouter.ai"
     },
