@@ -309,64 +309,47 @@
       </article>`;
   }
 
-  function providerTableRows(list) {
-    const map = new Map();
-    for (const model of list) {
-      const provider = String(model.provider || "unknown");
-      let row = map.get(provider);
-      if (!row) {
-        row = {
+  function tableRows(list) {
+    return list
+      .map((model) => {
+        const provider = String(model.provider || "unknown");
+        const meta = state.providers[provider] || {};
+        const website = String(meta.website || model.provider_url || "").trim();
+        return {
           provider,
           providerSlug: String(model.provider_slug || ""),
-          reasoning: false,
-          tool_calling: false,
-          vision: false,
-          thinking: false,
-          contextWindow: 0,
-          maxOutput: 0,
-          website: "",
-          modelCount: 0,
-        };
-        map.set(provider, row);
-      }
-      row.modelCount += 1;
-      for (const cap of CAPS) {
-        if (model[cap.key]) row[cap.key] = true;
-      }
-      const context = Math.max(
-        Number(model.context_length) || 0,
-        Number(model.max_input_tokens) || 0
-      );
-      if (context > row.contextWindow) row.contextWindow = context;
-      const maxOutput = Number(model.max_output_tokens) || 0;
-      if (maxOutput > row.maxOutput) row.maxOutput = maxOutput;
-      if (!row.website) row.website = String(model.provider_url || "").trim();
-      if (!row.providerSlug && model.provider_slug) {
-        row.providerSlug = String(model.provider_slug);
-      }
-    }
-    return [...map.values()]
-      .map((row) => {
-        const meta = state.providers[row.provider] || {};
-        return {
-          ...row,
+          modelId: String(model.model_id || ""),
+          modelSlug: modelSlug(model),
+          reasoning: Boolean(model.reasoning),
+          tool_calling: Boolean(model.tool_calling),
+          vision: Boolean(model.vision),
+          thinking: Boolean(model.thinking),
           freeLimits: String(meta.free_limits || "Unknown"),
-          website: String(meta.website || row.website || "").trim(),
+          contextWindow:
+            Number(model.context_length) ||
+            Number(model.max_input_tokens) ||
+            0,
+          maxOutput: Number(model.max_output_tokens) || 0,
+          website,
         };
       })
-      .sort((a, b) => a.provider.localeCompare(b.provider));
+      .sort(
+        (a, b) =>
+          a.provider.localeCompare(b.provider) ||
+          a.modelId.localeCompare(b.modelId)
+      );
   }
 
   function renderTable(list) {
     if (!els.tableBody) return;
-    const rows = providerTableRows(Array.isArray(list) ? list : filteredModels());
+    const rows = tableRows(Array.isArray(list) ? list : filteredModels());
     if (els.tableCount) {
-      const listings = rows.reduce((total, row) => total + row.modelCount, 0);
-      els.tableCount.textContent = `${rows.length} providers · ${listings} listings`;
+      const unique = new Set(rows.map((row) => row.modelId)).size;
+      els.tableCount.textContent = `${rows.length} listings · ${unique} unique models`;
     }
     if (!rows.length) {
       els.tableBody.innerHTML =
-        '<tr><td colspan="9">No models match the current filters.</td></tr>';
+        '<tr><td colspan="10">No models match the current filters.</td></tr>';
       return;
     }
     els.tableBody.innerHTML = rows
@@ -374,6 +357,7 @@
         const providerCell = row.providerSlug
           ? `<a href="providers/${encodeURIComponent(row.providerSlug)}.html">${escapeHtml(row.provider)}</a>`
           : escapeHtml(row.provider);
+        const modelCell = `<a href="${escapeHtml(modelUrl({ slug: row.modelSlug }))}">${escapeHtml(row.modelId)}</a>`;
         const capCells = CAPS.map((cap) => {
           const on = Boolean(row[cap.key]);
           return `<td class="cap-cell"><span class="${on ? "yes" : "no"}">${on ? "Yes" : "No"}</span></td>`;
@@ -383,6 +367,7 @@
           : '<span class="no">Not listed</span>';
         return `<tr>
         <td class="provider-cell">${providerCell}</td>
+        <td class="model-cell">${modelCell}</td>
         ${capCells}
         <td class="free-limits-cell">${formatInlineCode(row.freeLimits)}</td>
         <td class="token-cell">${formatTokens(row.contextWindow)}</td>
