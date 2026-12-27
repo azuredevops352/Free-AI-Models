@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-26T19:22:29Z",
+  "updated_at": "2026-12-27T06:30:07Z",
   "entries": [
     {
-      "date": "2026-12-26T19:22:29Z",
+      "date": "2026-12-27T06:30:07Z",
       "initial": true,
-      "models_count": 164,
-      "listings_count": 243,
-      "providers_count": 14,
+      "models_count": 7149,
+      "listings_count": 11415,
+      "providers_count": 49,
       "added_models": [],
       "removed_models": [],
       "added_listings": [],
