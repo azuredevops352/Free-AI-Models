@@ -1956,6 +1956,18 @@ button.stat-pill[aria-pressed="true"] {
   word-break: break-word;
   font-weight: 600;
 }
+.models-table td.model-cell a.model-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.models-table .model-icon {
+  width: 18px;
+  height: 18px;
+  flex: none;
+  object-fit: contain;
+  border-radius: 4px;
+}
 .models-table td.free-limits-cell {
   min-width: 240px;
   max-width: 360px;

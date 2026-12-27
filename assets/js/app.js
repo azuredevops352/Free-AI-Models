@@ -36,6 +36,7 @@
     view: "directory",
     setView: null,
     providers: {},
+    modelIcons: {},
   };
 
   const $ = (id) => document.getElementById(id);
@@ -133,6 +134,19 @@
     } catch {
       return String(url || "");
     }
+  }
+
+  function modelIcon(modelId) {
+    const config = state.modelIcons || {};
+    const rules = Array.isArray(config.rules) ? config.rules : [];
+    const id = String(modelId || "").toLowerCase();
+    for (const rule of rules) {
+      const needle = String(rule.match || "").toLowerCase();
+      if (needle && id.includes(needle)) {
+        return String(rule.icon || config.default || "");
+      }
+    }
+    return String(config.default || "");
   }
 
   function showToast(message) {
@@ -357,7 +371,11 @@
         const providerCell = row.providerSlug
           ? `<a href="providers/${encodeURIComponent(row.providerSlug)}.html">${escapeHtml(row.provider)}</a>`
           : escapeHtml(row.provider);
-        const modelCell = `<a href="${escapeHtml(modelUrl({ slug: row.modelSlug }))}">${escapeHtml(row.modelId)}</a>`;
+        const icon = modelIcon(row.modelId);
+        const iconHtml = icon
+          ? `<img class="model-icon" src="${escapeHtml(icon)}" alt="" width="18" height="18" loading="lazy">`
+          : "";
+        const modelCell = `<a class="model-link" href="${escapeHtml(modelUrl({ slug: row.modelSlug }))}">${iconHtml}<span>${escapeHtml(row.modelId)}</span></a>`;
         const capCells = CAPS.map((cap) => {
           const on = Boolean(row[cap.key]);
           return `<td class="cap-cell"><span class="${on ? "yes" : "no"}">${on ? "Yes" : "No"}</span></td>`;
@@ -737,12 +755,15 @@
     });
   }
 
-  function applyData(data, providers) {
+  function applyData(data, providers, modelIcons) {
     state.models = Array.isArray(data.models) ? data.models : [];
     state.generatedAt = data.generated_at || null;
     state.totalFetched = Number(data.total_fetched) || state.models.length;
     if (providers && typeof providers === "object") {
       state.providers = providers.providers || providers;
+    }
+    if (modelIcons && typeof modelIcons === "object") {
+      state.modelIcons = modelIcons;
     }
     state.loaded = true;
     renderProviderOptions();
@@ -802,6 +823,19 @@
     }
   }
 
+  async function loadModelIcons() {
+    try {
+      const response = await fetch("data/model_icons.json", {
+        cache: "no-store",
+      });
+      if (!response.ok) return {};
+      const data = await response.json();
+      return data && typeof data === "object" ? data : {};
+    } catch {
+      return {};
+    }
+  }
+
   async function loadData() {
     if (els.grid) els.grid.setAttribute("aria-busy", "true");
     if (els.empty) els.empty.hidden = true;
@@ -816,12 +850,13 @@
     }
 
     try {
-      const [response, providers] = await Promise.all([
+      const [response, providers, modelIcons] = await Promise.all([
         fetch("data/models.json", { cache: "no-store" }),
         loadProviders(),
+        loadModelIcons(),
       ]);
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
-      applyData(await response.json(), providers);
+      applyData(await response.json(), providers, modelIcons);
     } catch (error) {
       if (hasEmbedded) {
         applyData(embedded);
