@@ -144,7 +144,7 @@
         </aside>
       </div>
 
-      <div class="glass panel snippet-panel">
+            <div class="glass panel snippet-panel">
         <div class="snippet-head">
           <span class="snippet-dot" aria-hidden="true"></span>
           cURL example using nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free via naga-ac
@@ -156,7 +156,20 @@
     "model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
     "messages": [{"role": "user", "content": "Hello!"}]
   }'</code></pre>
+      </div>
+      <div class="glass panel snippet-panel">
+        <div class="snippet-head">
+          <span class="snippet-dot" aria-hidden="true"></span>
+          cURL example using nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free via openrouter
         </div>
+        <pre><code>curl "https://openrouter.ai/api/v1/chat/completions" \
+  -H "Authorization: Bearer YOUR_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+    "messages": [{"role": "user", "content": "Hello!"}]
+  }'</code></pre>
+      </div>
 
       <div class="glass panel trust-warning" role="note" aria-label="Trust and safety warning">
   <h2>Before you use these models</h2>
