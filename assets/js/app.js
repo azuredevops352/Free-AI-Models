@@ -293,6 +293,10 @@
     const hue = providerHue(provider);
     const initial = provider.trim().charAt(0).toUpperCase() || "?";
     const count = capCount(model);
+    const icon = modelIcon(modelId);
+    const iconHtml = icon
+      ? `<img class="model-icon" src="${escapeHtml(icon)}" alt="" width="18" height="18" loading="lazy">`
+      : "";
     const chips = CAPS.map((cap) => {
       const on = Boolean(model[cap.key]);
       return `<span class="cap-chip ${on ? "is-on" : "is-off"}" data-cap="${cap.key}" title="${cap.label} ${
@@ -317,7 +321,7 @@
           </div>
           <span class="model-index" aria-hidden="true">#${String(index + 1).padStart(2, "0")}</span>
         </div>
-        <h3 class="model-name"><a href="${escapeHtml(modelUrl(model))}">${escapeHtml(modelId)}</a></h3>
+        <h3 class="model-name"><a href="${escapeHtml(modelUrl(model))}">${iconHtml}<span>${escapeHtml(modelId)}</span></a></h3>
         <div class="cap-grid">${chips}</div>
         ${action}
       </article>`;
@@ -465,6 +469,10 @@
     const provider = String(model.provider || "unknown");
     const modelId = String(model.model_id || "");
     const hue = providerHue(provider);
+    const icon = modelIcon(modelId);
+    const iconHtml = icon
+      ? `<img class="model-icon" src="${escapeHtml(icon)}" alt="" width="18" height="18" loading="lazy">`
+      : "";
     const caps = CAPS.filter((cap) => model[cap.key])
       .map(
         (cap) =>
@@ -476,7 +484,7 @@
       <a class="showcase-card glass" href="${escapeHtml(modelUrl(model))}" style="--delay:${Math.min(index, 8) * 50}ms; --hue:${hue}">
         <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2.5l2.4 7.1 7.1 2.4-7.1 2.4L12 21.5l-2.4-7.1L2.5 12l7.1-2.4L12 2.5z" fill="currentColor"/></svg></span>
         <span class="showcase-info">
-          <span class="showcase-name" title="${escapeHtml(modelId)}">${escapeHtml(modelId)}</span>
+          <span class="showcase-name" title="${escapeHtml(modelId)}">${iconHtml}<span>${escapeHtml(modelId)}</span></span>
           <span class="showcase-meta"><span class="free-badge">Free</span></span>
         </span>
         <span class="showcase-caps" aria-hidden="true">${caps}</span>
