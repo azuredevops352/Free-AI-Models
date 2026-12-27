@@ -479,10 +479,17 @@
 
     if (featured.length === 0) {
       els.showcaseGrid.innerHTML = "";
-      if (els.showcaseEmpty) els.showcaseEmpty.hidden = false;
+      if (els.showcaseEmpty) {
+        els.showcaseEmpty.textContent =
+          "No free models are listed yet. Please check back soon.";
+        els.showcaseEmpty.hidden = false;
+      }
       return;
     }
-    if (els.showcaseEmpty) els.showcaseEmpty.hidden = true;
+    if (els.showcaseEmpty) {
+      els.showcaseEmpty.hidden = true;
+      els.showcaseEmpty.textContent = "";
+    }
     els.showcaseGrid.innerHTML = featured.map(showcaseHtml).join("");
   }
 
