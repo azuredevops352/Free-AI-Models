@@ -140,16 +140,16 @@
         <span class="pulse-dot" aria-hidden="true"></span>
         Auto-updated free model directory
       </div>
-      <h1>Every free AI model,<br /> <span class="gradient-text">in one glossy index.</span></h1>
+      <h1>Free AI models,<br /> <span class="gradient-text">in one searchable list.</span></h1>
       <p class="hero-sub">
         Discover free AI models with reasoning, tool calling, vision and thinking support — then head to the Models page to search, filter and copy model IDs.
       </p>
 
       <div class="hero-stats" id="hero-stats" aria-label="Directory summary"><!-- SEO:HERO-STATS:START -->
-<div class="stat-pill"><span class="stat-value">243</span><span class="stat-label">Models</span></div><div class="stat-pill"><span class="stat-value">14</span><span class="stat-label">Providers</span></div><div class="stat-pill" data-cap="reasoning"><span class="stat-dot" aria-hidden="true"></span><span class="stat-value">238</span><span class="stat-label">Reasoning</span></div><div class="stat-pill" data-cap="tool_calling"><span class="stat-dot" aria-hidden="true"></span><span class="stat-value">239</span><span class="stat-label">Tool calling</span></div><div class="stat-pill" data-cap="vision"><span class="stat-dot" aria-hidden="true"></span><span class="stat-value">53</span><span class="stat-label">Vision</span></div><div class="stat-pill" data-cap="thinking"><span class="stat-dot" aria-hidden="true"></span><span class="stat-value">18</span><span class="stat-label">Thinking</span></div>
+<div class="stat-pill"><span class="stat-value">164</span><span class="stat-label">Models</span></div><div class="stat-pill"><span class="stat-value">243</span><span class="stat-label">Listings</span></div><div class="stat-pill"><span class="stat-value">14</span><span class="stat-label">Providers</span></div><div class="stat-pill" data-cap="reasoning"><span class="stat-dot" aria-hidden="true"></span><span class="stat-value">159</span><span class="stat-label">Reasoning</span></div><div class="stat-pill" data-cap="tool_calling"><span class="stat-dot" aria-hidden="true"></span><span class="stat-value">160</span><span class="stat-label">Tool calling</span></div><div class="stat-pill" data-cap="vision"><span class="stat-dot" aria-hidden="true"></span><span class="stat-value">33</span><span class="stat-label">Vision</span></div><div class="stat-pill" data-cap="thinking"><span class="stat-dot" aria-hidden="true"></span><span class="stat-value">14</span><span class="stat-label">Thinking</span></div>
 <!-- SEO:HERO-STATS:END --></div>
       <p class="hero-meta"><span id="updated-at" class="updated-at"><!-- SEO:UPDATED-AT:START -->
-Data refreshed <time datetime="2026-12-26T19:22:29Z">26 December 2026</time> · 13349 models scanned
+Data refreshed <time datetime="2026-12-26T19:22:29Z">26 December 2026</time> · 13349 catalog entries scanned
 <!-- SEO:UPDATED-AT:END --></span></p>
 
       <div class="hero-actions">
@@ -167,7 +167,7 @@ Data refreshed <time datetime="2026-12-26T19:22:29Z">26 December 2026</time> · 
         <div>
           <span class="section-kicker">Showcase</span>
           <h2 id="showcase-title">Featured free models</h2>
-          <p class="section-sub">A few of the best free models available right now — every model shown here is free.</p>
+          <p class="section-sub">A few standout free models available right now — every model shown here is free.</p>
         </div>
       </div>
 
@@ -179,7 +179,7 @@ Data refreshed <time datetime="2026-12-26T19:22:29Z">26 December 2026</time> · 
       <div class="home-cta glass">
         <div>
           <h3>Ready to explore the full list?</h3>
-          <p>Check out the Models page to browse every free model, filter by capabilities and copy model IDs in one click.</p>
+          <p>Check out the Models page to browse free models, filter by capabilities and copy model IDs in one click.</p>
         </div>
         <a class="btn primary cta-btn" href="models.html">Check out the Models page <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
       </div>
@@ -216,10 +216,10 @@ Data refreshed <time datetime="2026-12-26T19:22:29Z">26 December 2026</time> · 
             Free AI Models is a lightweight directory of AI models that are available for free — the entries whose model ID ends in <code>:free</code>. It pulls the latest list from the model catalog and turns it into a fast, searchable page.
           </p>
           <p>
-            Every card shows the provider, the bare model ID, and four capability flags so you can tell at a glance which models can reason, call tools, understand images, or expose extended thinking. Copy the model ID and use it with any OpenAI-compatible client.
+            Each card shows the provider, the bare model ID, and four capability flags so you can tell at a glance which models can reason, call tools, understand images, or expose extended thinking. Copy the model ID and use it with any OpenAI-compatible client.
           </p>
           <p>
-            The site is fully static: the model list is refreshed automatically, and your browser renders it. That means no server, no database, and free hosting on GitHub Pages. Model availability changes often, so check the refresh date at the top of the page for the latest update.
+            The site is fully static: the model list is refreshed automatically and pre-rendered into the page, with JavaScript adding search and filters. That means no server, no database, and free hosting on GitHub Pages. Model availability changes often, so check the refresh date at the top of the page for the latest update.
           </p>
         </div>
 
@@ -304,6 +304,16 @@ Data refreshed <time datetime="2026-12-26T19:22:29Z">26 December 2026</time> · 
           <p>Check the terms and license of each provider and model before commercial use. “Free” here only means the catalog reports the model with a <code>:free</code> suffix at the time of the last refresh.</p>
         </details>
       </div>
+    </section>
+
+    <section class="container info-section" aria-label="Trust and safety">
+<!-- SEO:TRUST-WARNING:START -->
+<div class="glass panel trust-warning" role="note" aria-label="Trust and safety warning">
+  <h2>Before you use these models</h2>
+  <p>Third-party routers and gateways may log your prompts, apply strict rate limits, or serve a different model than the name suggests. Free access can change or disappear at any time. Do not send passwords, API keys, personal data, or confidential material to these services. Check each provider's terms and privacy policy before use.</p>
+  <p>Availability and capability flags come from catalog metadata at the last refresh and have not been independently tested by this site.</p>
+</div>
+<!-- SEO:TRUST-WARNING:END -->
     </section>
 
     <div class="container">

@@ -171,13 +171,17 @@
   function renderStats() {
     if (!els.stats) return;
     const models = state.models;
+    const uniqueModels = new Set(models.map((m) => m.model_id)).size;
     const providers = new Set(models.map((m) => m.provider)).size;
     const interactive = Boolean(els.grid);
     const parts = [
-      `<div class="stat-pill"><span class="stat-value">${models.length}</span><span class="stat-label">Models</span></div>`,
+      `<div class="stat-pill"><span class="stat-value">${uniqueModels}</span><span class="stat-label">Models</span></div>`,
+      `<div class="stat-pill"><span class="stat-value">${models.length}</span><span class="stat-label">Listings</span></div>`,
       `<div class="stat-pill"><span class="stat-value">${providers}</span><span class="stat-label">Providers</span></div>`,
       ...CAPS.map((cap) => {
-        const count = models.filter((m) => m[cap.key]).length;
+        const count = new Set(
+          models.filter((m) => m[cap.key]).map((m) => m.model_id)
+        ).size;
         const inner = `<span class="stat-dot" aria-hidden="true"></span><span class="stat-value">${count}</span><span class="stat-label">${cap.label}</span>`;
         if (!interactive) {
           return `<div class="stat-pill" data-cap="${cap.key}">${inner}</div>`;
@@ -206,12 +210,12 @@
   function renderMeta() {
     if (!els.updatedAt) return;
     if (!state.generatedAt) {
-      const n = state.models.length;
-      els.updatedAt.textContent = `${n} free model${n === 1 ? "" : "s"} indexed`;
+      const n = new Set(state.models.map((m) => m.model_id)).size;
+      els.updatedAt.textContent = `${n} unique model${n === 1 ? "" : "s"} indexed`;
       return;
     }
     const scanned = state.totalFetched
-      ? ` · ${state.totalFetched} models scanned`
+      ? ` · ${state.totalFetched} catalog entries scanned`
       : "";
     els.updatedAt.innerHTML = `Data refreshed <time datetime="${escapeHtml(
       state.generatedAt
@@ -292,12 +296,13 @@
       state.query.trim() !== "" || state.provider !== "" || state.caps.size > 0;
 
     if (els.resultCount) {
+      const uniqueTotal = new Set(state.models.map((m) => m.model_id)).size;
       els.resultCount.textContent =
         total === 0
           ? ""
           : list.length === total
-          ? `${total} model${total === 1 ? "" : "s"}`
-          : `${list.length} of ${total} models`;
+          ? `${total} listings · ${uniqueTotal} unique models`
+          : `${list.length} of ${total} listings`;
     }
 
     if (els.reset) els.reset.hidden = !hasFilters;
