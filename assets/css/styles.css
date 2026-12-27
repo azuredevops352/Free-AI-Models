@@ -1173,6 +1173,10 @@ button.stat-pill[aria-pressed="true"] {
 .showcase-name > span {
   min-width: 0;
 }
+.showcase-name .model-icon {
+  width: 20px;
+  height: 20px;
+}
 .showcase-meta {
   display: flex;
   align-items: center;

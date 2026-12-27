@@ -482,7 +482,6 @@
 
     return `
       <a class="showcase-card glass" href="${escapeHtml(modelUrl(model))}" style="--delay:${Math.min(index, 8) * 50}ms; --hue:${hue}">
-        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2.5l2.4 7.1 7.1 2.4-7.1 2.4L12 21.5l-2.4-7.1L2.5 12l7.1-2.4L12 2.5z" fill="currentColor"/></svg></span>
         <span class="showcase-info">
           <span class="showcase-name" title="${escapeHtml(modelId)}">${iconHtml}<span>${escapeHtml(modelId)}</span></span>
           <span class="showcase-meta"><span class="free-badge">Free</span></span>
