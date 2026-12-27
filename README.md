@@ -1,34 +1,101 @@
 # Free AI Models
 
-A fully static directory of free AI models, available at [freeaimodels.dpdns.org](https://freeaimodels.dpdns.org/). Built with plain HTML, CSS and JavaScript — no build step, no server, ready for GitHub Pages, with Google AdSense slots wired in.
+An independent directory of free AI models — available at [freeaimodels.dpdns.org](https://freeaimodels.dpdns.org/).
 
-![stack](https://img.shields.io/badge/HTML-CSS-JS-8b6cff) ![host](https://img.shields.io/badge/host-GitHub%20Pages-2ee6f6)
+The directory currently lists **45 free model endpoints across 11 providers** (40 unique models), all supporting reasoning and tool calling. Browse the searchable directory on the site or see the full list below.
 
 ## Features
 
-- **Glass UI** — animated aurora background, frosted cards, specular highlights, hover sheen and a responsive layout.
-- **Home + Models pages** — the Home page showcases a few standout free models and links to the Models page, which holds the full searchable directory.
-- **Live filtering** — search by model/provider, filter by provider, require any combination of Reasoning / Tool calling / Vision / Thinking, and sort by provider, model or capability count.
-- **Multiple views** — browse the directory as cards or as a compact table with provider, model, capabilities, free limits, context window, max output tokens and website.
-- **Model icons** — each model is shown with a curated vendor icon, and each provider with its website favicon.
-- **One-click copy** — copies the bare model ID (e.g. `glm-5.3`) to the clipboard.
-- **Model, provider and capability pages** — dedicated pages for every free model, every provider and the four capabilities (reasoning, tool calling, vision, thinking).
-- **AdSense-ready** — three responsive ad regions (top, mid, footer), a config flag, `ads.txt` and a privacy policy page. Nothing ad-related loads until you enable it.
-- **SEO foundation** — static model/provider/capability pages, pre-rendered index blocks, canonical URLs, Open Graph/Twitter tags, JSON-LD structured data, `sitemap.xml` and a `robots.txt` that points to it.
+- **Search and filter** — search by model or provider, filter by provider, require any combination of Reasoning / Tool calling / Vision / Thinking, and sort by provider, model or capability count.
+- **Cards and table views** — browse as cards or as a compact table with provider, model, capabilities, free limits, context window, max output tokens and website.
+- **Model, provider and capability pages** — a detail page for every free model and provider, plus pages for reasoning, tool calling, vision and thinking.
+- **Model and provider icons** — curated vendor icons for models and provider website favicons.
+- **One-click copy** — copy the bare model ID (e.g. `glm-5.3`) to the clipboard.
+
+## Providers
+
+Currently listed providers (11):
+
+| Provider | Website | Free models | Listed models |
+| --- | --- | --- | --- |
+| cloudcode-one | <https://cloudcode.one> | 1 | `qwen3.8-flash-free` |
+| combo | — | 1 | `deepseek4.1` |
+| fastrouter | <https://fastrouter.ai> | 5 | `google/gemma4-26b:free`, `nvidia/nemotron-3-super:free`, `openai/gpt-oss-120b:free`, `openai/gpt-oss-20b:free`, `sarvam/sarvam-105b:free` |
+| kilocode | <https://kilocode.ai> | 1 | `openrouter/free` |
+| mixlayer | <https://www.mixlayer.com> | 3 | `qwen/qwen3.5-4b-free`, `qwen/qwen3.5-4b-free-medium`, `qwen/qwen3.5-4b-free-none` |
+| naga-ac | <https://naga.ac> | 5 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free`, `nvidia/nemotron-3.5-lightning:free`, `nvidia/nemotron-3.5-super-vl:free`, `prime-intellect/intellect-4:free`, `recursive/flint-v1.1:free` |
+| numes | <https://numes.ai> | 4 | `deepseek/deepseek-v4.1-flash:free-high`, `deepseek/deepseek-v4.1-flash:free-low`, `deepseek/deepseek-v4.1-flash:free-max`, `deepseek/deepseek-v4.1-flash:free-none` |
+| nvidia | <https://build.nvidia.com> | 3 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning`, `nvidia/nemotron-3.5-lightning-30b-a3b`, `poolside/laguna-xs-2.1` |
+| openrouter | <https://openrouter.ai> | 15 | `liquid/lfm-3-1.7b:free`, `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free`, `nvidia/nemotron-3.5-lightning:free`, `nvidia/nemotron-3.5-super-vl:free`, `openrouter/free`, `particle-ai/particle-1:free-high`, `particle-ai/particle-1:free-low`, `particle-ai/particle-1:free-max`, `particle-ai/particle-1:free-medium`, `particle-ai/particle-1:free-none`, `particle-ai/particle-1:free-xhigh`, `prime-intellect/intellect-4:free-high`, `prime-intellect/intellect-4:free-low`, `recursive/flint-v1.1:free`, `~recursive/flint-latest:free` |
+| tokenharbor | <https://tokenharbor.ai> | 6 | `deepseek-v4-flash:free`, `deepseek-v4.1-flash:free`, `deepseek-v4.1-flash:free-high`, `deepseek-v4.1-flash:free-low`, `deepseek-v4.1-flash:free-medium`, `deepseek-v4.1-flash:free-xhigh` |
+| wowrouter | <https://wowrouter.org> | 1 | `deepseek/deepseek-v4-1-flash-1214-free` |
+
+Each provider's page on the site lists its API base URL, signup/API-key link, docs, requirements, free limits and notes.
+
+## Available models
+
+All 45 free model endpoints currently listed:
+
+| Provider | Model ID | Capabilities | Context window | Max output |
+| --- | --- | --- | --- | --- |
+| cloudcode-one | `qwen3.8-flash-free` | Reasoning, Tools | — | — |
+| combo | `deepseek4.1` | Reasoning, Tools | 1,048,576 | — |
+| fastrouter | `google/gemma4-26b:free` | Reasoning, Tools, Vision | 262,144 | 32,768 |
+| fastrouter | `nvidia/nemotron-3-super:free` | Reasoning, Tools | 262,144 | 32,768 |
+| fastrouter | `openai/gpt-oss-120b:free` | Reasoning, Tools | 131,072 | 32,768 |
+| fastrouter | `openai/gpt-oss-20b:free` | Reasoning, Tools | 131,072 | 32,768 |
+| fastrouter | `sarvam/sarvam-105b:free` | Reasoning, Tools | 128,000 | 128,000 |
+| kilocode | `openrouter/free` | Reasoning, Tools | — | — |
+| mixlayer | `qwen/qwen3.5-4b-free` | Reasoning, Tools, Vision | 262,144 | 262,144 |
+| mixlayer | `qwen/qwen3.5-4b-free-medium` | Reasoning, Tools, Vision | 262,144 | 262,144 |
+| mixlayer | `qwen/qwen3.5-4b-free-none` | Reasoning, Tools, Vision | 262,144 | 262,144 |
+| naga-ac | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | Reasoning, Tools, Vision | 256,000 | — |
+| naga-ac | `nvidia/nemotron-3.5-lightning:free` | Reasoning, Tools | 1,000,000 | — |
+| naga-ac | `nvidia/nemotron-3.5-super-vl:free` | Reasoning, Tools, Vision | 1,000,000 | — |
+| naga-ac | `prime-intellect/intellect-4:free` | Reasoning, Tools | 1,048,576 | — |
+| naga-ac | `recursive/flint-v1.1:free` | Reasoning, Tools | 262,144 | — |
+| numes | `deepseek/deepseek-v4.1-flash:free-high` | Reasoning, Tools | 1,048,576 | 65,536 |
+| numes | `deepseek/deepseek-v4.1-flash:free-low` | Reasoning, Tools | 1,048,576 | 65,536 |
+| numes | `deepseek/deepseek-v4.1-flash:free-max` | Reasoning, Tools | 1,048,576 | 65,536 |
+| numes | `deepseek/deepseek-v4.1-flash:free-none` | Reasoning, Tools | 1,048,576 | 65,536 |
+| nvidia | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning` | Reasoning, Tools, Vision, Thinking | — | — |
+| nvidia | `nvidia/nemotron-3.5-lightning-30b-a3b` | Reasoning, Tools | — | — |
+| nvidia | `poolside/laguna-xs-2.1` | Reasoning, Tools | — | — |
+| openrouter | `liquid/lfm-3-1.7b:free` | Reasoning, Tools | 262,144 | 8,192 |
+| openrouter | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | Reasoning, Tools, Vision | 256,000 | 65,536 |
+| openrouter | `nvidia/nemotron-3.5-lightning:free` | Reasoning, Tools | 1,000,000 | 65,536 |
+| openrouter | `nvidia/nemotron-3.5-super-vl:free` | Reasoning, Tools, Vision | 1,000,000 | 131,072 |
+| openrouter | `openrouter/free` | Reasoning, Tools, Vision | 200,000 | — |
+| openrouter | `particle-ai/particle-1:free-high` | Reasoning, Tools, Vision | 1,048,576 | 943,718 |
+| openrouter | `particle-ai/particle-1:free-low` | Reasoning, Tools, Vision | 1,048,576 | 943,718 |
+| openrouter | `particle-ai/particle-1:free-max` | Reasoning, Tools, Vision | 1,048,576 | 943,718 |
+| openrouter | `particle-ai/particle-1:free-medium` | Reasoning, Tools, Vision | 1,048,576 | 943,718 |
+| openrouter | `particle-ai/particle-1:free-none` | Reasoning, Tools, Vision | 1,048,576 | 943,718 |
+| openrouter | `particle-ai/particle-1:free-xhigh` | Reasoning, Tools, Vision | 1,048,576 | 943,718 |
+| openrouter | `prime-intellect/intellect-4:free-high` | Reasoning, Tools | 1,048,576 | 131,072 |
+| openrouter | `prime-intellect/intellect-4:free-low` | Reasoning, Tools | 1,048,576 | 131,072 |
+| openrouter | `recursive/flint-v1.1:free` | Reasoning, Tools | 262,144 | 235,929 |
+| openrouter | `~recursive/flint-latest:free` | Reasoning, Tools | 262,144 | 235,929 |
+| tokenharbor | `deepseek-v4-flash:free` | Reasoning, Tools, Thinking | 1,000,000 | 384,000 |
+| tokenharbor | `deepseek-v4.1-flash:free` | Reasoning, Tools | — | — |
+| tokenharbor | `deepseek-v4.1-flash:free-high` | Reasoning, Tools | — | — |
+| tokenharbor | `deepseek-v4.1-flash:free-low` | Reasoning, Tools | — | — |
+| tokenharbor | `deepseek-v4.1-flash:free-medium` | Reasoning, Tools | — | — |
+| tokenharbor | `deepseek-v4.1-flash:free-xhigh` | Reasoning, Tools | — | — |
+| wowrouter | `deepseek/deepseek-v4-1-flash-1214-free` | Reasoning, Tools | 1,048,576 | — |
 
 ## Project structure
 
 ```
 .
-├── index.html                  # Home page (hero, showcase, CTA, About, FAQ)
-├── models.html                 # Models page (full searchable directory + A–Z index)
+├── index.html                  # Home page (hero, showcase, About, FAQ)
+├── models.html                 # Models page (searchable directory + A–Z index)
 ├── about.html                  # About + contact page
-├── changelog.html              # added/removed models per refresh
-├── privacy.html                # privacy policy (AdSense requirement)
+├── changelog.html              # models/providers added or removed per refresh
+├── privacy.html                # privacy policy
 ├── favicon.svg
-├── ads.txt                     # AdSense publisher verification
-├── robots.txt                  # allows crawling + sitemap URL
-├── sitemap.xml                 # all canonical URLs
+├── robots.txt
+├── sitemap.xml
 ├── free-ai-models-with-*.html  # capability hub pages (4)
 ├── models/                     # one detail page per free model
 ├── providers/                  # one hub page per provider
@@ -36,24 +103,24 @@ A fully static directory of free AI models, available at [freeaimodels.dpdns.org
 ├── assets/
 │   ├── css/styles.css          # glass theme
 │   ├── js/
-│   │   ├── config.js           # GitHub URL + AdSense IDs (edit this)
-│   │   └── app.js              # data loading, filters, rendering, ads
+│   │   ├── config.js           # site configuration
+│   │   └── app.js              # data loading, filters, rendering
 │   ├── icons/                  # curated model/vendor icons
 │   └── provider-icons/         # provider favicons
 ├── data/
-│   ├── models.json             # raw data (includes slug, provider_url)
+│   ├── models.json             # raw data
 │   ├── models.js               # embedded copy used by the page
 │   ├── models.csv              # spreadsheet copy
 │   ├── provider_urls.json      # provider → website URL mapping
 │   ├── providers.json          # curated provider metadata (base URL, signup, limits)
 │   ├── model_icons.json        # model icon matching rules
 │   ├── provider_icons.json     # provider favicon mapping
-│   └── changelog.json          # per-refresh added/removed models & providers
+│   └── changelog.json          # added/removed models & providers per refresh
 └── .github/workflows/
     └── static.yml              # GitHub Pages deploy workflow
 ```
 
-## 1. Preview locally
+## Preview locally
 
 The repo ships with data, so the site works immediately. Either open `index.html` directly, or serve the folder with any static web server:
 
@@ -64,74 +131,6 @@ npx serve .
 ```
 
 Over HTTP the page fetches `data/models.json` (no-store). When opened directly from `file://`, where `fetch()` is blocked by the browser, it uses the script-embedded `data/models.js` copy instead — and it also falls back to `models.js` if the fetch fails.
-
-## 2. Deploy to GitHub Pages
-
-The repository contains only the files needed to serve the site. Pages is enabled with **Source: GitHub Actions**, and `.github/workflows/static.yml` deploys the static site on every push to `main`.
-
-To attach a custom domain, use **Settings → Pages → Custom domain** after verifying the domain.
-
-Custom domain: `freeaimodels.dpdns.org` (attached to Pages; DNS CNAME `freeaimodels` → `azuredevops352.github.io`). The default URL `https://azuredevops352.github.io/Free-AI-Models/` also continues to work. All paths are relative, so it also works at a subpath. `.nojekyll` is included so files are served as-is.
-
-## 3. Enable Google Ads (AdSense)
-
-1. **Apply** at <https://adsense.google.com> using your published GitHub Pages URL. Approval can take days and requires original content plus a privacy policy — the About/FAQ sections and `privacy.html` are included for that reason.
-2. **Create ad units** after approval: AdSense → Ads → By ad unit → Display ads → Responsive. Note your publisher ID (`ca-pub-…`) and the slot IDs.
-3. **Edit `assets/js/config.js`**:
-
-   ```js
-   adsense: {
-     enabled: true,
-     client: "ca-pub-1234567890123456",
-     slots: {
-       top: "1234567890",     // below the hero
-       mid: "2345678901",     // between the model grid and About
-       footer: "3456789012",  // above the footer
-     },
-   },
-   ```
-
-4. **Edit `ads.txt`**: replace `pub-XXXXXXXXXXXXXXXX` with your publisher ID digits (no `ca-` prefix).
-5. **Customize `privacy.html`** with a real contact method, and optionally set `githubUrl` in `config.js` to show GitHub links.
-6. Commit and push.
-
-Ads only load when `enabled` is `true` and `client` matches the `ca-pub-` + 16 digits format. While disabled, no AdSense script is injected and no empty ad boxes are rendered. Each ad sits in a glass container labelled “Advertisement”.
-
-Tips:
-- Never click your own ads.
-- New ad units can show blank space for a few hours while inventory fills.
-- If you later add analytics or other third-party scripts, update `privacy.html` accordingly.
-
-## 4. Customize
-
-- **Colors / glass effect:** CSS variables at the top of `assets/css/styles.css`.
-- **Title, hero copy, About, FAQ:** `index.html`.
-- **GitHub link / AdSense:** `assets/js/config.js`.
-- **Site name:** search for “Free AI Models” in `index.html`, `privacy.html` and `README.md`.
-
-## 5. Ranking in Google (SEO)
-
-The site ships with the on-page SEO foundation already built:
-
-- **Crawlable pages** — a model detail page for every free model (`models/<slug>.html`), a provider hub for every provider (`providers/<slug>.html`) and 4 capability pages (`free-ai-models-with-*.html`), each with a unique title, meta description, H1, canonical URL and breadcrumb.
-- **Pre-rendered index content** — `models.html` includes a static A–Z index of every model and provider links; `index.html` includes static featured cards. Crawlers see the content and internal links without executing JavaScript.
-- **Structured data (JSON-LD)** — `WebSite` + `SearchAction` + `Organization` + `FAQPage` on the home page, `CollectionPage` + `BreadcrumbList` + `ItemList` on directory pages, `WebPage` + `BreadcrumbList` on model pages.
-- **Sitemap and robots** — `sitemap.xml` lists every canonical URL with `lastmod`; `robots.txt` points to it.
-- **Canonical URLs** — every page points at `https://freeaimodels.dpdns.org/...`, consolidating the `github.io` copy and query-string variants.
-
-### Google Search Console (do this once)
-
-1. Go to <https://search.google.com/search-console> → **Add property** → **Domain** → `freeaimodels.dpdns.org`.
-2. Verify with the DNS TXT record Google gives you (add it at your DNS provider). If you prefer HTML verification, choose **URL prefix** and upload the verification file to the project root — it will be published with the site.
-3. Open **Sitemaps** → submit `https://freeaimodels.dpdns.org/sitemap.xml`.
-4. Use **URL Inspection** on the home page, `/models.html`, one model page and one capability page → **Request indexing**. Requesting every URL at once is unnecessary; the sitemap covers the rest.
-5. Check **Pages** and **Enhancements** after a few days for indexing or structured-data errors.
-
-### After indexing
-
-- **Bing / others:** verify the site at <https://www.bing.com/webmasters> (you can import from Search Console) and submit the same sitemap.
-- **Backlinks and mentions:** a new domain ranks on long-tail queries first (`<model> free API`, `free AI models with vision`, `<provider> free models`). Share the site in relevant communities (Reddit r/LocalLLaMA, Hacker News, Dev.to, X, Product Hunt), open-source model lists, and AI tool directories. Every genuine link speeds up discovery and authority.
-- **Track:** Search Console **Performance** → watch queries containing model names; add content to the pages that already get impressions.
 
 ## Data format
 
@@ -160,7 +159,9 @@ The site ships with the on-page SEO foundation already built:
 }
 ```
 
+Capability fields (`reasoning`, `tool_calling`, `vision`, `thinking`) are booleans; `context_length`, `max_input_tokens` and `max_output_tokens` are token counts or `null` when not known.
+
 ## Notes
 
 - The site contains no third-party catalog branding; it presents itself as an independent directory of AI models.
-- The directory lists free AI models available at the time of the last refresh. Free limits and availability can change — check each provider's terms before use.
+- Model availability and free limits change — check each provider's terms before use.
