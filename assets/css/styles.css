@@ -1933,24 +1933,39 @@ button.stat-pill[aria-pressed="true"] {
 .cap-table a.provider-with-logo {
   display: inline-flex;
   align-items: center;
-  gap: 7px;
+  gap: 8px;
+  vertical-align: middle;
+  line-height: 1.2;
 }
-.cap-table .provider-logo {
-  width: 18px;
-  height: 18px;
-  flex: none;
-  object-fit: contain;
-  border-radius: 4px;
+.cap-table.provider-logo-table th,
+.cap-table.provider-logo-table td {
+  vertical-align: middle;
 }
-.cap-table .provider-logo-fallback {
+.cap-table .provider-logo-box {
   display: inline-grid;
   place-items: center;
-  width: 18px;
-  height: 18px;
+  width: 22px;
+  height: 22px;
+  padding: 3px;
   flex: none;
-  border-radius: 5px;
+  overflow: hidden;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.08);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.16);
+}
+.cap-table .provider-logo {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  border-radius: 3px;
+}
+.cap-table .provider-logo-fallback {
+  padding: 0;
+  border-radius: 6px;
   color: #fff;
-  font-size: 0.6rem;
+  font-size: 0.65rem;
   font-weight: 800;
   line-height: 1;
   background: linear-gradient(140deg, #8b6cff, #2ee6f6);
