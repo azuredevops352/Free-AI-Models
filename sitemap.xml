@@ -1105,6 +1105,18 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://freeaimodels.dpdns.org/changelog.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://freeaimodels.dpdns.org/about.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
     <loc>https://freeaimodels.dpdns.org/privacy.html</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>yearly</changefreq>
