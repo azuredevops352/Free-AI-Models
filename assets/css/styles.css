@@ -1930,6 +1930,31 @@ button.stat-pill[aria-pressed="true"] {
   color: var(--cyan);
   text-decoration: underline;
 }
+.cap-table a.provider-with-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+.cap-table .provider-logo {
+  width: 18px;
+  height: 18px;
+  flex: none;
+  object-fit: contain;
+  border-radius: 4px;
+}
+.cap-table .provider-logo-fallback {
+  display: inline-grid;
+  place-items: center;
+  width: 18px;
+  height: 18px;
+  flex: none;
+  border-radius: 5px;
+  color: #fff;
+  font-size: 0.6rem;
+  font-weight: 800;
+  line-height: 1;
+  background: linear-gradient(140deg, #8b6cff, #2ee6f6);
+}
 .cap-table a.provider-url {
   display: inline-flex;
   align-items: center;
