@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-27T06:48:41Z",
   "providers": {
     "cline": {
       "display_name": "Cline",
@@ -279,6 +279,697 @@
       "sources": [
         "https://www.zerolimitai.com"
       ]
+    },
+    "agnes": {
+      "display_name": "Agnes AI",
+      "website": "https://agnes-ai.com",
+      "base_url": "https://apihub.agnes-ai.com/v1",
+      "signup_url": "https://agnes-ai.com",
+      "docs_url": "https://wiki.agnes-ai.com/en/docs/overview",
+      "api_key_required": "yes",
+      "account_required": "yes",
+      "card_required": "unknown",
+      "openai_compatible": "yes",
+      "free_limits": "Official site advertises free AI API access alongside Token Plans; free-tier limits are not documented in the official docs.",
+      "rate_limit": "unknown",
+      "daily_limit": "unknown",
+      "last_checked": "2026-12-27",
+      "notes": "Create an API key in the Agnes AI console and send OpenAI-compatible requests to `https://apihub.agnes-ai.com/v1`.",
+      "sources": [
+        "https://wiki.agnes-ai.com/en/docs/overview",
+        "https://wiki.agnes-ai.com/en/docs/quickstart",
+        "https://agnes-ai.com"
+      ]
+    },
+    "aihorde": {
+      "display_name": "AI Horde",
+      "website": "https://aihorde.net",
+      "base_url": "https://aihorde.net/api/v2",
+      "signup_url": "https://aihorde.net",
+      "docs_url": "https://aihorde.net/api",
+      "api_key_required": "partial",
+      "account_required": "no",
+      "card_required": "no",
+      "openai_compatible": "no",
+      "free_limits": "Free, community-run and open source; volunteers share their computers so anyone can generate images and text for free.",
+      "rate_limit": "unknown",
+      "daily_limit": "unknown",
+      "last_checked": "2026-12-27",
+      "notes": "Uses AI Horde's own REST API (not OpenAI Chat Completions). An anonymous key can be used at lower priority; registered accounts get an API key.",
+      "sources": [
+        "https://aihorde.net",
+        "https://aihorde.net/api"
+      ]
+    },
+    "api-airforce": {
+      "display_name": "Api.Airforce",
+      "website": "https://api.airforce",
+      "base_url": "https://api.airforce/v1",
+      "signup_url": "https://api.airforce",
+      "docs_url": "https://api.airforce/docs",
+      "api_key_required": "yes",
+      "account_required": "yes",
+      "card_required": "no",
+      "openai_compatible": "yes",
+      "free_limits": "Free plan: 1,000 requests/day and 100 credits daily (300 weekly).",
+      "rate_limit": "unknown",
+      "daily_limit": "1,000 requests/day; 100 credits/day on the free plan",
+      "last_checked": "2026-12-27",
+      "notes": "OpenAI-compatible endpoint at `https://api.airforce/v1`; also exposes an Anthropic-compatible endpoint for coding agents.",
+      "sources": [
+        "https://api.airforce",
+        "https://api.airforce/docs"
+      ]
+    },
+    "beatapi": {
+      "display_name": "BeatAPI",
+      "website": "https://beatapi.io",
+      "base_url": "https://direct.beatapi.io/v1",
+      "signup_url": "https://beatapi.io/dashboard/apikeys",
+      "docs_url": "https://beatapi.io/docs",
+      "api_key_required": "yes",
+      "account_required": "yes",
+      "card_required": "no",
+      "openai_compatible": "yes",
+      "free_limits": "Four free text models ending in `-free` (`glm-5.3-flash-free`, `deepseek-v4.1-flash-free`, `hy4.1-flash-free`, `kimi-k3.2-flash-free`); free IDs work with zero balance and before the first top-up.",
+      "rate_limit": "Free models: at most 1 successful request/minute before the first top-up, up to 10/minute after.",
+      "daily_limit": "unknown — an unpublished daily cap on successful free requests may apply",
+      "last_checked": "2026-12-27",
+      "notes": "Text requests go to `https://direct.beatapi.io`; image, video, workflow and capability requests go to `https://api.beatapi.io`. One API key and USD balance cover both.",
+      "sources": [
+        "https://beatapi.io/docs",
+        "https://beatapi.io/docs/free-models",
+        "https://beatapi.io"
+      ]
+    },
+    "cloudcode-one": {
+      "display_name": "CloudCode.ONE",
+      "website": "https://cloudcode.one",
+      "base_url": "https://api.cloudcode.one/v1",
+      "signup_url": "https://cloudcode.one",
+      "docs_url": "",
+      "api_key_required": "yes",
+      "account_required": "yes",
+      "card_required": "yes",
+      "openai_compatible": "yes",
+      "free_limits": "None documented — pay-as-you-go credit from $2, no monthly fee; credit never expires.",
+      "rate_limit": "unknown",
+      "daily_limit": "unknown",
+      "last_checked": "2026-12-27",
+      "notes": "Pay-as-you-go agentic coding powered by GLM-5.3 (1M-token context). For Claude Code set `ANTHROPIC_BASE_URL` to `https://api.cloudcode.one`; OpenAI-compatible clients use `https://api.cloudcode.one/v1`.",
+      "sources": [
+        "https://cloudcode.one"
+      ]
+    },
+    "cloudflare-playground": {
+      "display_name": "Cloudflare AI Playground",
+      "website": "https://playground.ai.cloudflare.com",
+      "base_url": "",
+      "signup_url": "https://playground.ai.cloudflare.com",
+      "docs_url": "https://playground.ai.cloudflare.com",
+      "api_key_required": "unknown",
+      "account_required": "unknown",
+      "card_required": "unknown",
+      "openai_compatible": "unknown",
+      "free_limits": "Unknown — the AI Playground is Cloudflare's web interface for Workers AI models; no separate public API is documented for the playground itself.",
+      "rate_limit": "unknown",
+      "daily_limit": "unknown",
+      "last_checked": "2026-12-27",
+      "notes": "Catalog entries come from the Cloudflare AI Playground web app; programmatic Workers AI access uses Cloudflare's own Workers AI API.",
+      "sources": [
+        "https://playground.ai.cloudflare.com"
+      ]
+    },
+    "codex-app-server": {
+      "display_name": "Codex App Server",
+      "website": "https://chatgpt.com/codex",
+      "base_url": "",
+      "signup_url": "https://chatgpt.com/codex",
+      "docs_url": "https://learn.chatgpt.com/docs/app-server",
+      "api_key_required": "unknown",
+      "account_required": "unknown",
+      "card_required": "unknown",
+      "openai_compatible": "no",
+      "free_limits": "Unknown — local Codex app-server runtime; usage depends on the linked ChatGPT/Codex plan.",
+      "rate_limit": "unknown",
+      "daily_limit": "unknown",
+      "last_checked": "2026-12-27",
+      "notes": "Local app-server runtime from the open-source Codex CLI, not a hosted OpenAI-compatible API endpoint.",
+      "sources": [
+        "https://learn.chatgpt.com/docs/app-server",
+        "https://chatgpt.com/codex"
+      ]
+    },
+    "cohere": {
+      "display_name": "Cohere",
+      "website": "https://cohere.com",
+      "base_url": "https://api.cohere.ai/compatibility/v1",
+      "signup_url": "https://dashboard.cohere.com/api-keys",
+      "docs_url": "https://docs.cohere.com/docs/compatibility-api",
+      "api_key_required": "yes",
+      "account_required": "yes",
+      "card_required": "no",
+      "openai_compatible": "yes",
+      "free_limits": "Trial keys are free but limited in usage; evaluation keys (same rate limits as production) are granted by Cohere on request.",
+      "rate_limit": "Trial keys are rate-limited; exact limits are shown in the Cohere docs.",
+      "daily_limit": "unknown",
+      "last_checked": "2026-12-27",
+      "notes": "The Compatibility API lets you use Cohere models through the OpenAI SDK at `https://api.cohere.ai/compatibility/v1`.",
+      "sources": [
+        "https://docs.cohere.com/docs/compatibility-api",
+        "https://docs.cohere.com/docs/rate-limits",
+        "https://cohere.com/pricing"
+      ]
+    },
+    "comfyui": {
+      "display_name": "ComfyUI / Comfy",
+      "website": "https://comfy.org",
+      "base_url": "https://api.comfy.org/v2",
+      "signup_url": "https://platform.comfy.org",
+      "docs_url": "https://docs.comfy.org/development/comfy-router/quickstart",
+      "api_key_required": "yes",
+      "account_required": "yes",
+      "card_required": "yes",
+      "openai_compatible": "no",
+      "free_limits": "ComfyUI itself is free and open source; Comfy Router (the hosted API) is pay-per-use with Comfy Credits and no free tier is documented.",
+      "rate_limit": "unknown",
+      "daily_limit": "unknown",
+      "last_checked": "2026-12-27",
+      "notes": "Comfy Router calls go to `https://api.comfy.org/v2` with an API key from your Comfy workspace; each model returns its own native result format.",
+      "sources": [
+        "https://docs.comfy.org/development/comfy-router/quickstart.md",
+        "https://docs.comfy.org/llms.txt",
+        "https://comfy.org"
+      ]
+    },
+    "console.groq": {
+      "display_name": "Groq",
+      "website": "https://console.groq.com",
+      "base_url": "https://api.groq.com/openai/v1",
+      "signup_url": "https://console.groq.com/keys",
+      "docs_url": "https://console.groq.com/docs/openai",
+      "api_key_required": "yes",
+      "account_required": "yes",
+      "card_required": "no",
+      "openai_compatible": "yes",
+      "free_limits": "Free plan available with per-model rate limits; exact limits are shown on the console Limits page for your organization.",
+      "rate_limit": "Per-model limits on the free plan; see https://console.groq.com/settings/limits",
+      "daily_limit": "unknown",
+      "last_checked": "2026-12-27",
+      "notes": "Set the OpenAI SDK `base_url` to `https://api.groq.com/openai/v1` and use a Groq API key.",
+      "sources": [
+        "https://console.groq.com/docs/openai",
+        "https://console.groq.com/docs/rate-limits",
+        "https://console.groq.com/docs/quickstart"
+      ]
+    },
+    "deepinfra": {
+      "display_name": "DeepInfra",
+      "website": "https://deepinfra.com",
+      "base_url": "https://api.deepinfra.com/v1/openai",
+      "signup_url": "https://deepinfra.com",
+      "docs_url": "https://docs.deepinfra.com/chat/overview",
+      "api_key_required": "yes",
+      "account_required": "yes",
+      "card_required": "yes",
+      "openai_compatible": "yes",
+      "free_limits": "No free tier documented; pay-as-you-go (add a card or pre-pay).",
+      "rate_limit": "unknown",
+      "daily_limit": "unknown",
+      "last_checked": "2026-12-27",
+      "notes": "Set `base_url` to `https://api.deepinfra.com/v1/openai`; Flex inference is billed at a 20% discount off the model's standard per-token price.",
+      "sources": [
+        "https://docs.deepinfra.com/chat/overview",
+        "https://deepinfra.com/pricing"
+      ]
+    },
+    "devin-cli-agentic": {
+      "display_name": "Devin CLI",
+      "website": "https://devin.ai/cli",
+      "base_url": "",
+      "signup_url": "https://devin.ai",
+      "docs_url": "https://docs.devin.ai/cli",
+      "api_key_required": "unknown",
+      "account_required": "yes",
+      "card_required": "unknown",
+      "openai_compatible": "no",
+      "free_limits": "Unknown — Devin CLI is a local coding agent tied to a Devin account; pricing depends on the Devin plan.",
+      "rate_limit": "unknown",
+      "daily_limit": "unknown",
+      "last_checked": "2026-12-27",
+      "notes": "Local command-line coding agent with Devin Cloud integration; not a documented OpenAI-compatible API provider.",
+      "sources": [
+        "https://devin.ai/cli",
+        "https://docs.devin.ai/cli",
+        "https://cli.devin.ai"
+      ]
+    },
+    "duckduckgo-web": {
+      "display_name": "DuckDuckGo (Duck.ai)",
+      "website": "https://duck.ai",
+      "base_url": "",
+      "signup_url": "",
+      "docs_url": "https://duckduckgo.com/duckduckgo-help-pages/duckai",
+      "api_key_required": "no",
+      "account_required": "no",
+      "card_required": "no",
+      "openai_compatible": "no",
+      "free_limits": "Free anonymous access to third-party chat models in Duck.ai; advanced models require a DuckDuckGo subscription. No public API.",
+      "rate_limit": "unknown",
+      "daily_limit": "unknown",
+      "last_checked": "2026-12-27",
+      "notes": "Catalog entries come from the Duck.ai web chat; there is no public API endpoint.",
+      "sources": [
+        "https://duckduckgo.com/duckduckgo-help-pages/duckai",
+        "https://duck.ai"
+      ]
+    },
+    "freeaiapikey": {
+      "display_name": "FreeAIapiKey",
+      "website": "https://freeaiapikey.com",
+      "base_url": "https://api.freeaiapikey.com/v1",
+      "signup_url": "https://freeaiapikey.com",
+      "docs_url": "https://freeaiapikey.com/docs",
+      "api_key_required": "yes",
+      "account_required": "yes",
+      "card_required": "no",
+      "openai_compatible": "yes",
+      "free_limits": "Free plan: 100k tokens/day for verified accounts; no card required and $2 in starter credit.",
+      "rate_limit": "unknown",
+      "daily_limit": "100k tokens/day on the free plan",
+      "last_checked": "2026-12-27",
+      "notes": "Drop-in OpenAI and Anthropic compatible; the Anthropic base URL is `https://api.freeaiapikey.com` (no `/v1`). Paid plans start at $10/month.",
+      "sources": [
+        "https://freeaiapikey.com",
+        "https://freeaiapikey.com/docs",
+        "https://freeaiapikey.com/pricing"
+      ]
+    },
+    "freepi": {
+      "display_name": "Freepi",
+      "website": "https://freepi.ai",
+      "base_url": "https://inference.freepi.ai/v1",
+      "signup_url": "https://freepi.ai/dashboard/api",
+      "docs_url": "https://freepi.ai/docs/api",
+      "api_key_required": "yes",
+      "account_required": "yes",
+      "card_required": "no",
+      "openai_compatible": "yes",
+      "free_limits": "Free, ad-supported inference API; the first message of a session requires consent to the ad-supported flow.",
+      "rate_limit": "unknown",
+      "daily_limit": "unknown",
+      "last_checked": "2026-12-27",
+      "notes": "Default model `deepseek-v4.1-flash`. Also supports the OpenAI Responses API and Anthropic Messages (base `https://inference.freepi.ai`).",
+      "sources": [
+        "https://freepi.ai/docs/api",
+        "https://freepi.ai"
+      ]
+    },
+    "Gonaka-Broker": {
+      "display_name": "Gonka Broker",
+      "website": "https://gonka.broker",
+      "base_url": "https://api.gonka.broker/v1",
+      "signup_url": "https://gonka.broker",
+      "docs_url": "https://docs.gonkabroker.com",
+      "api_key_required": "yes",
+      "account_required": "yes",
+      "card_required": "unknown",
+      "openai_compatible": "yes",
+      "free_limits": "None documented — usage-based pricing with deposits and no monthly subscription.",
+      "rate_limit": "unknown",
+      "daily_limit": "unknown",
+      "last_checked": "2026-12-27",
+      "notes": "OpenAI- and Anthropic-compatible endpoints; the `gonka-auto` model alias is documented in the quickstart.",
+      "sources": [
+        "https://gonka.broker",
+        "https://docs.gonkabroker.com"
+      ]
+    },
+    "helixmind": {
+      "display_name": "HelixMind",
+      "website": "https://helix-mind.ai",
+      "base_url": "",
+      "signup_url": "https://helix-mind.ai",
+      "docs_url": "https://helix-mind.ai/en",
+      "api_key_required": "no",
+      "account_required": "no",
+      "card_required": "no",
+      "openai_compatible": "no",
+      "free_limits": "Open-source (AGPL-3.0) coding CLI, free forever for individuals; bring your own LLM provider API key.",
+      "rate_limit": "unknown",
+      "daily_limit": "unknown",
+      "last_checked": "2026-12-27",
+      "notes": "AI coding CLI, not an inference API provider; bring your own provider key (Anthropic, OpenAI, Ollama).",
+      "sources": [
+        "https://helix-mind.ai/en"
+      ]
+    },
+    "kilocode": {
+      "display_name": "Kilo Code",
+      "website": "https://kilocode.ai",
+      "base_url": "https://api.kilo.ai/api/gateway",
+      "signup_url": "https://kilocode.ai",
+      "docs_url": "https://kilo.ai/gateway",
+      "api_key_required": "yes",
+      "account_required": "yes",
+      "card_required": "no",
+      "openai_compatible": "yes",
+      "free_limits": "Kilo Gateway offers a free tier plus pay-as-you-go and Kilo Pass; exact free limits are not stated on the gateway page.",
+      "rate_limit": "unknown",
+      "daily_limit": "unknown",
+      "last_checked": "2026-12-27",
+      "notes": "OpenAI-compatible gateway endpoint; also supports bring-your-own provider keys for routing.",
+      "sources": [
+        "https://kilo.ai/gateway",
+        "https://kilocode.ai/model-freedom"
+      ]
+    },
+    "lebrel": {
+      "display_name": "Lebrel",
+      "website": "https://lebrel.ai",
+      "base_url": "https://attested.lebrel.ai/v1",
+      "signup_url": "https://lebrel.ai/signin?intent=signup&next=%2Fhub",
+      "docs_url": "https://lebrel.ai/docs",
+      "api_key_required": "yes",
+      "account_required": "yes",
+      "card_required": "unknown",
+      "openai_compatible": "yes",
+      "free_limits": "Unknown — see the pricing page for current plans.",
+      "rate_limit": "unknown",
+      "daily_limit": "unknown",
+      "last_checked": "2026-12-27",
+      "notes": "Attested inference API at `https://attested.lebrel.ai/v1` with `chat_completions` transport and signed receipts.",
+      "sources": [
+        "https://lebrel.ai/docs",
+        "https://lebrel.ai/pricing",
+        "https://lebrel.ai"
+      ]
+    },
+    "llmgateway": {
+      "display_name": "LLM Gateway",
+      "website": "https://llmgateway.io",
+      "base_url": "https://api.llmgateway.io/v1",
+      "signup_url": "https://llmgateway.io",
+      "docs_url": "https://docs.llmgateway.io",
+      "api_key_required": "yes",
+      "account_required": "yes",
+      "card_required": "no",
+      "openai_compatible": "yes",
+      "free_limits": "Free plan $0 forever and start with no credit card; bring-your-own-keys (BYOK) routing is free, credit purchases add a 5% platform fee.",
+      "rate_limit": "unknown",
+      "daily_limit": "unknown",
+      "last_checked": "2026-12-27",
+      "notes": "Open-source API gateway; EU endpoint at `https://eu.llmgateway.io/v1`. Token prices match provider list rates.",
+      "sources": [
+        "https://docs.llmgateway.io",
+        "https://llmgateway.io/pricing"
+      ]
+    },
+    "meganova-ai": {
+      "display_name": "MegaNova",
+      "website": "https://meganova.ai",
+      "base_url": "https://api.meganova.ai/v1",
+      "signup_url": "https://console.meganova.ai",
+      "docs_url": "https://docs.meganova.ai/api-reference",
+      "api_key_required": "yes",
+      "account_required": "yes",
+      "card_required": "unknown",
+      "openai_compatible": "yes",
+      "free_limits": "Unknown — API keys are generated automatically on account creation; no free-tier limits are documented.",
+      "rate_limit": "unknown",
+      "daily_limit": "unknown",
+      "last_checked": "2026-12-27",
+      "notes": "Inference endpoint `https://api.meganova.ai/v1` (OpenAI-compatible); enterprise endpoint `https://enterprise.api.meganova.ai/v1`.",
+      "sources": [
+        "https://docs.meganova.ai/api-reference",
+        "https://meganova.ai"
+      ]
+    },
+    "minimax-code": {
+      "display_name": "MiniMax Code",
+      "website": "https://code.minimax.io",
+      "base_url": "https://api.minimax.io/v1",
+      "signup_url": "https://platform.minimax.io",
+      "docs_url": "https://platform.minimax.io/docs/guides/text-generation",
+      "api_key_required": "yes",
+      "account_required": "yes",
+      "card_required": "unknown",
+      "openai_compatible": "yes",
+      "free_limits": "Unknown — MiniMax Code is a coding agent/product; API usage is billed through the MiniMax platform.",
+      "rate_limit": "unknown",
+      "daily_limit": "unknown",
+      "last_checked": "2026-12-27",
+      "notes": "MiniMax supports OpenAI Chat Completions/Responses at `https://api.minimax.io/v1` and Anthropic Messages at `https://api.minimax.io/anthropic`.",
+      "sources": [
+        "https://platform.minimax.io/docs/guides/text-generation",
+        "https://code.minimax.io"
+      ]
+    },
+    "mixlayer": {
+      "display_name": "Mixlayer",
+      "website": "https://www.mixlayer.com",
+      "base_url": "https://mixlayer.ai/v1",
+      "signup_url": "https://console.mixlayer.com/sign-up",
+      "docs_url": "https://docs.mixlayer.com",
+      "api_key_required": "yes",
+      "account_required": "yes",
+      "card_required": "unknown",
+      "openai_compatible": "yes",
+      "free_limits": "Free tier includes `qwen/qwen3.5-4b-free` at $0.00; other models are pay-per-token.",
+      "rate_limit": "unknown",
+      "daily_limit": "unknown",
+      "last_checked": "2026-12-27",
+      "notes": "OpenAI-compatible base URL `https://mixlayer.ai/v1`; create API keys in the Mixlayer console.",
+      "sources": [
+        "https://docs.mixlayer.com/quickstart",
+        "https://www.mixlayer.com/pricing"
+      ]
+    },
+    "muniti-ai": {
+      "display_name": "Munito AI",
+      "website": "https://munito.ai",
+      "base_url": "https://api.munito.ai/inference/v1",
+      "signup_url": "https://munito.ai",
+      "docs_url": "https://docs.munito.ai",
+      "api_key_required": "yes",
+      "account_required": "yes",
+      "card_required": "unknown",
+      "openai_compatible": "yes",
+      "free_limits": "Unknown — pay per token or per page; no free tier is documented.",
+      "rate_limit": "unknown",
+      "daily_limit": "unknown",
+      "last_checked": "2026-12-27",
+      "notes": "OpenAI- and Anthropic-compatible API hosted in Europe; zero data retention by default for inference.",
+      "sources": [
+        "https://docs.munito.ai",
+        "https://munito.ai"
+      ]
+    },
+    "neosantara": {
+      "display_name": "Neosantara",
+      "website": "https://www.neosantara.xyz",
+      "base_url": "https://api.neosantara.xyz/v1",
+      "signup_url": "https://www.neosantara.xyz",
+      "docs_url": "https://docs.neosantara.xyz/en/api-introduction",
+      "api_key_required": "yes",
+      "account_required": "yes",
+      "card_required": "unknown",
+      "openai_compatible": "yes",
+      "free_limits": "Unknown — create an API key in the dashboard; free-tier limits are not documented.",
+      "rate_limit": "unknown",
+      "daily_limit": "unknown",
+      "last_checked": "2026-12-27",
+      "notes": "API keys use the `nsk_...` prefix; supports OpenAI and Anthropic Messages protocols.",
+      "sources": [
+        "https://docs.neosantara.xyz/en/api-introduction",
+        "https://www.neosantara.xyz"
+      ]
+    },
+    "novita.ai": {
+      "display_name": "Novita AI",
+      "website": "https://novita.ai",
+      "base_url": "https://api.novita.ai/openai",
+      "signup_url": "https://novita.ai",
+      "docs_url": "https://docs.novita.ai/guides/quickstart",
+      "api_key_required": "yes",
+      "account_required": "yes",
+      "card_required": "unknown",
+      "openai_compatible": "yes",
+      "free_limits": "Usage-based pricing; trial credits may cover usage if available on the account. Sandbox free allowances apply only to Sandbox usage.",
+      "rate_limit": "unknown — per-account limits are documented at https://docs.novita.ai/guides/llm-rate-limits",
+      "daily_limit": "unknown",
+      "last_checked": "2026-12-27",
+      "notes": "OpenAI-compatible base URL `https://api.novita.ai/openai`; native API base `https://api.novita.ai`.",
+      "sources": [
+        "https://docs.novita.ai/llms.txt",
+        "https://novita.ai/pricing"
+      ]
+    },
+    "nvidia": {
+      "display_name": "NVIDIA NIM",
+      "website": "https://build.nvidia.com",
+      "base_url": "https://integrate.api.nvidia.com/v1",
+      "signup_url": "https://build.nvidia.com",
+      "docs_url": "https://docs.api.nvidia.com/nim/reference/llm-apis",
+      "api_key_required": "yes",
+      "account_required": "yes",
+      "card_required": "unknown",
+      "openai_compatible": "yes",
+      "free_limits": "Free inference with leading models is advertised on build.nvidia.com; no published rate limits or credit cap were found.",
+      "rate_limit": "unknown",
+      "daily_limit": "unknown",
+      "last_checked": "2026-12-27",
+      "notes": "Hosted NIM API base URL is `https://integrate.api.nvidia.com`; self-hosted NIM containers also expose an OpenAI-compatible API.",
+      "sources": [
+        "https://build.nvidia.com",
+        "https://docs.api.nvidia.com/nim/reference/llm-apis",
+        "https://docs.nvidia.com/nim/large-language-models/get-started/index"
+      ]
+    },
+    "opper": {
+      "display_name": "Opper",
+      "website": "https://opper.ai",
+      "base_url": "https://api.opper.ai/v3/compat",
+      "signup_url": "https://opper.ai",
+      "docs_url": "https://docs.opper.ai",
+      "api_key_required": "yes",
+      "account_required": "yes",
+      "card_required": "no",
+      "openai_compatible": "yes",
+      "free_limits": "Sign-up needs no credit card; free models work in the playground and the API. Add a card for premium models (pay-as-you-go, no minimum).",
+      "rate_limit": "unknown",
+      "daily_limit": "unknown",
+      "last_checked": "2026-12-27",
+      "notes": "OpenAI-compatible gateway at `https://api.opper.ai/v3/compat`; 700+ models from 70+ providers, EU-hosted.",
+      "sources": [
+        "https://opper.ai/pricing",
+        "https://docs.opper.ai/overview/quickstart.md"
+      ]
+    },
+    "plugsky": {
+      "display_name": "Plugsky",
+      "website": "https://plugsky.com",
+      "base_url": "https://api.plugsky.com/v1",
+      "signup_url": "https://plugsky.com",
+      "docs_url": "https://plugsky.com/docs",
+      "api_key_required": "yes",
+      "account_required": "yes",
+      "card_required": "no",
+      "openai_compatible": "yes",
+      "free_limits": "Free plan $0 (no card): Micro and Lite models only, 500 requests/day (100 for new accounts) and 250K tokens/day (50K for new accounts), 2 concurrent requests, 30 RPM, 32K input / 2K output.",
+      "rate_limit": "30 RPM on the Free plan",
+      "daily_limit": "500 requests/day and 250K tokens/day (100 requests and 50K tokens/day for accounts created after 2 November 2026)",
+      "last_checked": "2026-12-27",
+      "notes": "100% OpenAI-compatible. Paid plans: Hobby $8/mo, Starter $20/mo, Builder $60/mo, Scale $120/mo (annual billing saves 20%).",
+      "sources": [
+        "https://plugsky.com/pricing",
+        "https://plugsky.com/docs"
+      ]
+    },
+    "siliconflow": {
+      "display_name": "SiliconFlow",
+      "website": "https://siliconflow.com",
+      "base_url": "https://api.siliconflow.com/v1",
+      "signup_url": "https://siliconflow.com",
+      "docs_url": "https://docs.siliconflow.com/en/api-reference/chat-completions/chat-completions",
+      "api_key_required": "yes",
+      "account_required": "yes",
+      "card_required": "unknown",
+      "openai_compatible": "yes",
+      "free_limits": "New accounts can start with $1 in free credits; pricing is pay-per-token with no minimum commitment.",
+      "rate_limit": "unknown",
+      "daily_limit": "unknown",
+      "last_checked": "2026-12-27",
+      "notes": "Sign up, create an API key, and call `https://api.siliconflow.com/v1`.",
+      "sources": [
+        "https://siliconflow.com/pricing",
+        "https://docs.siliconflow.com/en/api-reference/chat-completions/chat-completions"
+      ]
+    },
+    "bilibili-index-translate": {
+      "display_name": "bilibili-index-translate",
+      "website": "",
+      "base_url": "",
+      "signup_url": "",
+      "docs_url": "",
+      "api_key_required": "unknown",
+      "account_required": "unknown",
+      "card_required": "unknown",
+      "openai_compatible": "unknown",
+      "free_limits": "Unknown — no public website or documentation was found.",
+      "rate_limit": "unknown",
+      "daily_limit": "unknown",
+      "last_checked": "2026-12-27",
+      "notes": "Listed in the catalog without a website URL; no public provider details were found.",
+      "sources": []
+    },
+    "experimental-ai": {
+      "display_name": "experimental-ai",
+      "website": "",
+      "base_url": "",
+      "signup_url": "",
+      "docs_url": "",
+      "api_key_required": "unknown",
+      "account_required": "unknown",
+      "card_required": "unknown",
+      "openai_compatible": "unknown",
+      "free_limits": "Unknown — no public website or documentation was found.",
+      "rate_limit": "unknown",
+      "daily_limit": "unknown",
+      "last_checked": "2026-12-27",
+      "notes": "Listed in the catalog without a website URL; no public provider details were found.",
+      "sources": []
+    },
+    "nara": {
+      "display_name": "nara",
+      "website": "",
+      "base_url": "",
+      "signup_url": "",
+      "docs_url": "",
+      "api_key_required": "unknown",
+      "account_required": "unknown",
+      "card_required": "unknown",
+      "openai_compatible": "unknown",
+      "free_limits": "Unknown — no public website or documentation was found.",
+      "rate_limit": "unknown",
+      "daily_limit": "unknown",
+      "last_checked": "2026-12-27",
+      "notes": "Listed in the catalog without a website URL; no public provider details were found.",
+      "sources": []
+    },
+    "runcomp": {
+      "display_name": "runcomp",
+      "website": "",
+      "base_url": "",
+      "signup_url": "",
+      "docs_url": "",
+      "api_key_required": "unknown",
+      "account_required": "unknown",
+      "card_required": "unknown",
+      "openai_compatible": "unknown",
+      "free_limits": "Unknown — no public website or documentation was found.",
+      "rate_limit": "unknown",
+      "daily_limit": "unknown",
+      "last_checked": "2026-12-27",
+      "notes": "Listed in the catalog without a website URL; no public provider details were found.",
+      "sources": []
+    },
+    "veoaifree-web": {
+      "display_name": "veoaifree-web",
+      "website": "",
+      "base_url": "",
+      "signup_url": "",
+      "docs_url": "",
+      "api_key_required": "unknown",
+      "account_required": "unknown",
+      "card_required": "unknown",
+      "openai_compatible": "unknown",
+      "free_limits": "Unknown — no public website or documentation was found.",
+      "rate_limit": "unknown",
+      "daily_limit": "unknown",
+      "last_checked": "2026-12-27",
+      "notes": "Listed in the catalog without a website URL; no public provider details were found.",
+      "sources": []
     }
   }
 }

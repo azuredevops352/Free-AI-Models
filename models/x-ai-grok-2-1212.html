@@ -17,7 +17,7 @@
   <meta name="twitter:description" content="x-ai/grok-2-1212 is a free AI model on 1 provider (api-airforce). It supports Reasoning, Tool calling on at least one provider and does not list Vision,…" />
   <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
   <link rel="stylesheet" href="../assets/css/styles.css" />
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://freeaimodels.dpdns.org/models/x-ai-grok-2-1212.html#webpage","url":"https://freeaimodels.dpdns.org/models/x-ai-grok-2-1212.html","name":"x-ai/grok-2-1212 Free AI Model — Capabilities, Providers & API Usage","description":"x-ai/grok-2-1212 is a free AI model on 1 provider (api-airforce). It supports Reasoning, Tool calling on at least one provider and does not list Vision,…","dateModified":"2026-12-27T06:30:07Z","isPartOf":{"@id":"https://freeaimodels.dpdns.org/#website"},"about":{"@type":"Thing","name":"x-ai/grok-2-1212"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://freeaimodels.dpdns.org/"},{"@type":"ListItem","position":2,"name":"Free AI models","item":"https://freeaimodels.dpdns.org/models.html"},{"@type":"ListItem","position":3,"name":"x-ai/grok-2-1212","item":"https://freeaimodels.dpdns.org/models/x-ai-grok-2-1212.html"}]}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://freeaimodels.dpdns.org/models/x-ai-grok-2-1212.html#webpage","url":"https://freeaimodels.dpdns.org/models/x-ai-grok-2-1212.html","name":"x-ai/grok-2-1212 Free AI Model — Capabilities, Providers & API Usage","description":"x-ai/grok-2-1212 is a free AI model on 1 provider (api-airforce). It supports Reasoning, Tool calling on at least one provider and does not list Vision,…","dateModified":"2026-12-27T06:41:19Z","isPartOf":{"@id":"https://freeaimodels.dpdns.org/#website"},"about":{"@type":"Thing","name":"x-ai/grok-2-1212"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://freeaimodels.dpdns.org/"},{"@type":"ListItem","position":2,"name":"Free AI models","item":"https://freeaimodels.dpdns.org/models.html"},{"@type":"ListItem","position":3,"name":"x-ai/grok-2-1212","item":"https://freeaimodels.dpdns.org/models/x-ai-grok-2-1212.html"}]}]}</script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -104,7 +104,7 @@
                   <th scope="col">Website</th>
                 </tr>
               </thead>
-              <tbody><tr><td><a href="../providers/api-airforce.html">api-airforce</a></td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td><span class="no">—</span></td></tr></tbody>
+              <tbody><tr><td><a href="../providers/api-airforce.html">api-airforce</a></td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td><a class="provider-url" href="https://api.airforce" target="_blank" rel="noopener noreferrer" title="https://api.airforce" aria-label="Visit api-airforce website (opens in a new tab)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M19 14v4.5A1.5 1.5 0 0 1 17.5 20h-12A1.5 1.5 0 0 1 4 18.5v-12A1.5 1.5 0 0 1 5.5 5H10"/></svg><span>Visit api-airforce</span></a></td></tr></tbody>
             </table>
           </div>
 
@@ -114,7 +114,7 @@
             <code>OPENAI_API_KEY</code> to a key from the matching provider, then send a
             chat completion request with <code>"model": "x-ai/grok-2-1212"</code>.
           </p>
-          <div class="table-scroll"><table class="cap-table provider-setup-table"><thead><tr><th scope="col">Provider</th><th scope="col">Base URL</th><th scope="col">API key</th><th scope="col">Free limits</th></tr></thead><tbody><tr><td><a href="../providers/api-airforce.html">api-airforce</a></td><td><span class="no">Unknown</span></td><td><span class="no">Not listed</span></td><td><span class="no">Unknown</span></td></tr></tbody></table></div>
+          <div class="table-scroll"><table class="cap-table provider-setup-table"><thead><tr><th scope="col">Provider</th><th scope="col">Base URL</th><th scope="col">API key</th><th scope="col">Free limits</th></tr></thead><tbody><tr><td><a href="../providers/api-airforce.html">api-airforce</a></td><td><code>https://api.airforce/v1</code></td><td><a href="https://api.airforce" target="_blank" rel="noopener noreferrer">Get API key</a></td><td>1,000 requests/day; 100 credits/day on the free plan</td></tr></tbody></table></div>
         </div>
 
         <aside class="detail-side">
@@ -147,9 +147,9 @@
       <div class="glass panel snippet-panel">
         <div class="snippet-head">
           <span class="snippet-dot" aria-hidden="true"></span>
-          cURL example using x-ai/grok-2-1212
+          cURL example using x-ai/grok-2-1212 via api-airforce
         </div>
-        <pre><code>curl "$OPENAI_BASE_URL/chat/completions" \
+        <pre><code>curl "https://api.airforce/v1/chat/completions" \
   -H "Authorization: Bearer YOUR_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T06:30:07Z",
+  "updated_at": "2026-12-27T06:41:19Z",
   "entries": [
     {
       "date": "2026-12-27T06:30:07Z",
@@ -11,6 +11,31 @@
       "removed_models": [],
       "added_listings": [],
       "removed_listings": [],
+      "added_providers": [],
+      "removed_providers": []
+    },
+    {
+      "date": "2026-12-27T06:41:19Z",
+      "initial": false,
+      "models_count": 7147,
+      "listings_count": 11413,
+      "providers_count": 49,
+      "added_models": [],
+      "removed_models": [
+        "Nova Furry XL",
+        "Pony Diffusion XL"
+      ],
+      "added_listings": [],
+      "removed_listings": [
+        {
+          "provider": "aihorde",
+          "model_id": "Nova Furry XL"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Pony Diffusion XL"
+        }
+      ],
       "added_providers": [],
       "removed_providers": []
     }

@@ -105,12 +105,10 @@ aihorde,NeverEnding Dream,False,False,False,False,,,
 aihorde,Nova Anime XL,False,False,False,False,,,
 aihorde,Nova Flat XL,False,False,False,False,,,
 aihorde,Nova Furry Pony,False,False,False,False,,,
-aihorde,Nova Furry XL,False,False,False,False,,,
 aihorde,NTR MIX IL-Noob XL,False,False,False,False,,,
 aihorde,Pastel Mix,False,False,False,False,,,
 aihorde,Perfect World,False,False,False,False,,,
 aihorde,Photon,False,False,False,False,,,
-aihorde,Pony Diffusion XL,False,False,False,False,,,
 aihorde,Pony Realism,False,False,False,False,,,
 aihorde,PPP,False,False,False,False,,,
 aihorde,Prefect Pony,False,False,False,False,,,
@@ -5728,11 +5726,11 @@ openrouter,deepseek/deepseek-v4.1-flash-1214-high,True,True,True,False,1048576,,
 openrouter,deepseek/deepseek-v4.1-flash-1214-low,True,True,True,False,1048576,,943718
 openrouter,deepseek/deepseek-v4.1-flash-1214-max,True,True,True,False,1048576,,943718
 openrouter,deepseek/deepseek-v4.1-flash-1214-none,True,True,True,False,1048576,,943718
-openrouter,deepseek/deepseek-v4.1-flash-1214:tee,True,True,True,False,1048576,1048576,393216
-openrouter,deepseek/deepseek-v4.1-flash-1214:tee-high,True,True,True,False,1048576,,393216
-openrouter,deepseek/deepseek-v4.1-flash-1214:tee-low,True,True,True,False,1048576,,393216
-openrouter,deepseek/deepseek-v4.1-flash-1214:tee-max,True,True,True,False,1048576,,393216
-openrouter,deepseek/deepseek-v4.1-flash-1214:tee-none,True,True,True,False,1048576,,393216
+openrouter,deepseek/deepseek-v4.1-flash-1214:tee,True,True,True,False,1048576,1048576,65536
+openrouter,deepseek/deepseek-v4.1-flash-1214:tee-high,True,True,True,False,1048576,,65536
+openrouter,deepseek/deepseek-v4.1-flash-1214:tee-low,True,True,True,False,1048576,,65536
+openrouter,deepseek/deepseek-v4.1-flash-1214:tee-max,True,True,True,False,1048576,,65536
+openrouter,deepseek/deepseek-v4.1-flash-1214:tee-none,True,True,True,False,1048576,,65536
 openrouter,deepseek/deepseek-v4.1-flash-high,True,True,True,False,1048576,,943718
 openrouter,deepseek/deepseek-v4.1-flash-low,True,True,True,False,1048576,,943718
 openrouter,deepseek/deepseek-v4.1-flash-max,True,True,True,False,1048576,,943718
@@ -6737,11 +6735,11 @@ openrouter,~deepseek/deepseek-flash-latest-high,True,True,True,False,1048576,,94
 openrouter,~deepseek/deepseek-flash-latest-low,True,True,True,False,1048576,,943718
 openrouter,~deepseek/deepseek-flash-latest-max,True,True,True,False,1048576,,943718
 openrouter,~deepseek/deepseek-flash-latest-none,True,True,True,False,1048576,,943718
-openrouter,~deepseek/deepseek-flash-latest:tee,True,True,True,False,1048576,1048576,393216
-openrouter,~deepseek/deepseek-flash-latest:tee-high,True,True,True,False,1048576,,393216
-openrouter,~deepseek/deepseek-flash-latest:tee-low,True,True,True,False,1048576,,393216
-openrouter,~deepseek/deepseek-flash-latest:tee-max,True,True,True,False,1048576,,393216
-openrouter,~deepseek/deepseek-flash-latest:tee-none,True,True,True,False,1048576,,393216
+openrouter,~deepseek/deepseek-flash-latest:tee,True,True,True,False,1048576,1048576,65536
+openrouter,~deepseek/deepseek-flash-latest:tee-high,True,True,True,False,1048576,,65536
+openrouter,~deepseek/deepseek-flash-latest:tee-low,True,True,True,False,1048576,,65536
+openrouter,~deepseek/deepseek-flash-latest:tee-max,True,True,True,False,1048576,,65536
+openrouter,~deepseek/deepseek-flash-latest:tee-none,True,True,True,False,1048576,,65536
 openrouter,~deepseek/deepseek-pro-latest,True,True,False,False,1048576,1048576,393216
 openrouter,~deepseek/deepseek-pro-latest-high,True,True,False,False,1048576,,393216
 openrouter,~deepseek/deepseek-pro-latest-low,True,True,False,False,1048576,,393216

@@ -27739,12 +27739,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/nova-furry-xl.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/nova-lite.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -33254,12 +33248,6 @@
   </url>
   <url>
     <loc>https://freeaimodels.dpdns.org/models/pollo-pollo-v1-6.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/pony-diffusion-xl.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
