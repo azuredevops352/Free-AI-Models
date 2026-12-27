@@ -7,143 +7,8 @@ agnes,agnes-3.0-flash-medium,True,True,True,True,524288,524288,65536
 agnes,agnes-3.0-flash-minimal,True,True,True,True,524288,524288,65536
 agnes,agnes-3.0-flash-none,True,True,True,True,524288,524288,65536
 agnes,agnes-3.0-flash-xhigh,True,True,True,True,524288,524288,65536
-agnes,agnes-image-2.0-flash,False,False,False,False,,,
-agnes,agnes-image-2.1-flash,False,False,False,False,,,
-agnes,agnes-image-2.5-flash,False,False,False,False,,,
-agnes,agnes-video-2.5,False,False,False,False,,,
-agnes,agnes-video-2.5-flash,False,False,False,False,,,
-agnes,agnes-video-v2.0,False,False,False,False,,,
-aihorde,526Mix-Animated,False,False,False,False,,,
-aihorde,A-Zovya RPG Inpainting,False,False,False,False,,,
-aihorde,AbsoluteReality,False,False,False,False,,,
-aihorde,Abyss OrangeMix,False,False,False,False,,,
-aihorde,AbyssOrangeMix-AfterDark,False,False,False,False,,,
-aihorde,ACertainThing,False,False,False,False,,,
-aihorde,AIO Pixel Art,False,False,False,False,,,
-aihorde,AlbedoBase XL (SDXL),False,False,False,False,,,
-aihorde,AlbedoBase XL 3.1,False,False,False,False,,,
-aihorde,AMPonyXL,False,False,False,False,,,
-aihorde,Analog Diffusion,False,False,False,False,,,
-aihorde,Analog Madness,False,False,False,False,,,
-aihorde,Anima-Turbo-v1.1,False,False,False,False,,,
-aihorde,Animagine XL,False,False,False,False,,,
-aihorde,Anime Pencil Diffusion,False,False,False,False,,,
-aihorde,AnyLoRA,False,False,False,False,,,
-aihorde,Anything Diffusion,False,False,False,False,,,
-aihorde,Anything Diffusion Inpainting,False,False,False,False,,,
-aihorde,Anything v3,False,False,False,False,,,
-aihorde,Anything v5,False,False,False,False,,,
-aihorde,App Icon Diffusion,False,False,False,False,,,
-aihorde,Art Of Mtg,False,False,False,False,,,
-aihorde,Aurora,False,False,False,False,,,
-aihorde,Babes,False,False,False,False,,,
-aihorde,BB95 Furry Mix,False,False,False,False,,,
-aihorde,BB95 Furry Mix v14,False,False,False,False,,,
-aihorde,BweshMix,False,False,False,False,,,
-aihorde,CamelliaMix 2.5D,False,False,False,False,,,
-aihorde,Cetus-Mix,False,False,False,False,,,
-aihorde,Cheese Daddys Landscape Mix,False,False,False,False,,,
-aihorde,Comic-Diffusion,False,False,False,False,,,
-aihorde,Counterfeit,False,False,False,False,,,
-aihorde,CyberRealistic Pony,False,False,False,False,,,
-aihorde,CyriousMix,False,False,False,False,,,
-aihorde,Dan Mumford Style,False,False,False,False,,,
-aihorde,Deliberate,False,False,False,False,,,
-aihorde,Deliberate 3.0,False,False,False,False,,,
-aihorde,Deliberate Inpainting,False,False,False,False,,,
-aihorde,Double Exposure Diffusion,False,False,False,False,,,
-aihorde,Dreamlike Diffusion,False,False,False,False,,,
-aihorde,DreamLikeSamKuvshinov,False,False,False,False,,,
-aihorde,Dreamshaper,False,False,False,False,,,
-aihorde,DreamShaper Inpainting,False,False,False,False,,,
-aihorde,DucHaiten,False,False,False,False,,,
-aihorde,DucHaiten Classic Anime,False,False,False,False,,,
-aihorde,Dungeons and Diffusion,False,False,False,False,,,
-aihorde,Dungeons n Waifus,False,False,False,False,,,
-aihorde,Edge Of Realism,False,False,False,False,,,
-aihorde,Eimis Anime Diffusion,False,False,False,False,,,
-aihorde,Elysium Anime,False,False,False,False,,,
-aihorde,Epic Diffusion,False,False,False,False,,,
-aihorde,Epic Diffusion Inpainting,False,False,False,False,,,
-aihorde,Ether Real Mix,False,False,False,False,,,
-aihorde,Experience,False,False,False,False,,,
-aihorde,ExpMix Line,False,False,False,False,,,
-aihorde,FaeTastic,False,False,False,False,,,
-aihorde,Fantasy Card Diffusion,False,False,False,False,,,
-aihorde,Flat-2D Animerge,False,False,False,False,,,
-aihorde,Flux.1-Schnell fp8 (Compact),False,False,False,False,,,
-aihorde,Fustercluck,False,False,False,False,,,
-aihorde,Galena Redux,False,False,False,False,,,
-aihorde,Ghibli Diffusion,False,False,False,False,,,
-aihorde,GhostMix,False,False,False,False,,,
-aihorde,Grapefruit Hentai,False,False,False,False,,,
-aihorde,GTA5 Artwork Diffusion,False,False,False,False,,,
-aihorde,Hassaku XL,False,False,False,False,,,
-aihorde,Healy's Anime Blend,False,False,False,False,,,
-aihorde,Hentai Diffusion,False,False,False,False,,,
-aihorde,HRL,False,False,False,False,,,
-aihorde,ICBINP - I Can't Believe It's Not Photography,False,False,False,False,,,
-aihorde,iCoMix,False,False,False,False,,,
-aihorde,iCoMix Inpainting,False,False,False,False,,,
-aihorde,Inkpunk Diffusion,False,False,False,False,,,
-aihorde,Jim Eidomode,False,False,False,False,,,
-aihorde,Juggernaut XL,False,False,False,False,,,
 aihorde,koboldcpp/Apertus-v1.5-8B,True,False,False,False,2048,2048,
 aihorde,koboldcpp/Llama-3.2-3B-Instruct,True,False,False,False,8192,8192,
-aihorde,Krea2-Turbo_fp8,False,False,False,False,,,
-aihorde,Lawlas's yiff mix,False,False,False,False,,,
-aihorde,Liberty,False,False,False,False,,,
-aihorde,Lyriel,False,False,False,False,,,
-aihorde,majicMIX realistic,False,False,False,False,,,
-aihorde,MeinaMix,False,False,False,False,,,
-aihorde,Midjourney PaintArt,False,False,False,False,,,
-aihorde,ModernArt Diffusion,False,False,False,False,,,
-aihorde,MoonMix Fantasy,False,False,False,False,,,
-aihorde,Movie Diffusion,False,False,False,False,,,
-aihorde,Neurogen,False,False,False,False,,,
-aihorde,NeverEnding Dream,False,False,False,False,,,
-aihorde,Nova Anime XL,False,False,False,False,,,
-aihorde,Nova Flat XL,False,False,False,False,,,
-aihorde,Nova Furry Pony,False,False,False,False,,,
-aihorde,NTR MIX IL-Noob XL,False,False,False,False,,,
-aihorde,Pastel Mix,False,False,False,False,,,
-aihorde,Perfect World,False,False,False,False,,,
-aihorde,Photon,False,False,False,False,,,
-aihorde,Pony Realism,False,False,False,False,,,
-aihorde,PPP,False,False,False,False,,,
-aihorde,Prefect Pony,False,False,False,False,,,
-aihorde,Pretty 2.5D,False,False,False,False,,,
-aihorde,Project Unreal Engine 5,False,False,False,False,,,
-aihorde,Quiet Goodnight XL,False,False,False,False,,,
-aihorde,Qwen-Image_fp8,False,False,False,False,,,
-aihorde,Real Dos Mix,False,False,False,False,,,
-aihorde,RealBiter,False,False,False,False,,,
-aihorde,Realistic Vision,False,False,False,False,,,
-aihorde,Realistic Vision Inpainting,False,False,False,False,,,
-aihorde,Reliberate,False,False,False,False,,,
-aihorde,Rev Animated,False,False,False,False,,,
-aihorde,RPG,False,False,False,False,,,
-aihorde,Sci-Fi Diffusion,False,False,False,False,,,
-aihorde,SD-Silicon,False,False,False,False,,,
-aihorde,SDXL 1.0,False,False,False,False,,,
-aihorde,Something,False,False,False,False,,,
-aihorde,stable_diffusion,False,False,False,False,,,
-aihorde,stable_diffusion_inpainting,False,False,False,False,,,
-aihorde,SwamPonyXL,False,False,False,False,,,
-aihorde,ToonYou,False,False,False,False,,,
-aihorde,TUNIX Pony,False,False,False,False,,,
-aihorde,Uhmami,False,False,False,False,,,
-aihorde,Unstable Ink Dream,False,False,False,False,,,
-aihorde,URPM,False,False,False,False,,,
-aihorde,WAI-ANI-NSFW-PONYXL,False,False,False,False,,,
-aihorde,WAI-CUTE Pony,False,False,False,False,,,
-aihorde,WAI-NSFW-illustrious-SDXL,False,False,False,False,,,
-aihorde,waifu_diffusion,False,False,False,False,,,
-aihorde,Western Animation Diffusion,False,False,False,False,,,
-aihorde,Woop-Woop Photo,False,False,False,False,,,
-aihorde,Yiffy,False,False,False,False,,,
-aihorde,Z-Image-Turbo,False,False,False,False,,,
-aihorde,Zeipher Female Model,False,False,False,False,,,
 api-airforce,anthropic/claude-3.7-sonnet,True,True,True,False,200000,200000,8192
 api-airforce,deepseek/deepseek-v3,True,True,False,False,262144,262144,16384
 api-airforce,google/gemini-2.5-flash,True,True,True,False,1048576,1048576,65536
@@ -774,22 +639,12 @@ codex-app-server,gpt-6.2-sol-low,True,True,True,True,500000,500000,128000
 codex-app-server,gpt-6.2-sol-max,True,True,True,True,500000,500000,128000
 codex-app-server,gpt-6.2-sol-medium,True,True,True,True,500000,500000,128000
 codex-app-server,gpt-6.2-sol-xhigh,True,True,True,True,500000,500000,128000
-cohere,cohere-transcribe-03-2026,False,False,False,False,32768,32768,
 cohere,command-a-03-2025,True,True,False,False,288000,288000,
 cohere,command-a-reasoning-08-2025,True,True,False,False,288768,288768,
 cohere,command-a-vision-07-2025,True,True,True,False,128000,128000,
 cohere,command-r-08-2024,True,True,False,False,128000,128000,
 cohere,command-r-plus-08-2024,True,True,False,False,128000,128000,
 cohere,command-r7b-12-2024,True,True,False,False,132000,132000,
-cohere,embed-multilingual-light-v3.0,False,False,False,False,512,512,
-cohere,embed-multilingual-light-v3.0-images,False,False,False,False,,,
-cohere,embed-multilingual-v3.0,False,False,False,False,512,512,
-cohere,embed-multilingual-v3.0-images,False,False,False,False,,,
-cohere,embed-v4.0,False,False,False,False,,,
-cohere,rerank-multilingual-v3.0,False,False,False,False,,,
-cohere,rerank-v3.5,False,False,False,False,,,
-cohere,rerank-v4.0-fast,False,False,False,False,,,
-cohere,rerank-v4.0-pro,False,False,False,False,,,
 combo,auto,True,True,False,True,5000000,5000000,262144
 combo,auto/best-chaos,True,True,False,True,5000000,5000000,262144
 combo,auto/best-chat,True,True,False,True,5000000,5000000,262144
@@ -836,12 +691,6 @@ combo,auto/smart,True,True,False,True,5000000,5000000,262144
 combo,auto/thrifty,True,True,False,True,5000000,5000000,262144
 combo,auto/vision,True,True,False,True,4194304,4194304,262144
 combo,deepseek4.1,True,True,False,False,1048576,1048576,
-comfyui,animatediff,False,False,False,False,,,
-comfyui,flux-dev,False,False,False,False,,,
-comfyui,musicgen-medium,False,False,False,False,,,
-comfyui,sdxl,False,False,False,False,,,
-comfyui,stable-audio-open,False,False,False,False,,,
-comfyui,svd-xt,False,False,False,False,,,
 console.groq,allam-2-7b,True,True,False,False,4096,4096,
 console.groq,canopylabs/orpheus-arabic-saudi,True,True,False,False,4000,4000,
 console.groq,canopylabs/orpheus-v1-english,True,True,False,False,4000,4000,
@@ -851,8 +700,6 @@ console.groq,openai/gpt-oss-120b,True,True,False,False,131072,131072,
 console.groq,openai/gpt-oss-20b,True,True,False,False,131072,131072,
 console.groq,openai/gpt-oss-safeguard-20b,True,True,False,False,131072,131072,
 console.groq,qwen/qwen3.8-27b,True,True,True,False,131072,131072,
-console.groq,whisper-large-v3,False,False,False,False,448,448,
-console.groq,whisper-large-v3-turbo,False,False,False,False,448,448,
 dash.anyapi.ai,convai/laya,True,True,False,False,8192,8192,
 dash.anyapi.ai,google/gemini-2.5-flash-lite,True,True,True,False,1048576,1048576,65535
 dash.anyapi.ai,google/gemini-3.1-flash-lite-preview,True,True,True,False,1048576,1048576,65536
@@ -861,26 +708,11 @@ dash.anyapi.ai,nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free,True,True,Fals
 dash.anyapi.ai,nvidia/nemotron-3-ultra-550b-a55b:free,True,True,False,False,128000,,
 dash.anyapi.ai,nvidia/nemotron-3.5-lightning:free,True,True,False,False,1000000,1000000,65536
 dash.anyapi.ai,respan/span-01-lite,True,True,False,False,128000,,
-deepinfra,BAAI/bge-base-en-v1.5,False,False,False,False,,,
-deepinfra,BAAI/bge-large-en-v1.5,False,False,False,False,,,
-deepinfra,BAAI/bge-m3,False,False,False,False,,,
 deepinfra,google/gemma-4-26B-A4B-it,True,True,False,False,128000,,
-deepinfra,intfloat/e5-large-v2,False,False,False,False,,,
-deepinfra,Lightricks/LTX-2.3-Distilled,False,False,False,False,,,
 deepinfra,moonshotai/Kimi-K2.6,True,True,True,False,128000,,
 deepinfra,NousResearch/Hermes-3-Llama-3.1-405B,True,True,False,False,128000,,
 deepinfra,openai/gpt-oss-120b,True,True,False,False,400000,,
-deepinfra,Qwen/Qwen3-Embedding-0.6B,False,False,False,False,,,
-deepinfra,Qwen/Qwen3-Embedding-4B,False,False,False,False,,,
-deepinfra,Qwen/Qwen3-Embedding-8B,False,False,False,False,,,
-deepinfra,Qwen/Qwen3-Reranker-0.6B,False,False,False,False,,,
-deepinfra,Qwen/Qwen3-Reranker-4B,False,False,False,False,,,
-deepinfra,Qwen/Qwen3-Reranker-8B,False,False,False,False,,,
 deepinfra,Qwen/Qwen3.5-397B-A17B,True,True,False,False,128000,,
-deepinfra,thenlper/gte-large,False,False,False,False,,,
-deepinfra,Wan-AI/Wan2.2-T2V-A14B,False,False,False,False,,,
-deepinfra,Wan-AI/Wan2.2-TI2V-5B,False,False,False,False,,,
-deepinfra,Wan-AI/Wan2.7-T2V,False,False,False,False,,,
 deepinfra,XiaomiMiMo/MiMo-V2.5,True,True,True,False,128000,,
 deepinfra,zai-org/GLM-5.1,True,True,False,False,128000,,
 devin-cli-agentic,adaptive,False,True,False,False,200000,,
@@ -1132,7 +964,6 @@ electronhub,deepseek-v4.1-flash-1017:free,True,True,False,False,64000,64000,
 electronhub,deepseek-v4.1-flash-1214,True,True,False,False,1048576,1048576,
 electronhub,deepseek-v4.1-flash:dev,True,True,False,False,524288,524288,
 electronhub,deepseek-v4.1-flash:free,True,True,False,False,64000,64000,
-electronhub,distil-whisper-large-v2,False,False,False,False,,,
 electronhub,fish-audio-s2-pro,True,True,False,False,1000,1000,
 electronhub,fish-audio-s2.1-pro,True,True,False,False,1000,1000,
 electronhub,fishaudio-drama-3,True,True,False,False,1000,1000,
@@ -1153,9 +984,6 @@ electronhub,gemini-3.8-flash-tts,True,True,True,True,8000,8000,65536
 electronhub,gemini-4-carbon,True,True,True,True,1048576,1048576,65536
 electronhub,gemini-4-hydrogen,True,True,True,True,1048576,1048576,65536
 electronhub,gemini-4-neon,True,True,True,True,1048576,1048576,65536
-electronhub,gemini-embedding-001,False,False,False,False,2048,2048,
-electronhub,gemini-embedding-2,False,False,False,False,8192,8192,
-electronhub,gemini-embedding-2-preview,False,False,False,False,8192,8192,
 electronhub,gemini-helium,True,True,True,True,1048576,1048576,65536
 electronhub,gemma-2-27b-it,True,True,False,False,8000,8000,
 electronhub,gemma-2-9b-it,True,True,False,False,8000,8000,
@@ -1426,8 +1254,6 @@ electronhub,no-think/claude-sonnet-5,True,True,True,False,1000000,1000000,128000
 electronhub,no-think/claude-sonnet-5-thinking,True,True,True,False,1000000,1000000,128000
 electronhub,noobai-xl,True,True,False,False,1000,1000,
 electronhub,nvidia-parakeet-v3,True,True,False,False,,,
-electronhub,omni-moderation-2024-09-26,False,False,False,False,32000,32000,
-electronhub,omni-moderation-latest,False,False,False,False,32000,32000,
 electronhub,phi-4,True,True,False,False,16000,16000,
 electronhub,phlux,True,True,False,False,600,600,
 electronhub,qwen-2.5-72b-instruct,True,True,False,False,32000,32000,
@@ -1498,10 +1324,8 @@ electronhub,speechmatics-standard,True,True,False,False,,,
 electronhub,telnyx-bayan-tts,True,True,False,False,1000,1000,
 electronhub,telnyx-sukhan-tts,True,True,False,False,1000,1000,
 electronhub,telnyx-ultra-tts,True,True,False,False,1000,1000,
-electronhub,tts-1,False,False,False,False,4096,4096,
 electronhub,voxtral-small-2507,True,True,False,False,32768,32768,
 electronhub,voxtral-small-latest,True,True,False,False,32768,32768,
-electronhub,whisper-large-v3-turbo,False,False,False,False,,,
 electronhub,xai-tts,True,True,False,False,700,700,
 electronhub,z-image,True,True,False,False,1000,1000,
 electronhub,z-image-turbo,True,True,False,False,1000,1000,
@@ -1632,8 +1456,6 @@ experimental-ai,deepseek-v4.1-flash-uncensored,True,True,False,False,1048576,104
 experimental-ai,deepseek-v4.1-flash-uncensored-fast,True,True,False,False,1048576,1048576,
 experimental-ai,dolphin-mistral-24b-venice-edition,True,True,False,False,128000,128000,
 experimental-ai,eleven_flash_v2_5,True,True,False,False,128000,,
-experimental-ai,eleven_multilingual_v2,False,False,False,False,128000,,
-experimental-ai,eleven_turbo_v2_5,False,False,False,False,128000,,
 experimental-ai,eleven_v3,True,True,False,False,128000,,
 experimental-ai,eleven_v4,True,True,False,False,128000,,
 experimental-ai,eleven_v4_turbo,True,True,False,False,128000,,
@@ -1877,14 +1699,6 @@ experimental-ai,sonar-pro,True,True,True,False,200000,200000,
 experimental-ai,sonar-pro-search,True,True,True,False,200000,200000,
 experimental-ai,sonar-reasoning-pro,True,True,True,False,128000,128000,
 experimental-ai,step-3p7-flash-nvfp4,True,True,True,False,262144,262144,
-experimental-ai,tts-1,False,False,False,False,128000,,
-experimental-ai,tts-1-1106,False,False,False,False,128000,,
-experimental-ai,tts-1-hd,False,False,False,False,128000,,
-experimental-ai,tts-1-hd-1106,False,False,False,False,128000,,
-experimental-ai,veo-3.1-fast-generate-preview,False,False,False,False,128000,,
-experimental-ai,veo-3.1-generate-preview,False,False,False,False,128000,,
-experimental-ai,veo-3.1-lite-generate-preview,False,False,False,False,128000,,
-experimental-ai,whisper-1,False,False,False,False,128000,,
 fastrouter,ace-step/prompt-to-audio,True,True,False,False,,,
 fastrouter,alibaba/happyhorse-1.1,True,True,True,False,4096,4096,
 fastrouter,alibaba/happywan,True,True,True,False,4096,4096,4096
@@ -2030,7 +1844,6 @@ fastrouter,google/gemini-4-hydrogen,True,True,True,False,1048576,1048576,65536
 fastrouter,google/gemini-4-neon,True,True,True,False,1048576,1048576,65536
 fastrouter,google/gemini-decision-1,True,True,True,False,262144,262144,4096
 fastrouter,google/gemini-decision-2,True,True,True,False,262144,262144,4096
-fastrouter,google/gemini-embedding-001,False,False,False,False,2048,2048,
 fastrouter,google/gemini-helium,True,True,True,False,1048576,1048576,65536
 fastrouter,google/gemini-nano-banana-2.1,True,True,True,False,131072,131072,32768
 fastrouter,google/gemini-nano-banana-3,True,True,True,False,131072,131072,32768
@@ -2160,11 +1973,6 @@ fastrouter,openai/gpt-transcribe,True,True,False,False,4096,4096,4096
 fastrouter,openai/o1,True,True,True,False,200000,200000,100000
 fastrouter,openai/o3-mini,True,True,False,False,200000,200000,100000
 fastrouter,openai/o4-mini,True,True,True,False,200000,200000,100000
-fastrouter,openai/omni-moderation-latest,False,False,False,False,4096,4096,1
-fastrouter,openai/tts-1,False,False,False,False,4096,4096,4096
-fastrouter,openai/tts-1-hd,False,False,False,False,4096,4096,4096
-fastrouter,openai/whisper-1,False,False,False,False,,,
-fastrouter,openai/whisper-large-v3,False,False,False,False,4096,4096,4096
 fastrouter,perceptron/perceptron-mk1,True,True,True,False,32768,32768,8192
 fastrouter,perceptron/perceptron-mk1.5,True,True,True,False,36864,36864,8192
 fastrouter,perplexity/pplx-decider-v1.2,True,True,True,False,262144,262144,4096
@@ -2185,7 +1993,6 @@ fastrouter,qwen/qwen3-235b-a22b-instruct-2507,True,True,False,False,262144,26214
 fastrouter,Qwen/Qwen3-30B-A3B,True,True,False,False,40960,40960,40960
 fastrouter,qwen/qwen3-32b,True,True,False,False,40960,40960,
 fastrouter,qwen/qwen3-coder-480b-a35b-instruct-turbo,True,True,False,False,262144,262144,65536
-fastrouter,qwen/qwen3-embedding-8b,False,False,False,False,32768,32768,
 fastrouter,qwen/qwen3-next-80b-a3b-instruct,True,True,False,False,262144,262144,131072
 fastrouter,qwen/qwen3-vl-235b-a22b-instruct,True,True,True,False,262144,262144,131072
 fastrouter,qwen/qwen3-vl-30b-a3b-instruct,True,True,True,False,262144,262144,131072
@@ -2497,8 +2304,6 @@ llmgateway,gemini-4-hydrogen,True,True,True,True,1048576,1048576,65536
 llmgateway,gemini-4-neon,True,True,True,True,1048576,1048576,65536
 llmgateway,gemini-decision-1,False,False,True,False,262144,262144,
 llmgateway,gemini-decision-2,False,False,True,False,262144,262144,
-llmgateway,gemini-embedding-001,False,False,False,False,2048,2048,
-llmgateway,gemini-embedding-2,False,False,False,False,8192,8192,
 llmgateway,gemini-helium,True,True,True,True,1048576,1048576,65536
 llmgateway,gemini-nano-banana-2.1,True,True,True,False,131072,131072,
 llmgateway,gemini-nano-banana-3,True,True,True,False,131072,131072,
@@ -2731,9 +2536,6 @@ llmgateway,qwen3-14b,True,True,False,False,16384,16384,
 llmgateway,qwen3-30b-a3b,True,True,False,False,8192,8192,
 llmgateway,qwen3-32b,True,True,False,False,32768,32768,
 llmgateway,qwen3-coder-flash,True,True,False,False,997952,997952,
-llmgateway,qwen3-embedding-0.6b,False,False,False,False,32768,32768,
-llmgateway,qwen3-embedding-8b,False,False,False,False,32768,32768,
-llmgateway,qwen3-tts-1.7b,False,False,False,False,10000,10000,
 llmgateway,qwen3-vl-235b-a22b-instruct,True,True,True,False,262144,262144,
 llmgateway,qwen3-vl-30b-a3b-instruct,True,True,True,False,262144,262144,
 llmgateway,qwen3-vl-plus,True,True,True,False,262144,262144,
@@ -2787,10 +2589,7 @@ llmgateway,sonar,True,True,False,False,130000,130000,
 llmgateway,step-3.7-flash,True,True,True,False,262144,262144,
 llmgateway,step-5,True,True,True,False,1048576,1048576,
 llmgateway,step-5-preview,True,True,True,False,1000000,1000000,
-llmgateway,text-multilingual-embedding-002,False,False,False,False,2048,2048,
 llmgateway,titan-embed-text-v2,True,True,False,False,8192,8192,
-llmgateway,tts-1,False,False,False,False,4096,4096,
-llmgateway,tts-1-hd,False,False,False,False,4096,4096,
 llmgateway,veed-fabric-1-0,True,True,True,False,2000,2000,
 llmgateway,veed-fabric-1-0-fast,True,True,True,False,2000,2000,
 llmgateway,veo-3.1-fast-generate-preview,False,False,True,False,32768,32768,
@@ -2806,7 +2605,6 @@ llmgateway,wan-2-7-image,True,True,True,False,5000,5000,
 llmgateway,wan-2-7-image-pro,True,True,True,False,5000,5000,
 llmgateway,wan-3-0-video,True,True,True,False,20000,20000,
 llmgateway,wan-3-0-video-prime,True,True,True,False,20000,20000,
-llmgateway,whisper-large-v3-turbo,False,False,False,False,,,
 llmgateway,z-image-turbo,True,True,False,False,,,
 meganova-ai,Alibaba/wan2.6-i2v,True,True,False,False,,,
 meganova-ai,Alibaba/wan2.6-i2v-flash,True,True,False,False,,,
@@ -2898,12 +2696,6 @@ meganova-ai,BruhzWater/Sapphira-L3.3-70b-0.1,True,True,False,False,65536,65536,
 meganova-ai,Bytedance/seedream-4-0-250828,True,True,False,False,,,
 meganova-ai,Bytedance/seedream-4-5-251128,True,True,False,False,,,
 meganova-ai,Bytedance/seedream-5-0-lite-260128,True,True,False,False,,,
-meganova-ai,Byteplus/seedance-1-0-lite-i2v-250428,False,False,False,False,,,
-meganova-ai,Byteplus/seedance-1-0-lite-t2v-250428,False,False,False,False,,,
-meganova-ai,Byteplus/seedance-1-0-pro-250528,False,False,False,False,,,
-meganova-ai,Byteplus/seedance-2-0-260128,False,False,False,False,,,
-meganova-ai,Byteplus/seedance-2-0-fast-260128,False,False,False,False,,,
-meganova-ai,Byteplus/seedance-2-0-mini-260615,False,False,False,False,,,
 meganova-ai,deepseek-ai/DeepSeek-R1-0528,True,True,False,False,163840,163840,
 meganova-ai,deepseek-ai/DeepSeek-V3-0324,True,True,False,False,163840,163840,
 meganova-ai,deepseek-ai/DeepSeek-V3.1,True,True,False,False,163840,163840,
@@ -2943,10 +2735,6 @@ meganova-ai,gemini/gemini-4-hydrogen,True,True,True,False,1048576,1048576,65536
 meganova-ai,gemini/gemini-4-neon,True,True,True,False,1048576,1048576,65536
 meganova-ai,gemini/gemini-helium,True,True,True,False,1048576,1048576,65536
 meganova-ai,google/gemma-4-31b-it,True,True,True,False,131072,131072,
-meganova-ai,Google/veo-3.1,False,False,False,False,,,
-meganova-ai,Google/veo-3.1-fast,False,False,False,False,,,
-meganova-ai,Google/veo-3.1-fast-i2v,False,False,False,False,,,
-meganova-ai,Google/veo-3.1-i2v,False,False,False,False,,,
 meganova-ai,Lykon/dreamshaper-8,True,True,False,False,,,
 meganova-ai,meganova-ai/manta-flash-1.0,True,True,False,False,16384,16384,
 meganova-ai,meganova-ai/manta-mini-1.0,True,True,False,False,8192,8192,
@@ -3008,7 +2796,6 @@ meganova-ai,openai/gpt-6.2-sol-pro,True,True,True,False,1050000,1050000,128000
 meganova-ai,openai/gpt-6.3-astra,True,True,True,False,1050000,922000,128000
 meganova-ai,Qwen/Qwen2.5-VL-32B-Instruct,True,True,True,False,16384,16384,
 meganova-ai,Qwen/Qwen3-235B-A22B-Instruct-2507,True,True,False,False,262144,262144,
-meganova-ai,Qwen/Qwen3-Embedding-8B,False,False,False,False,,,
 meganova-ai,Qwen/Qwen3-VL-Flash,True,True,True,False,262144,262144,
 meganova-ai,Qwen/Qwen3-VL-Plus,True,True,True,False,262144,262144,
 meganova-ai,Qwen/Qwen3.5-Plus,True,True,True,False,1000000,1000000,
@@ -3024,7 +2811,6 @@ meganova-ai,Sao10K/L3-8B-Stheno-v3.2,True,True,False,False,8192,8192,
 meganova-ai,Sao10K/L3.1-70B-Euryale-v2.2,True,True,False,False,131072,131072,
 meganova-ai,Sao10K/L3.3-70B-Euryale-v2.3,True,True,False,False,131072,131072,
 meganova-ai,Steelskull/L3.3-MS-Nevoria-70b,True,True,False,False,65536,65536,
-meganova-ai,Systran/faster-whisper-large-v3,False,False,False,False,,,
 meganova-ai,TheDrummer/Artemis-31B-v1.2,True,True,False,False,65536,65536,16384
 meganova-ai,TheDrummer/Cydonia-24B-v4.1,True,True,False,False,131072,131072,
 meganova-ai,TheDrummer/Cydonia-24B-v4.3,True,True,False,False,131072,131072,
@@ -3175,8 +2961,6 @@ naga-ac,anthropic/claude-sonnet-5.6-low,True,True,True,False,1000000,,
 naga-ac,anthropic/claude-sonnet-5.6-medium,True,True,True,False,1000000,,
 naga-ac,anthropic/claude-sonnet-5.6-xhigh,True,True,True,False,1000000,,
 naga-ac,assemblyai/assemblyai-stt-3-7,True,True,False,False,,,
-naga-ac,assemblyai/assemblyai-tts-1,False,False,False,False,,,
-naga-ac,assemblyai/assemblyai-tts-1-1,False,False,False,False,,,
 naga-ac,assemblyai/universal-2,True,True,False,False,,,
 naga-ac,assemblyai/universal-3-5-pro,True,True,False,False,,,
 naga-ac,assemblyai/universal-3-6-pro,True,True,False,False,,,
@@ -3385,7 +3169,6 @@ naga-ac,google/gemini-4-argon,True,True,True,False,1048576,1048576,
 naga-ac,google/gemini-4-carbon,True,True,True,False,1048576,1048576,
 naga-ac,google/gemini-4-hydrogen,True,True,True,False,1048576,1048576,
 naga-ac,google/gemini-4-neon,True,True,True,False,1048576,1048576,
-naga-ac,google/gemini-embedding-001,False,False,False,False,2048,2048,
 naga-ac,google/gemini-embedding-2,False,False,True,False,8192,8192,
 naga-ac,google/gemini-embedding-2-preview,False,False,True,False,8192,8192,
 naga-ac,google/gemini-helium,True,True,True,False,1048576,1048576,
@@ -3433,7 +3216,6 @@ naga-ac,humansand/ampersand-v0.1,True,True,False,False,1000000,1000000,
 naga-ac,ibm/granite-4.0-h-small,True,True,False,False,131072,131072,
 naga-ac,ibm/granite-4.1-8b,True,True,False,False,131072,131072,
 naga-ac,ibm/granite-4.2-8b,True,True,False,False,131072,131072,
-naga-ac,ibm/granite-embedding-278m-multilingual,False,False,False,False,512,512,
 naga-ac,ibm/granite-speech-4.1-2b,True,True,False,False,,,
 naga-ac,ibm/granite-vision-4.1-4b,True,True,True,False,131072,131072,
 naga-ac,ideogram/ideogram-upscale,True,True,True,False,,,
@@ -3466,7 +3248,6 @@ naga-ac,inference-net/schematron-v2-turbo,True,True,False,False,128000,128000,
 naga-ac,interfaze/interfaze-beta,True,True,True,False,1000000,1000000,
 naga-ac,inworld/inworld-stt-1,True,True,False,False,,,
 naga-ac,inworld/inworld-stt-1.5,True,True,False,False,,,
-naga-ac,inworld/inworld-tts-1.5-max,False,False,False,False,,,
 naga-ac,inworld/inworld-tts-2,True,True,False,False,,,
 naga-ac,inworld/inworld-tts-2-flash,True,True,False,False,,,
 naga-ac,kling/kling-ai-avatar,True,True,True,False,,,
@@ -3635,7 +3416,6 @@ naga-ac,mistralai/mistral-embed-2312,True,True,False,False,8192,8192,
 naga-ac,mistralai/mistral-large-2512,True,True,True,False,262144,262144,
 naga-ac,mistralai/mistral-large-4-0,True,True,True,False,524288,524288,
 naga-ac,mistralai/mistral-medium-3-5,True,True,True,False,262144,262144,
-naga-ac,mistralai/mistral-moderation-2603,False,False,False,False,128000,128000,
 naga-ac,mistralai/mistral-small-2501,True,True,False,False,32768,32768,
 naga-ac,mistralai/mistral-small-2503,True,True,True,False,128000,128000,
 naga-ac,mistralai/mistral-small-2506,True,True,True,False,,,
@@ -3765,11 +3545,6 @@ naga-ac,openai/gpt-oss-safeguard-20b,True,True,False,False,131072,131072,
 naga-ac,openai/gpt-transcribe,True,True,False,False,,,
 naga-ac,openai/o3-pro,True,True,True,False,200000,200000,
 naga-ac,openai/omni-moderation-2024-09-26,False,False,True,False,,,
-naga-ac,openai/tts-1,False,False,False,False,,,
-naga-ac,openai/tts-1-hd,False,False,False,False,,,
-naga-ac,openai/whisper-1,False,False,False,False,,,
-naga-ac,openai/whisper-large-v3,False,False,False,False,,,
-naga-ac,openai/whisper-large-v3-turbo,False,False,False,False,,,
 naga-ac,openmoss/moss-image-sft-1.0,True,True,False,False,,,
 naga-ac,paperinstruments/ultramarine-1-flash,True,True,True,False,1048576,1048576,
 naga-ac,particle-ai/particle-1,True,True,True,False,1048576,1048576,
@@ -3880,12 +3655,8 @@ naga-ac,qwen/qwen3-coder,True,True,False,False,262144,262144,
 naga-ac,qwen/qwen3-coder-30b-a3b-instruct,True,True,False,False,262144,262144,
 naga-ac,qwen/qwen3-coder-flash,True,True,False,False,1000000,1000000,
 naga-ac,qwen/qwen3-coder-next,True,True,False,False,262144,262144,
-naga-ac,qwen/qwen3-embedding-0.6b,False,False,False,False,32768,32768,
-naga-ac,qwen/qwen3-embedding-4b,False,False,False,False,32768,32768,
-naga-ac,qwen/qwen3-embedding-8b,False,False,False,False,40960,40960,
 naga-ac,qwen/qwen3-next-80b-a3b-instruct,True,True,False,False,262144,262144,
 naga-ac,qwen/qwen3-tts-0.6b,True,True,False,False,,,
-naga-ac,qwen/qwen3-tts-1.7b,False,False,False,False,,,
 naga-ac,qwen/qwen3-vl-235b-a22b-instruct,True,True,True,False,262144,262144,
 naga-ac,qwen/qwen3-vl-30b-a3b-instruct,True,True,True,False,262144,262144,
 naga-ac,qwen/qwen3-vl-30b-a3b-thinking,True,True,True,False,262144,262144,
@@ -3910,7 +3681,6 @@ naga-ac,qwen/qwen3.6-plus,True,True,True,False,1000000,1000000,
 naga-ac,qwen/qwen3.7-flash,True,True,True,False,1000000,1000000,
 naga-ac,qwen/qwen3.7-max,True,True,True,False,1000000,1000000,
 naga-ac,qwen/qwen3.7-plus,True,True,True,False,1000000,1000000,
-naga-ac,qwen/qwen3.7-text-embedding,False,False,False,False,128000,128000,
 naga-ac,qwen/qwen3.8-2.4t-a95b,True,True,False,False,1048576,1048576,
 naga-ac,qwen/qwen3.8-27b,True,True,True,False,1000000,1000000,
 naga-ac,qwen/qwen3.8-flash,True,True,True,False,1000000,1000000,
@@ -3986,7 +3756,6 @@ naga-ac,retro-diffusion/rd-plus,True,True,True,False,,,
 naga-ac,retro-diffusion/rd-tile,True,True,True,False,,,
 naga-ac,ricursiveai/ripple-65b-preview,True,True,False,False,131072,131072,
 naga-ac,rundiffusion/juggernaut-flux-base,False,False,True,False,,,
-naga-ac,rundiffusion/juggernaut-flux-lightning,False,False,False,False,,,
 naga-ac,rundiffusion/juggernaut-flux-pro,False,False,True,False,,,
 naga-ac,rundiffusion/rundiffusion-photo-flux,True,True,False,False,,,
 naga-ac,runway/aleph-2,True,True,False,False,,,
@@ -4142,7 +3911,6 @@ naga-ac,x-ai/grok-imagine-video-1.5,True,True,True,False,,,
 naga-ac,x-ai/grok-imagine-video-1.5-lite,True,True,True,False,,,
 naga-ac,x-ai/grok-stt-1.0,True,True,False,False,,,
 naga-ac,x-ai/grok-stt-2.0,True,True,False,False,,,
-naga-ac,x-ai/grok-voice-tts-1.0,False,False,False,False,,,
 naga-ac,xiaomi/mimo-v2.5,True,True,True,False,1050000,1050000,
 naga-ac,xiaomi/mimo-v2.5-asr,True,True,True,False,,,
 naga-ac,xiaomi/mimo-v2.5-pro,True,True,False,False,1050000,1050000,
@@ -4251,12 +4019,7 @@ nara,no-think/claude-sonnet-5.5,True,True,True,False,1000000,1000000,128000
 nara,qwen3.8-flash,True,True,False,False,128000,,
 nara,qwen4-35b,True,True,False,False,128000,,
 nara,qwen4-35b-abliterated,True,True,False,False,128000,,
-nara,seedance-2.0-mini-turbo,False,False,False,False,128000,,
-nara,seedance-2.5,False,False,False,False,128000,,
-nara,seedance-2.6,False,False,False,False,128000,,
-nara,seedance-2.6-flash,False,False,False,False,128000,,
 nara,subq-savant-1.5,True,True,False,False,128000,,
-nara,veo-3.1,False,False,False,False,128000,,
 neosantara,agnes-2.5-flash,True,True,False,False,1048576,1048576,8192
 neosantara,agnes-3.0-flash,True,True,False,False,1048576,1048576,8192
 neosantara,agnes-image-2.0-flash,True,True,False,False,,,4096
@@ -4423,8 +4186,6 @@ neosantara,gemini-4-neon-high,True,True,True,True,1048576,1048576,8192
 neosantara,gemini-4-neon-low,True,True,True,True,1048576,1048576,8192
 neosantara,gemini-4-neon-medium,True,True,True,True,1048576,1048576,8192
 neosantara,gemini-4-neon-xhigh,True,True,True,True,1048576,1048576,8192
-neosantara,gemini-embedding-001,False,False,False,False,2048,2048,4096
-neosantara,gemini-embedding-2,False,False,False,False,8192,8192,4096
 neosantara,gemini-helium,True,True,True,True,1048576,1048576,8192
 neosantara,gemini-helium-high,True,True,True,True,1048576,1048576,8192
 neosantara,gemini-helium-low,True,True,True,True,1048576,1048576,8192
@@ -4725,7 +4486,6 @@ neosantara,no-think/claude-sonnet-5.5-max,True,True,True,False,200000,1000000,81
 neosantara,no-think/claude-sonnet-5.5-medium,True,True,True,False,200000,1000000,8192
 neosantara,no-think/claude-sonnet-5.5-xhigh,True,True,True,False,200000,1000000,8192
 neosantara,north-mini-code,True,True,False,False,256000,256000,4096
-neosantara,nusa-embedding-0001,False,False,False,False,,,4096
 neosantara,nv-embed-v1,True,True,False,False,32768,32768,4096
 neosantara,pixel-canary,True,True,False,False,262144,262144,8192
 neosantara,qwen-3.8-27b-nvfp4,True,True,False,False,262144,262144,8192
@@ -4761,8 +4521,6 @@ neosantara,step-3.7-flash-free-medium,True,True,True,False,256000,,8192
 neosantara,tinsel-alpha,True,True,False,False,1048576,1048576,8192
 neosantara,tinsel-alpha-max,True,True,False,False,1048576,,8192
 neosantara,titan-image-g1,True,True,False,False,,,4096
-neosantara,whisper-large-v3,False,False,False,False,,,4096
-neosantara,whisper-large-v3-turbo,False,False,False,False,,,4096
 novita.ai,deepseek/deepseek-v4-flash-0731,True,True,False,False,128000,,393216
 novita.ai,deepseek/deepseek-v4-pro,True,True,False,False,128000,,393216
 novita.ai,deepseek/deepseek-v4-pro-0813,True,True,False,False,128000,,393216
@@ -5398,14 +5156,9 @@ nvidia,ai21labs/jamba-1.5-large-instruct,True,True,False,False,,,
 nvidia,aisingapore/sea-lion-7b-instruct,True,True,False,False,,,
 nvidia,baai/bge-m3,True,True,False,False,,,
 nvidia,bigcode/starcoder2-15b,True,True,False,False,,,
-nvidia,black-forest-labs/flux.1-dev,False,False,False,False,,,
-nvidia,black-forest-labs/flux.1-kontext-dev,False,False,False,False,,,
-nvidia,black-forest-labs/flux.1-schnell,False,False,False,False,,,
-nvidia,black-forest-labs/flux.2-klein-4b,False,False,False,False,,,
 nvidia,databricks/dbrx-instruct,True,True,False,False,,,
 nvidia,deepseek-ai/deepseek-coder-6.7b-instruct,True,True,False,False,,,
 nvidia,deepseek-ai/deepseek-v4-flash-0731,True,True,False,False,,,
-nvidia,fastpitch,False,False,False,False,,,
 nvidia,google/codegemma-1.1-7b,True,True,False,False,,,
 nvidia,google/codegemma-7b,True,True,False,False,,,
 nvidia,google/deplot,True,True,False,False,,,
@@ -5419,7 +5172,6 @@ nvidia,ibm/granite-3.0-3b-a800m-instruct,True,True,False,False,,,
 nvidia,ibm/granite-3.0-8b-instruct,True,True,False,False,,,
 nvidia,ibm/granite-34b-code-instruct,True,True,False,False,,,
 nvidia,ibm/granite-8b-code-instruct,True,True,False,False,,,
-nvidia,llama-nemotron-embed-1b-v2,False,False,False,False,,,
 nvidia,meta/codellama-70b,True,True,False,False,,,
 nvidia,meta/llama-3.1-70b-instruct,True,True,False,False,,,
 nvidia,meta/llama-3.1-8b-instruct,True,True,False,False,,,
@@ -5442,12 +5194,7 @@ nvidia,mistralai/mistral-large-2-instruct,True,True,False,False,,,
 nvidia,mistralai/mistral-nemotron,True,True,False,False,,,
 nvidia,mistralai/mixtral-8x22b-v0.1,True,True,False,False,,,
 nvidia,moonshotai/kimi-k2.6,True,True,True,False,,,
-nvidia,nemotron-3-embed-1b,False,False,False,False,,,
-nvidia,nemotron-3.5-embed-1b,False,False,False,False,,,
-nvidia,nemotron-3.5-embed-8b,False,False,False,False,,,
-nvidia,nv-embedqa-e5-v5,False,False,False,False,,,
 nvidia,nv-mistralai/mistral-nemo-12b-instruct,True,True,False,False,,,
-nvidia,nv-rerankqa-mistral-4b-v3,False,False,False,False,,,
 nvidia,nvidia/ai-synthetic-video-detector,True,True,False,False,,,
 nvidia,nvidia/cosmos-reason2-8b,True,True,False,False,,,
 nvidia,nvidia/embed-qa-4,True,True,False,False,,,
@@ -5495,12 +5242,9 @@ nvidia,nvidia/riva-translate-4b-instruct-v2,True,True,False,False,,,
 nvidia,nvidia/vila,True,True,False,False,,,
 nvidia,openai/gpt-oss-120b,True,True,False,False,,,
 nvidia,openai/gpt-oss-20b,True,True,False,True,,,
-nvidia,openai/whisper-large-v3,False,False,False,False,,,
-nvidia,parakeet-ctc-1.1b-asr,False,False,False,False,,,
 nvidia,poolside/laguna-xs-2.1,True,True,False,False,,,
 nvidia,snowflake/arctic-embed-l,True,True,False,False,,,
 nvidia,stepfun-ai/step-3.7-flash,True,True,True,False,,,
-nvidia,tacotron2,False,False,False,False,,,
 nvidia,thinkingmachines/inkling,True,True,False,False,,,
 nvidia,writer/palmyra-creative-122b,True,True,False,False,,,
 nvidia,writer/palmyra-fin-70b-32k,True,True,False,False,,,
@@ -5520,8 +5264,6 @@ openrouter,aion-labs/aion-3.5-mini-high,True,True,False,False,262144,,32768
 openrouter,aion-labs/aion-3.5-mini-low,True,True,False,False,262144,,32768
 openrouter,aion-labs/aion-3.5-mini-max,True,True,False,False,262144,,32768
 openrouter,aion-labs/aion-rp-llama-3.1-8b,True,True,False,False,32768,32768,29491
-openrouter,alibaba/wan-3.0,False,False,False,False,,,
-openrouter,alibaba/wan-3.0-prime,False,False,False,False,,,
 openrouter,amazon/ergo-1.0,True,True,False,False,1048576,1048576,131072
 openrouter,amazon/ergo-1.0:tee,True,True,False,False,1048576,1048576,131072
 openrouter,amazon/nova-2-lite-v1,True,True,True,False,1000000,1000000,65535
@@ -5628,7 +5370,6 @@ openrouter,anthropic/claude-sonnet-5.6-low,True,True,True,False,1000000,,128000
 openrouter,anthropic/claude-sonnet-5.6-max,True,True,True,False,1000000,,128000
 openrouter,anthropic/claude-sonnet-5.6-medium,True,True,True,False,1000000,,128000
 openrouter,anthropic/claude-sonnet-5.6-xhigh,True,True,True,False,1000000,,128000
-openrouter,baai/bge-m3,False,False,False,False,,,
 openrouter,baidu/ernie-5.5-flash-preview,True,True,False,False,1024000,1024000,921600
 openrouter,baidu/ernie-5.5-flash-preview-high,True,True,False,False,1024000,,921600
 openrouter,baidu/ernie-5.5-flash-preview-low,True,True,False,False,1024000,,921600
@@ -5644,9 +5385,6 @@ openrouter,baseten/elephant-1,True,True,True,False,16384,,14745
 openrouter,baseten/groundhog-1,True,True,True,False,131072,,117964
 openrouter,baseten/joey-1,True,True,True,False,16384,,14745
 openrouter,baseten/mammoth-1,True,True,True,False,16384,,14745
-openrouter,black-forest-labs/flux.2-flex,False,False,False,False,,,
-openrouter,black-forest-labs/flux.2-max,False,False,False,False,,,
-openrouter,black-forest-labs/flux.2-pro,False,False,False,False,,,
 openrouter,bytedance-seed/seed-2-1-turbo,True,True,True,False,262144,262144,235929
 openrouter,bytedance-seed/seed-2.0-lite,True,True,True,False,262144,262144,131072
 openrouter,bytedance-seed/seed-2.0-lite-high,True,True,True,False,262144,,131072
@@ -5660,8 +5398,6 @@ openrouter,bytedance-seed/seed-2.0-mini-low,True,True,True,False,262144,,131072
 openrouter,bytedance-seed/seed-2.0-mini-medium,True,True,True,False,262144,,131072
 openrouter,bytedance-seed/seed-2.0-mini-minimal,True,True,True,False,262144,,131072
 openrouter,bytedance-seed/seed-2.0-mini-none,True,True,True,False,262144,,131072
-openrouter,bytedance/seedance-2.0,False,False,False,False,,,
-openrouter,bytedance/seedance-2.5,False,False,False,False,,,
 openrouter,bytedance/ui-tars-1.5-7b,True,True,True,False,128000,128000,2048
 openrouter,celeris/celeris-1.1-decision,True,True,False,False,131072,,117964
 openrouter,cloudflare/clairic,True,True,True,False,65536,,58982
@@ -5675,10 +5411,6 @@ openrouter,cohere/command-a-plus,True,True,True,False,192000,192000,64000
 openrouter,cohere/command-r-08-2024,True,True,False,False,128000,128000,4000
 openrouter,cohere/command-r-plus-08-2024,True,True,False,False,128000,128000,4000
 openrouter,cohere/command-r7b-12-2024,True,True,False,False,128000,128000,4000
-openrouter,cohere/rerank-4-fast,False,False,False,False,,,
-openrouter,cohere/rerank-4-pro,False,False,False,False,,,
-openrouter,cohere/rerank-v3.5,False,False,False,False,,,
-openrouter,deepgram/nova-3,False,False,False,False,,,
 openrouter,deepseek/deepseek-chat,True,True,False,False,163840,163840,16000
 openrouter,deepseek/deepseek-chat-v3-0324,True,True,False,False,163840,163840,147456
 openrouter,deepseek/deepseek-chat-v3.1,True,True,False,False,163840,163840,147456
@@ -5741,7 +5473,6 @@ openrouter,fireworks/ember-1-high,True,True,True,False,1048576,,943718
 openrouter,fireworks/ember-1-low,True,True,True,False,1048576,,943718
 openrouter,fireworks/ember-1-max,True,True,True,False,1048576,,943718
 openrouter,fireworks/ember-1-none,True,True,True,False,1048576,,943718
-openrouter,google/chirp-3,False,False,False,False,,,
 openrouter,google/gemini-2.5-flash-image,True,True,True,False,32768,32768,8192
 openrouter,google/gemini-2.5-flash-lite,True,True,True,False,1048576,1048576,65535
 openrouter,google/gemini-2.5-pro-preview,True,True,True,False,1048576,1048576,65536
@@ -5752,12 +5483,10 @@ openrouter,google/gemini-3-flash-preview-medium,True,True,True,False,1048576,,65
 openrouter,google/gemini-3-flash-preview-minimal,True,True,True,False,1048576,,65536
 openrouter,google/gemini-3-flash-preview-none,True,True,True,False,1048576,,65536
 openrouter,google/gemini-3-pro-image,True,True,True,False,131072,131072,32768
-openrouter,google/gemini-3-pro-image-preview,False,False,False,False,65536,,
 openrouter,google/gemini-3.1-flash-image,True,True,True,False,131072,131072,58982
 openrouter,google/gemini-3.1-flash-image-high,True,True,True,False,131072,,58982
 openrouter,google/gemini-3.1-flash-image-minimal,True,True,True,False,131072,,58982
 openrouter,google/gemini-3.1-flash-image-none,True,True,True,False,131072,,58982
-openrouter,google/gemini-3.1-flash-image-preview,False,False,False,False,65536,,
 openrouter,google/gemini-3.1-flash-lite,True,True,True,False,1048576,1048576,65536
 openrouter,google/gemini-3.1-flash-lite-high,True,True,True,False,1048576,,65536
 openrouter,google/gemini-3.1-flash-lite-image,True,True,True,False,65536,65536,58982
@@ -5825,17 +5554,12 @@ openrouter,google/gemini-4-neon-medium,True,True,True,False,1048576,,943718
 openrouter,google/gemini-4-neon-xhigh,True,True,True,False,1048576,,943718
 openrouter,google/gemini-decision-1,True,True,True,False,262144,,235929
 openrouter,google/gemini-decision-2,True,True,True,False,262144,,235929
-openrouter,google/gemini-embedding-001,False,False,False,False,,,
-openrouter,google/gemini-embedding-2,False,False,False,False,,,
-openrouter,google/gemini-embedding-2-preview,False,False,False,False,,,
 openrouter,google/gemini-helium,True,True,True,False,1048576,1048576,65536
 openrouter,google/gemini-helium-high,True,True,True,False,1048576,,65536
 openrouter,google/gemini-helium-low,True,True,True,False,1048576,,65536
 openrouter,google/gemini-helium-medium,True,True,True,False,1048576,,65536
 openrouter,google/gemini-helium-minimal,True,True,True,False,1048576,,65536
 openrouter,google/gemini-helium-xhigh,True,True,True,False,1048576,,65536
-openrouter,google/gemini-nano-banana-2.1,False,False,False,False,65536,,
-openrouter,google/gemini-nano-banana-3,False,False,False,False,131072,,
 openrouter,google/gemini-omni-1.1-flash,True,True,True,False,131072,131072,65536
 openrouter,google/gemini-omni-1.1-flash-high,True,True,True,False,131072,,65536
 openrouter,google/gemini-omni-1.1-flash-low,True,True,True,False,131072,,65536
@@ -5854,9 +5578,6 @@ openrouter,google/gemma-4-31b-it:tee,True,True,True,False,262144,262144,235929
 openrouter,google/lyria-3-clip-preview,True,True,True,False,1048576,1048576,65536
 openrouter,google/lyria-3-pro-preview,True,True,True,False,1048576,1048576,65536
 openrouter,google/lyria-4,True,True,False,False,1048576,1048576,65536
-openrouter,google/veo-3.1,False,False,False,False,,,
-openrouter,google/veo-3.1-fast,False,False,False,False,,,
-openrouter,google/veo-3.1-lite,False,False,False,False,,,
 openrouter,gryphe/mythomax-l2-13b,True,True,False,False,4096,4096,3686
 openrouter,heygen/heygen-decision-1,True,True,True,False,262144,,235929
 openrouter,heygen/heygen-decision-1-turbo,True,True,True,False,262144,,235929
@@ -5872,10 +5593,7 @@ openrouter,inference-net/schematron-v2-small,True,True,False,False,128000,128000
 openrouter,inference-net/schematron-v2-turbo,True,True,False,False,128000,128000,8192
 openrouter,jaredpalmer/kev-4b,True,True,False,False,8192,,7372
 openrouter,juice/juice-1,True,True,True,False,32000,32000,28800
-openrouter,krea/k3-edit,False,False,False,False,,,
 openrouter,kt/midm-k-3.0-pro,True,True,False,False,261795,261795,235615
-openrouter,kwaivgi/kling-v3.0-pro,False,False,False,False,,,
-openrouter,kwaivgi/kling-v3.0-std,False,False,False,False,,,
 openrouter,langchain/raven-1:free,True,True,False,False,5000000,,4500000
 openrouter,levanto/sage2,True,True,False,False,32768,,29491
 openrouter,liquid/d1-ultra,True,True,True,False,32768,,29491
@@ -5947,14 +5665,9 @@ openrouter,meta/muse-wonder-max,True,True,True,False,1048576,,943718
 openrouter,meta/muse-wonder-medium,True,True,True,False,1048576,,943718
 openrouter,meta/muse-wonder-minimal,True,True,True,False,1048576,,943718
 openrouter,meta/muse-wonder-xhigh,True,True,True,False,1048576,,943718
-openrouter,microsoft/mai-image-2.6,False,False,False,False,,,
-openrouter,microsoft/mai-image-2.6-flash,False,False,False,False,,,
-openrouter,microsoft/mai-transcribe-1.5,False,False,False,False,,,
 openrouter,microsoft/microsoft-decision-1,True,True,False,False,32768,,29491
 openrouter,microsoft/microsoft-decision-1.1,True,True,True,False,32768,,29491
 openrouter,microsoft/phi-4,True,True,False,False,16384,16384,14745
-openrouter,minimax/hailuo-3,False,False,False,False,,,
-openrouter,minimax/hailuo-3-max,False,False,False,False,,,
 openrouter,minimax/minimax-m2.5,True,True,False,False,65536,65536,58982
 openrouter,minimax/minimax-m2.7,True,True,False,False,196608,196608,131072
 openrouter,minimax/minimax-m3,True,True,True,False,1048576,1048576,512000
@@ -5982,7 +5695,6 @@ openrouter,mistralai/mistral-5-nano,True,True,True,False,1048576,1048576,262144
 openrouter,mistralai/mistral-5-nano-high,True,True,True,False,1048576,,262144
 openrouter,mistralai/mistral-5-nano-low,True,True,True,False,1048576,,262144
 openrouter,mistralai/mistral-5-nano-max,True,True,True,False,1048576,,262144
-openrouter,mistralai/mistral-embed-2312,False,False,False,False,,,
 openrouter,mistralai/mistral-large-2512,True,True,True,False,262144,262144,209715
 openrouter,mistralai/mistral-large-4-0,True,True,True,False,1048576,1048576,262144
 openrouter,mistralai/mistral-large-4-0-high,True,True,True,False,1048576,,262144
@@ -5999,7 +5711,6 @@ openrouter,mistralai/mistral-small-2603-none,True,True,True,False,262144,,209715
 openrouter,mistralai/mistral-small-3.1-24b-instruct,True,True,True,False,128000,128000,102400
 openrouter,mistralai/mistral-small-3.2-24b-instruct,True,True,True,False,131072,131072,16384
 openrouter,mistralai/pixtral-large-2502,True,True,True,False,128000,128000,102400
-openrouter,mistralai/voxtral-mini-transcribe,False,False,False,False,,,
 openrouter,mistralai/voxtral-small-24b-2507,True,True,False,False,32768,32768,26214
 openrouter,moonshotai/kimi-k2.5,True,True,True,False,262144,262144,235929
 openrouter,moonshotai/kimi-k2.6,True,True,True,False,262144,262144,235929
@@ -6105,7 +5816,6 @@ openrouter,nvidia/nemotron-3.5-lightning,True,True,False,False,262144,262144,235
 openrouter,nvidia/nemotron-3.5-lightning:free,True,True,False,False,1000000,1000000,65536
 openrouter,nvidia/nemotron-3.5-super-vl,True,True,True,False,1048576,1048576,943718
 openrouter,nvidia/nemotron-3.5-super-vl:free,True,True,True,False,1000000,1000000,131072
-openrouter,nvidia/parakeet-tdt-0.6b-v3,False,False,False,False,,,
 openrouter,nvidia/switchyard,True,True,False,False,1000000,1000000,
 openrouter,openai/gpt-4.1,True,True,True,False,1047576,1047576,32768
 openrouter,openai/gpt-4.1-mini,True,True,True,False,1047576,1047576,32768
@@ -6120,7 +5830,6 @@ openrouter,openai/gpt-4o-mini-transcribe,False,False,True,False,,,
 openrouter,openai/gpt-4o-transcribe,False,False,True,False,,,
 openrouter,openai/gpt-5,True,True,True,False,400000,400000,128000
 openrouter,openai/gpt-5-high,True,True,True,False,400000,,128000
-openrouter,openai/gpt-5-image-mini,False,False,False,False,400000,,
 openrouter,openai/gpt-5-low,True,True,True,False,400000,,128000
 openrouter,openai/gpt-5-medium,True,True,True,False,400000,,128000
 openrouter,openai/gpt-5-mini,True,True,True,False,400000,400000,360000
@@ -6171,7 +5880,6 @@ openrouter,openai/gpt-5.3-codex-none,True,True,True,False,400000,,128000
 openrouter,openai/gpt-5.3-codex-xhigh,True,True,True,False,400000,,128000
 openrouter,openai/gpt-5.4,True,True,True,True,1050000,1050000,128000
 openrouter,openai/gpt-5.4-high,True,True,True,True,1050000,409600,128000
-openrouter,openai/gpt-5.4-image-2,False,False,False,False,272000,,
 openrouter,openai/gpt-5.4-low,True,True,True,True,1050000,409600,128000
 openrouter,openai/gpt-5.4-medium,True,True,True,True,1050000,409600,128000
 openrouter,openai/gpt-5.4-mini,True,True,True,False,400000,400000,128000
@@ -6343,9 +6051,6 @@ openrouter,openai/gpt-6.3-astra-xhigh,True,True,True,False,1050000,922000,128000
 openrouter,openai/gpt-audio,True,True,False,False,128000,128000,16384
 openrouter,openai/gpt-audio-mini,True,True,False,False,128000,128000,16384
 openrouter,openai/gpt-chat-latest,True,True,True,False,400000,400000,128000
-openrouter,openai/gpt-image-2.5-flare,False,False,False,False,,,
-openrouter,openai/gpt-image-2.5-sunburst,False,False,False,False,,,
-openrouter,openai/gpt-image-2.6-sunburst,False,False,False,False,,,
 openrouter,openai/gpt-oss-120b,True,True,False,False,131072,131072,117964
 openrouter,openai/gpt-oss-120b-high,True,True,False,False,131072,,117964
 openrouter,openai/gpt-oss-120b-low,True,True,False,False,131072,,117964
@@ -6359,12 +6064,6 @@ openrouter,openai/gpt-oss-20b-high,True,True,False,False,131072,,117964
 openrouter,openai/gpt-oss-20b-low,True,True,False,False,131072,,117964
 openrouter,openai/gpt-oss-20b-medium,True,True,False,False,131072,,117964
 openrouter,openai/gpt-oss-safeguard-20b,True,True,False,False,131072,131072,65536
-openrouter,openai/sora-2-pro,False,False,False,False,,,
-openrouter,openai/text-embedding-3-large,False,False,False,False,,,
-openrouter,openai/text-embedding-3-small,False,False,False,False,,,
-openrouter,openai/whisper-1,False,False,False,False,,,
-openrouter,openai/whisper-large-v3,False,False,False,False,,,
-openrouter,openai/whisper-large-v3-turbo,False,False,False,False,,,
 openrouter,openrouter/auto,True,True,True,False,2000000,2000000,65536
 openrouter,openrouter/auto-beta,True,True,True,False,2000000,2000000,65536
 openrouter,openrouter/auto-code,True,True,True,False,2000000,2000000,65536
@@ -6428,14 +6127,11 @@ openrouter,qwen/qwen3-30b-a3b,True,True,False,False,40960,40960,16384
 openrouter,qwen/qwen3-30b-a3b-instruct-2507,True,True,False,False,262144,262144,235929
 openrouter,qwen/qwen3-30b-a3b-instruct-2507:tee,True,True,False,False,262144,262144,65536
 openrouter,qwen/qwen3-32b,True,True,False,False,131072,131072,16384
-openrouter,qwen/qwen3-asr-flash-2026-02-10,False,False,False,False,,,
 openrouter,qwen/qwen3-coder,True,True,False,False,262144,262144,65536
 openrouter,qwen/qwen3-coder-30b-a3b-instruct,True,True,False,False,262144,262144,235929
 openrouter,qwen/qwen3-coder-flash,True,True,False,False,1000000,1000000,65536
 openrouter,qwen/qwen3-coder-next,True,True,False,False,262144,262144,235929
 openrouter,qwen/qwen3-coder-next:tee,True,True,False,False,262144,262144,65536
-openrouter,qwen/qwen3-embedding-4b,False,False,False,False,,,
-openrouter,qwen/qwen3-embedding-8b,False,False,False,False,,,
 openrouter,qwen/qwen3-next-80b-a3b-instruct,True,True,False,False,262144,262144,16384
 openrouter,qwen/qwen3-vl-235b-a22b-instruct,True,True,True,False,262144,262144,235929
 openrouter,qwen/qwen3-vl-30b-a3b-instruct,True,True,True,False,262144,262144,16384
@@ -6518,7 +6214,6 @@ openrouter,respan/span-01-lite,True,True,False,False,,,
 openrouter,respan/span-01-lite:free,True,True,False,False,,,
 openrouter,respan/span-02,True,True,True,False,131072,,117964
 openrouter,ricursiveai/ripple-65b-preview,True,True,False,False,131072,131072,117964
-openrouter,runway/gen-4.5,False,False,False,False,,,
 openrouter,sakana/fugu-max,True,True,True,False,1000000,1000000,128000
 openrouter,sakana/fugu-ultra,True,True,True,False,1000000,1000000,128000
 openrouter,sakana/fugu-ultra-high,True,True,True,False,1000000,,128000
@@ -6651,7 +6346,6 @@ openrouter,x-ai/grok-4.7-high,True,True,True,False,500000,,450000
 openrouter,x-ai/grok-4.7-low,True,True,True,False,500000,,450000
 openrouter,x-ai/grok-4.7-medium,True,True,True,False,500000,,450000
 openrouter,x-ai/grok-4.7-xhigh,True,True,True,False,500000,,450000
-openrouter,x-ai/grok-imagine-video-1.5,False,False,False,False,,,
 openrouter,xiaomi/mimo-v2.6-flash,True,True,True,False,1048576,1048576,131072
 openrouter,xiaomi/mimo-v2.6-flash-mopd,True,True,True,False,1048576,1048576,32768
 openrouter,xiaomi/mimo-v2.6-pro,True,True,True,False,1048576,1048576,131072
@@ -7353,9 +7047,6 @@ opper,deepinfra/Qwen/Qwen3-235B-A22B-Instruct-2507,True,True,False,False,262144,
 opper,deepinfra/Qwen/Qwen3-30B-A3B,True,True,False,False,40960,40960,
 opper,deepinfra/Qwen/Qwen3-32B,True,True,False,False,40960,40960,
 opper,deepinfra/Qwen/Qwen3-Coder-480B-A35B-Instruct-Turbo,True,True,False,False,262144,262144,
-opper,deepinfra/Qwen/Qwen3-Embedding-0.6B,False,False,False,False,32768,32768,
-opper,deepinfra/Qwen/Qwen3-Embedding-4B,False,False,False,False,32768,32768,
-opper,deepinfra/Qwen/Qwen3-Embedding-8B,False,False,False,False,32768,32768,
 opper,deepinfra/Qwen/Qwen3-Next-80B-A3B-Instruct,True,True,False,False,262144,262144,
 opper,deepinfra/Qwen/Qwen3-VL-235B-A22B-Instruct,True,True,True,False,262144,262144,
 opper,deepinfra/Qwen/Qwen3-VL-30B-A3B-Instruct,True,True,True,False,262144,262144,
@@ -7501,7 +7192,6 @@ opper,empiriolabs/qwen3-8-27b,True,True,True,False,262144,262144,
 opper,empiriolabs/qwen4-35b-a3b,True,True,True,False,1000000,1000000,
 opper,entrim/deepseek-ai/DeepSeek-V4.1-Flash-1017,True,True,True,False,1048576,1048576,
 opper,entrim/deepseek-ai/DeepSeek-V4.1-Flash-1214,True,True,True,False,1048576,1048576,
-opper,entrim/Qwen/Qwen3-Embedding-8B,False,False,False,False,32768,32768,
 opper,entrim/Qwen/Qwen3.8-27B,True,True,True,False,262144,262144,
 opper,entrim/zai-org/GLM-5.3,True,True,False,False,1048576,1048576,
 opper,entrim/zai-org/GLM-5.3-Flash,True,True,True,False,1048576,1048576,
@@ -7510,7 +7200,6 @@ opper,evroc/evroc/roc,True,True,False,False,,,
 opper,evroc/google/gemma-4-26B-A4B-it,True,True,True,False,,,
 opper,evroc/gpt-oss-120b,True,True,False,False,128000,128000,
 opper,evroc/mistralai/Mistral-Medium-3.5-128B,True,True,True,False,,,
-opper,evroc/qwen3-embedding-8b,False,False,False,False,,,
 opper,evroc/qwen3.8-27b,True,True,True,False,262144,262144,
 opper,evroc/thinkingmachines/Inkling-2-Mini,True,True,True,False,524288,524288,
 opper,evroc/thinkingmachines/Inkling-2-Small,True,True,True,False,524288,524288,
@@ -7622,8 +7311,6 @@ opper,gemini/gemini-4-argon,True,True,True,False,1048576,1048576,
 opper,gemini/gemini-4-carbon,True,True,True,False,1048576,1048576,
 opper,gemini/gemini-4-hydrogen,True,True,True,False,1048576,1048576,
 opper,gemini/gemini-4-neon,True,True,True,False,1048576,1048576,
-opper,gemini/gemini-embedding-001,False,False,False,False,2048,2048,
-opper,gemini/gemini-embedding-2,False,False,False,False,8192,8192,
 opper,gemini/gemini-flash-latest,True,True,True,False,1048576,1048576,
 opper,gemini/gemini-flash-lite-latest,True,True,True,False,1048576,1048576,
 opper,gemini/gemini-nano-banana-2.1,True,True,True,False,131072,131072,
@@ -8077,7 +7764,6 @@ opper,ovhcloud/laguna-xs-2.1,True,True,False,False,131072,131072,
 opper,ovhcloud/Mistral-Small-3.2-24B-Instruct-2506,True,True,True,False,131072,131072,
 opper,ovhcloud/nemotron3-nano-30b,True,True,False,False,262144,262144,
 opper,ovhcloud/nemotron3-omni-30b,True,True,True,False,65536,65536,
-opper,ovhcloud/Qwen3-Embedding-8B,False,False,False,False,32768,32768,
 opper,ovhcloud/qwen3-vl-30b-a3b,True,True,True,False,32768,32768,
 opper,ovhcloud/Qwen3.5-397B-A17B,True,True,True,False,262144,262144,
 opper,ovhcloud/Qwen3.5-9B,True,True,True,False,262144,262144,
@@ -8344,9 +8030,7 @@ opper,vertexai/gemini-4-hydrogen-eu,True,True,True,False,1048576,1048576,
 opper,vertexai/gemini-4-neon,True,True,True,False,1048576,1048576,
 opper,vertexai/gemini-4-neon-eu,True,True,True,False,1048576,1048576,
 opper,vertexai/gemini-4-neon-us,True,True,True,False,1048576,1048576,
-opper,vertexai/gemini-embedding-2,False,False,False,False,8192,8192,
 opper,vertexai/gemini-embedding-2-eu,False,False,True,False,8192,8192,
-opper,vertexai/gemini-embedding-2-preview,False,False,False,False,,,
 opper,vertexai/gemini-nano-banana-2.1,True,True,True,False,131072,131072,
 opper,vertexai/grok-4.20-non-reasoning,True,True,True,False,1000000,1000000,
 opper,vertexai/grok-4.20-reasoning,True,True,True,False,1000000,1000000,
@@ -8792,7 +8476,6 @@ sandbase,z-ai/glm-5.3,True,True,False,False,128000,,
 sandbase,z-ai/glm-5.3-flash,True,True,True,False,128000,,
 sandbase,z-ai/glm-5.3-flashx,True,True,True,False,128000,,
 sandbase,z-ai/glm-5.4,True,True,False,False,128000,,
-siliconflow,BAAI/bge-reranker-v2-m3,False,False,False,False,,,
 siliconflow,black-forest-labs/FLUX.1-dev,True,True,False,False,128000,,
 siliconflow,black-forest-labs/FLUX.1-Kontext-dev,True,True,False,False,128000,,
 siliconflow,black-forest-labs/FLUX.1-Kontext-max,True,True,False,False,128000,,
@@ -8842,12 +8525,6 @@ siliconflow,Qwen/Qwen3-30B-A3B-Instruct-2507,True,True,False,False,128000,,
 siliconflow,Qwen/Qwen3-32B,True,True,False,False,128000,,
 siliconflow,Qwen/Qwen3-8B,True,True,False,False,128000,,
 siliconflow,Qwen/Qwen3-Coder-30B-A3B-Instruct,True,True,False,False,128000,,
-siliconflow,Qwen/Qwen3-Embedding-0.6B,False,False,False,False,128000,,
-siliconflow,Qwen/Qwen3-Embedding-4B,False,False,False,False,128000,,
-siliconflow,Qwen/Qwen3-Embedding-8B,False,False,False,False,128000,,
-siliconflow,Qwen/Qwen3-Reranker-0.6B,False,False,False,False,,,
-siliconflow,Qwen/Qwen3-Reranker-4B,False,False,False,False,,,
-siliconflow,Qwen/Qwen3-Reranker-8B,False,False,False,False,,,
 siliconflow,Qwen/Qwen3-VL-30B-A3B-Instruct,True,True,True,False,128000,,
 siliconflow,Qwen/Qwen3-VL-32B-Instruct,True,True,True,False,128000,,
 siliconflow,Qwen/Qwen3-VL-32B-Thinking,True,True,True,False,128000,,
@@ -9233,10 +8910,6 @@ tokenrouter,deepseek/deepseek-v4.1-flash,True,True,False,False,128000,,
 tokenrouter,deepseek/deepseek-v4.1-flash-1017,True,True,False,False,128000,,
 tokenrouter,deepseek/deepseek-v4.1-flash-1214,True,True,False,False,128000,,
 tokenrouter,deepseek/deepseek-v4.1-flash-1214-free,True,True,False,False,128000,,
-tokenrouter,dreamina-seedance-2-0-eva,False,False,False,False,128000,,
-tokenrouter,dreamina-seedance-2-0-fast-eva,False,False,False,False,128000,,
-tokenrouter,dreamina-seedance-2-0-mini-hc,False,False,False,False,128000,,
-tokenrouter,dreamina-seedance-2-5-hc,False,False,False,False,128000,,
 tokenrouter,google/gemini-2.5-flash-image,True,True,True,False,128000,,
 tokenrouter,google/gemini-3-flash-preview,True,True,True,False,128000,,
 tokenrouter,google/gemini-3-pro-image,True,True,True,False,128000,,
@@ -9252,7 +8925,6 @@ tokenrouter,google/gemini-4-argon,True,True,True,False,128000,,
 tokenrouter,google/gemini-4-carbon,True,True,True,False,128000,,
 tokenrouter,google/gemini-4-hydrogen,True,True,True,False,128000,,
 tokenrouter,google/gemini-4-neon,True,True,True,False,128000,,
-tokenrouter,google/gemini-embedding-001,False,False,False,False,128000,,
 tokenrouter,google/gemini-nano-banana-2.1,True,True,False,False,128000,,
 tokenrouter,google/gemini-nano-banana-3,True,True,False,False,128000,,
 tokenrouter,happyhorse-1.0-i2v,True,True,False,False,128000,,
@@ -9720,7 +9392,6 @@ unorouter,particle-1,True,True,False,False,,,
 unorouter,phonellm-mini-alpha-2:free,True,True,False,False,,,
 unorouter,plamo-3.0-prime:free,True,True,False,False,,,
 unorouter,plamo-3.1-prime:free,True,True,False,False,,,
-unorouter,plamo-embedding-1b:free,False,False,False,False,,,
 unorouter,prefect-pony:free,True,True,False,False,,,
 unorouter,quiet-goodnight-xl:free,True,True,False,False,,,
 unorouter,qwen-sea-lion-v4.5-27b-it:free,True,True,False,False,,,
@@ -9728,7 +9399,6 @@ unorouter,qwen-sea-lion-v5-27b:free,True,True,False,False,,,
 unorouter,qwen-sea-lion-v5-397b-a17b-plus-nvfp4:free,True,True,False,False,,,
 unorouter,qwen2.5-coder-32b:free,True,True,False,False,,,
 unorouter,qwen2.5-vl-7b-instruct-awq:free,True,True,True,False,,,
-unorouter,qwen3-embedding-0.6b:free,False,False,False,False,,,
 unorouter,qwen3.7-max,True,True,True,True,1000000,1000000,65536
 unorouter,qwen3.8-27b:free,True,True,False,False,,,
 unorouter,qwen3.8-flash,True,True,False,False,,,
@@ -9739,8 +9409,6 @@ unorouter,qwen4-35b-a3b:free,True,True,False,False,,,
 unorouter,qwen4-max,True,True,False,False,,,
 unorouter,rev-animated:free,True,True,False,False,,,
 unorouter,riva-translate-4b-instruct-v2:free,True,True,False,False,,,
-unorouter,sea-lion-modernbert-embedding-300m:free,False,False,False,False,,,
-unorouter,sea-lion-modernbert-embedding-600m:free,False,False,False,False,,,
 unorouter,sensenova-6.8-flash-lite:free,True,True,False,False,,,
 unorouter,swamponyxl:free,True,True,False,False,,,
 unorouter,swe-1-6-slow:free,True,True,False,False,,,
@@ -9757,12 +9425,6 @@ unorouter,voyage-law-2:free,True,True,False,False,,,
 unorouter,voyage-multilingual-2:free,True,True,False,False,,,
 unorouter,wai-cute-pony:free,True,True,False,False,,,
 unorouter,wai-nsfw-illustrious-sdxl:free,True,True,False,False,,,
-unorouter,whisper-large-v3-turbo:free,False,False,False,False,,,
-unorouter,whisper:free,False,False,False,False,,,
-veoaifree-web,seedance,False,False,False,False,,,
-veoaifree-web,veo,False,False,False,False,,,
-veoaifree-web,veo-free/seedance,False,False,False,False,,,
-veoaifree-web,veo-free/veo,False,False,False,False,,,
 wowrouter,aion-labs/aion-2.0,True,True,False,False,131072,131072,
 wowrouter,aion-labs/aion-2.0:floor,True,True,False,False,131072,131072,
 wowrouter,aion-labs/aion-2.0:nitro,True,True,False,False,131072,131072,
@@ -10039,8 +9701,6 @@ wowrouter,anthropic/claude-sonnet-5:nitro-low,True,True,True,False,1000000,,
 wowrouter,anthropic/claude-sonnet-5:nitro-medium,True,True,True,False,1000000,,
 wowrouter,anthropic/claude-sonnet-5:nitro-xhigh,True,True,True,False,1000000,,
 wowrouter,anthropic/claude-sonnet-latest,True,True,True,False,1000000,1000000,
-wowrouter,assemblyai/assemblyai-tts-1,False,False,False,False,128000,,
-wowrouter,assemblyai/assemblyai-tts-1-1,False,False,False,False,128000,,
 wowrouter,assemblyai/universal-3-5-pro,True,True,False,False,128000,,
 wowrouter,assemblyai/universal-3-6-pro,True,True,False,False,128000,,
 wowrouter,baidu/ernie-5.5-flash-preview,True,True,False,False,1024000,1024000,
@@ -10296,9 +9956,6 @@ wowrouter,google/gemini-4-neon:nitro,True,True,True,False,1048576,1048576,
 wowrouter,google/gemini-carbon-latest,True,True,True,False,1048576,1048576,
 wowrouter,google/gemini-decision-1,True,True,True,False,262144,262144,
 wowrouter,google/gemini-decision-2,True,True,True,False,262144,262144,
-wowrouter,google/gemini-embedding-001,False,False,False,False,20000,20000,
-wowrouter,google/gemini-embedding-001:floor,False,False,False,False,20000,20000,
-wowrouter,google/gemini-embedding-001:nitro,False,False,False,False,20000,20000,
 wowrouter,google/gemini-embedding-2,False,False,True,False,8192,8192,
 wowrouter,google/gemini-embedding-2-preview,False,False,True,False,8192,8192,
 wowrouter,google/gemini-embedding-2:floor,False,False,True,False,8192,8192,
@@ -10893,9 +10550,6 @@ wowrouter,openai/gpt-transcribe,True,True,False,False,400000,,
 wowrouter,openai/particle-1-uncensored:free,True,True,False,False,1050000,1050000,
 wowrouter,openai/typhoon-v2-5-30b-a3b-instruct,True,True,False,False,1050000,1050000,
 wowrouter,openai/typhoon-v2-5-30b-a3b-instruct:nitro,True,True,False,False,1050000,1050000,
-wowrouter,openai/whisper-1,False,False,False,False,128000,,
-wowrouter,openai/whisper-large-v3,False,False,False,False,128000,,
-wowrouter,openai/whisper-large-v3-turbo,False,False,False,False,128000,,
 wowrouter,openrouter/anthropic-claude-fable-latest,True,True,True,False,1000000,1000000,
 wowrouter,openrouter/anthropic-claude-haiku-latest,True,True,True,False,1000000,1000000,
 wowrouter,openrouter/anthropic-claude-opus-latest,True,True,True,False,1000000,1000000,
@@ -11028,12 +10682,9 @@ wowrouter,qwen/qwen3-coder-next,True,True,False,False,262144,262144,
 wowrouter,qwen/qwen3-coder-next:floor,True,True,False,False,262144,262144,
 wowrouter,qwen/qwen3-coder-next:nitro,True,True,False,False,262144,262144,
 wowrouter,qwen/qwen3-coder:nitro,True,True,False,False,262144,262144,
-wowrouter,qwen/qwen3-embedding-4b,False,False,False,False,32768,32768,
-wowrouter,qwen/qwen3-embedding-8b,False,False,False,False,32768,32768,
 wowrouter,qwen/qwen3-next-80b-a3b-instruct,True,True,False,False,262144,262144,
 wowrouter,qwen/qwen3-next-80b-a3b-instruct:floor,True,True,False,False,262144,262144,
 wowrouter,qwen/qwen3-next-80b-a3b-instruct:nitro,True,True,False,False,262144,262144,
-wowrouter,qwen/qwen3-tts-1.7b,False,False,False,False,4096,4096,
 wowrouter,qwen/qwen3-vl-235b-a22b-instruct,True,True,True,False,262144,262144,
 wowrouter,qwen/qwen3-vl-235b-a22b-instruct:floor,True,True,True,False,262144,262144,
 wowrouter,qwen/qwen3-vl-235b-a22b-instruct:nitro,True,True,True,False,262144,262144,
@@ -11251,14 +10902,6 @@ wowrouter,thinkingmachines/inkling-small:batch,True,True,True,False,524288,52428
 wowrouter,thinkingmachines/inkling:floor,True,True,True,False,1048576,1048576,
 wowrouter,thinkingmachines/inkling:nitro,True,True,True,False,1048576,1048576,
 wowrouter,tngtech/deepseek-r1t2-chimera,True,True,False,False,131072,131072,
-wowrouter,tokenrouter/dreamina-seedance-2-0-eva,False,False,False,False,128000,,
-wowrouter,tokenrouter/dreamina-seedance-2-0-eva:nitro,False,False,False,False,128000,,
-wowrouter,tokenrouter/dreamina-seedance-2-0-fast-eva,False,False,False,False,128000,,
-wowrouter,tokenrouter/dreamina-seedance-2-0-fast-eva:nitro,False,False,False,False,128000,,
-wowrouter,tokenrouter/dreamina-seedance-2-0-mini-hc,False,False,False,False,128000,,
-wowrouter,tokenrouter/dreamina-seedance-2-0-mini-hc:nitro,False,False,False,False,128000,,
-wowrouter,tokenrouter/dreamina-seedance-2-5-hc,False,False,False,False,128000,,
-wowrouter,tokenrouter/dreamina-seedance-2-5-hc:nitro,False,False,False,False,128000,,
 wowrouter,tokenrouter/happyhorse-1-0-i2v,True,True,False,False,128000,,
 wowrouter,tokenrouter/happyhorse-1-0-i2v:nitro,True,True,False,False,128000,,
 wowrouter,tokenrouter/happyhorse-1-0-t2v,True,True,False,False,128000,,
@@ -11325,7 +10968,6 @@ wowrouter,x-ai/grok-imagine-video-1.5,True,True,True,False,128000,,
 wowrouter,x-ai/grok-imagine-video-1.5-lite,True,True,True,False,128000,,
 wowrouter,x-ai/grok-latest,True,True,True,False,500000,500000,
 wowrouter,x-ai/grok-stt-2.0,True,True,False,False,128000,,
-wowrouter,x-ai/grok-voice-tts-1.0,False,False,False,False,15000,15000,
 wowrouter,xiaomi/mimo-v2-5,True,True,False,False,1048576,1048576,
 wowrouter,xiaomi/mimo-v2-5-pro,True,True,False,False,1048576,1048576,
 wowrouter,xiaomi/mimo-v2-5-pro:nitro,True,True,False,False,1048576,1048576,

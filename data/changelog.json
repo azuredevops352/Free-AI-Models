@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T06:41:19Z",
+  "updated_at": "2026-12-27T06:53:23Z",
   "entries": [
     {
       "date": "2026-12-27T06:30:07Z",
@@ -38,6 +38,1732 @@
       ],
       "added_providers": [],
       "removed_providers": []
+    },
+    {
+      "date": "2026-12-27T06:53:23Z",
+      "initial": false,
+      "models_count": 6871,
+      "listings_count": 11055,
+      "providers_count": 47,
+      "added_models": [],
+      "removed_models": [
+        "526Mix-Animated",
+        "A-Zovya RPG Inpainting",
+        "AbsoluteReality",
+        "Abyss OrangeMix",
+        "AbyssOrangeMix-AfterDark",
+        "ACertainThing",
+        "agnes-video-2.5",
+        "agnes-video-2.5-flash",
+        "agnes-video-v2.0",
+        "AIO Pixel Art",
+        "AlbedoBase XL (SDXL)",
+        "AlbedoBase XL 3.1",
+        "AMPonyXL",
+        "Analog Diffusion",
+        "Analog Madness",
+        "Anima-Turbo-v1.1",
+        "Animagine XL",
+        "animatediff",
+        "Anime Pencil Diffusion",
+        "AnyLoRA",
+        "Anything Diffusion",
+        "Anything Diffusion Inpainting",
+        "Anything v3",
+        "Anything v5",
+        "App Icon Diffusion",
+        "Art Of Mtg",
+        "assemblyai/assemblyai-tts-1",
+        "assemblyai/assemblyai-tts-1-1",
+        "Aurora",
+        "BAAI/bge-base-en-v1.5",
+        "BAAI/bge-large-en-v1.5",
+        "BAAI/bge-m3",
+        "BAAI/bge-reranker-v2-m3",
+        "Babes",
+        "BB95 Furry Mix",
+        "BB95 Furry Mix v14",
+        "black-forest-labs/flux.1-dev",
+        "black-forest-labs/flux.1-kontext-dev",
+        "black-forest-labs/flux.1-schnell",
+        "BweshMix",
+        "Byteplus/seedance-1-0-lite-i2v-250428",
+        "Byteplus/seedance-1-0-lite-t2v-250428",
+        "Byteplus/seedance-1-0-pro-250528",
+        "Byteplus/seedance-2-0-260128",
+        "Byteplus/seedance-2-0-fast-260128",
+        "Byteplus/seedance-2-0-mini-260615",
+        "CamelliaMix 2.5D",
+        "Cetus-Mix",
+        "Cheese Daddys Landscape Mix",
+        "cohere-transcribe-03-2026",
+        "cohere/rerank-4-fast",
+        "cohere/rerank-4-pro",
+        "cohere/rerank-v3.5",
+        "Comic-Diffusion",
+        "Counterfeit",
+        "CyberRealistic Pony",
+        "CyriousMix",
+        "Dan Mumford Style",
+        "deepinfra/Qwen/Qwen3-Embedding-0.6B",
+        "deepinfra/Qwen/Qwen3-Embedding-4B",
+        "deepinfra/Qwen/Qwen3-Embedding-8B",
+        "Deliberate",
+        "Deliberate 3.0",
+        "Deliberate Inpainting",
+        "distil-whisper-large-v2",
+        "Double Exposure Diffusion",
+        "dreamina-seedance-2-0-eva",
+        "dreamina-seedance-2-0-fast-eva",
+        "dreamina-seedance-2-0-mini-hc",
+        "dreamina-seedance-2-5-hc",
+        "Dreamlike Diffusion",
+        "DreamLikeSamKuvshinov",
+        "Dreamshaper",
+        "DreamShaper Inpainting",
+        "DucHaiten",
+        "DucHaiten Classic Anime",
+        "Dungeons and Diffusion",
+        "Dungeons n Waifus",
+        "Edge Of Realism",
+        "Eimis Anime Diffusion",
+        "eleven_multilingual_v2",
+        "eleven_turbo_v2_5",
+        "Elysium Anime",
+        "embed-multilingual-light-v3.0",
+        "embed-multilingual-light-v3.0-images",
+        "embed-multilingual-v3.0",
+        "embed-multilingual-v3.0-images",
+        "embed-v4.0",
+        "entrim/Qwen/Qwen3-Embedding-8B",
+        "Epic Diffusion",
+        "Epic Diffusion Inpainting",
+        "Ether Real Mix",
+        "evroc/qwen3-embedding-8b",
+        "Experience",
+        "ExpMix Line",
+        "FaeTastic",
+        "Fantasy Card Diffusion",
+        "fastpitch",
+        "Flat-2D Animerge",
+        "flux-dev",
+        "Flux.1-Schnell fp8 (Compact)",
+        "Fustercluck",
+        "Galena Redux",
+        "gemini-embedding-001",
+        "gemini-embedding-2",
+        "gemini-embedding-2-preview",
+        "gemini/gemini-embedding-001",
+        "gemini/gemini-embedding-2",
+        "Ghibli Diffusion",
+        "GhostMix",
+        "google/gemini-embedding-001",
+        "google/gemini-embedding-001:floor",
+        "google/gemini-embedding-001:nitro",
+        "Google/veo-3.1",
+        "Google/veo-3.1-fast",
+        "Google/veo-3.1-fast-i2v",
+        "Google/veo-3.1-i2v",
+        "Grapefruit Hentai",
+        "GTA5 Artwork Diffusion",
+        "Hassaku XL",
+        "Healy's Anime Blend",
+        "Hentai Diffusion",
+        "HRL",
+        "ibm/granite-embedding-278m-multilingual",
+        "ICBINP - I Can't Believe It's Not Photography",
+        "iCoMix",
+        "iCoMix Inpainting",
+        "Inkpunk Diffusion",
+        "intfloat/e5-large-v2",
+        "inworld/inworld-tts-1.5-max",
+        "Jim Eidomode",
+        "Juggernaut XL",
+        "Krea2-Turbo_fp8",
+        "kwaivgi/kling-v3.0-pro",
+        "kwaivgi/kling-v3.0-std",
+        "Lawlas's yiff mix",
+        "Liberty",
+        "Lightricks/LTX-2.3-Distilled",
+        "llama-nemotron-embed-1b-v2",
+        "Lyriel",
+        "majicMIX realistic",
+        "MeinaMix",
+        "microsoft/mai-transcribe-1.5",
+        "Midjourney PaintArt",
+        "mistralai/mistral-moderation-2603",
+        "ModernArt Diffusion",
+        "MoonMix Fantasy",
+        "Movie Diffusion",
+        "musicgen-medium",
+        "nemotron-3.5-embed-8b",
+        "Neurogen",
+        "NeverEnding Dream",
+        "Nova Anime XL",
+        "Nova Flat XL",
+        "Nova Furry Pony",
+        "NTR MIX IL-Noob XL",
+        "nusa-embedding-0001",
+        "nv-embedqa-e5-v5",
+        "nv-rerankqa-mistral-4b-v3",
+        "omni-moderation-2024-09-26",
+        "omni-moderation-latest",
+        "openai/gpt-image-2.5-flare",
+        "openai/gpt-image-2.5-sunburst",
+        "openai/gpt-image-2.6-sunburst",
+        "openai/omni-moderation-latest",
+        "openai/sora-2-pro",
+        "openai/text-embedding-3-large",
+        "openai/text-embedding-3-small",
+        "openai/tts-1",
+        "openai/tts-1-hd",
+        "openai/whisper-1",
+        "openai/whisper-large-v3",
+        "openai/whisper-large-v3-turbo",
+        "ovhcloud/Qwen3-Embedding-8B",
+        "parakeet-ctc-1.1b-asr",
+        "Pastel Mix",
+        "Perfect World",
+        "Photon",
+        "plamo-embedding-1b:free",
+        "Pony Realism",
+        "PPP",
+        "Prefect Pony",
+        "Pretty 2.5D",
+        "Project Unreal Engine 5",
+        "Quiet Goodnight XL",
+        "Qwen-Image_fp8",
+        "qwen/qwen3-asr-flash-2026-02-10",
+        "qwen/qwen3-embedding-0.6b",
+        "Qwen/Qwen3-Embedding-0.6B",
+        "qwen/qwen3-embedding-4b",
+        "Qwen/Qwen3-Embedding-4B",
+        "qwen/qwen3-embedding-8b",
+        "Qwen/Qwen3-Embedding-8B",
+        "Qwen/Qwen3-Reranker-0.6B",
+        "Qwen/Qwen3-Reranker-4B",
+        "Qwen/Qwen3-Reranker-8B",
+        "qwen/qwen3-tts-1.7b",
+        "qwen/qwen3.7-text-embedding",
+        "qwen3-embedding-0.6b",
+        "qwen3-embedding-0.6b:free",
+        "qwen3-embedding-8b",
+        "qwen3-tts-1.7b",
+        "Real Dos Mix",
+        "RealBiter",
+        "Realistic Vision",
+        "Realistic Vision Inpainting",
+        "Reliberate",
+        "rerank-multilingual-v3.0",
+        "rerank-v3.5",
+        "rerank-v4.0-fast",
+        "rerank-v4.0-pro",
+        "Rev Animated",
+        "RPG",
+        "rundiffusion/juggernaut-flux-lightning",
+        "Sci-Fi Diffusion",
+        "SD-Silicon",
+        "SDXL 1.0",
+        "sea-lion-modernbert-embedding-300m:free",
+        "sea-lion-modernbert-embedding-600m:free",
+        "seedance",
+        "seedance-2.0-mini-turbo",
+        "seedance-2.5",
+        "seedance-2.6",
+        "seedance-2.6-flash",
+        "Something",
+        "stable-audio-open",
+        "stable_diffusion",
+        "stable_diffusion_inpainting",
+        "svd-xt",
+        "SwamPonyXL",
+        "Systran/faster-whisper-large-v3",
+        "tacotron2",
+        "text-multilingual-embedding-002",
+        "thenlper/gte-large",
+        "tokenrouter/dreamina-seedance-2-0-eva",
+        "tokenrouter/dreamina-seedance-2-0-eva:nitro",
+        "tokenrouter/dreamina-seedance-2-0-fast-eva",
+        "tokenrouter/dreamina-seedance-2-0-fast-eva:nitro",
+        "tokenrouter/dreamina-seedance-2-0-mini-hc",
+        "tokenrouter/dreamina-seedance-2-0-mini-hc:nitro",
+        "tokenrouter/dreamina-seedance-2-5-hc",
+        "tokenrouter/dreamina-seedance-2-5-hc:nitro",
+        "ToonYou",
+        "tts-1",
+        "tts-1-1106",
+        "tts-1-hd",
+        "tts-1-hd-1106",
+        "TUNIX Pony",
+        "Uhmami",
+        "Unstable Ink Dream",
+        "URPM",
+        "veo",
+        "veo-3.1",
+        "veo-3.1-lite-generate-preview",
+        "veo-free/seedance",
+        "veo-free/veo",
+        "vertexai/gemini-embedding-2",
+        "vertexai/gemini-embedding-2-preview",
+        "WAI-ANI-NSFW-PONYXL",
+        "WAI-CUTE Pony",
+        "WAI-NSFW-illustrious-SDXL",
+        "waifu_diffusion",
+        "Wan-AI/Wan2.2-T2V-A14B",
+        "Wan-AI/Wan2.2-TI2V-5B",
+        "Wan-AI/Wan2.7-T2V",
+        "Western Animation Diffusion",
+        "whisper-1",
+        "whisper-large-v3",
+        "whisper-large-v3-turbo",
+        "whisper-large-v3-turbo:free",
+        "whisper:free",
+        "Woop-Woop Photo",
+        "x-ai/grok-voice-tts-1.0",
+        "Yiffy",
+        "Z-Image-Turbo",
+        "Zeipher Female Model"
+      ],
+      "added_listings": [],
+      "removed_listings": [
+        {
+          "provider": "agnes",
+          "model_id": "agnes-image-2.0-flash"
+        },
+        {
+          "provider": "agnes",
+          "model_id": "agnes-image-2.1-flash"
+        },
+        {
+          "provider": "agnes",
+          "model_id": "agnes-image-2.5-flash"
+        },
+        {
+          "provider": "agnes",
+          "model_id": "agnes-video-2.5"
+        },
+        {
+          "provider": "agnes",
+          "model_id": "agnes-video-2.5-flash"
+        },
+        {
+          "provider": "agnes",
+          "model_id": "agnes-video-v2.0"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "526Mix-Animated"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "A-Zovya RPG Inpainting"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "AbsoluteReality"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Abyss OrangeMix"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "AbyssOrangeMix-AfterDark"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "ACertainThing"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "AIO Pixel Art"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "AlbedoBase XL (SDXL)"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "AlbedoBase XL 3.1"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "AMPonyXL"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Analog Diffusion"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Analog Madness"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Anima-Turbo-v1.1"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Animagine XL"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Anime Pencil Diffusion"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "AnyLoRA"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Anything Diffusion"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Anything Diffusion Inpainting"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Anything v3"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Anything v5"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "App Icon Diffusion"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Art Of Mtg"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Aurora"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Babes"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "BB95 Furry Mix"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "BB95 Furry Mix v14"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "BweshMix"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "CamelliaMix 2.5D"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Cetus-Mix"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Cheese Daddys Landscape Mix"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Comic-Diffusion"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Counterfeit"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "CyberRealistic Pony"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "CyriousMix"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Dan Mumford Style"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Deliberate"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Deliberate 3.0"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Deliberate Inpainting"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Double Exposure Diffusion"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Dreamlike Diffusion"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "DreamLikeSamKuvshinov"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Dreamshaper"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "DreamShaper Inpainting"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "DucHaiten"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "DucHaiten Classic Anime"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Dungeons and Diffusion"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Dungeons n Waifus"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Edge Of Realism"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Eimis Anime Diffusion"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Elysium Anime"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Epic Diffusion"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Epic Diffusion Inpainting"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Ether Real Mix"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Experience"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "ExpMix Line"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "FaeTastic"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Fantasy Card Diffusion"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Flat-2D Animerge"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Flux.1-Schnell fp8 (Compact)"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Fustercluck"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Galena Redux"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Ghibli Diffusion"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "GhostMix"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Grapefruit Hentai"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "GTA5 Artwork Diffusion"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Hassaku XL"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Healy's Anime Blend"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Hentai Diffusion"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "HRL"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "ICBINP - I Can't Believe It's Not Photography"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "iCoMix"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "iCoMix Inpainting"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Inkpunk Diffusion"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Jim Eidomode"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Juggernaut XL"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Krea2-Turbo_fp8"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Lawlas's yiff mix"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Liberty"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Lyriel"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "majicMIX realistic"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "MeinaMix"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Midjourney PaintArt"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "ModernArt Diffusion"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "MoonMix Fantasy"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Movie Diffusion"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Neurogen"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "NeverEnding Dream"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Nova Anime XL"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Nova Flat XL"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Nova Furry Pony"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "NTR MIX IL-Noob XL"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Pastel Mix"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Perfect World"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Photon"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Pony Realism"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "PPP"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Prefect Pony"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Pretty 2.5D"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Project Unreal Engine 5"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Quiet Goodnight XL"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Qwen-Image_fp8"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Real Dos Mix"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "RealBiter"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Realistic Vision"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Realistic Vision Inpainting"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Reliberate"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Rev Animated"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "RPG"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Sci-Fi Diffusion"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "SD-Silicon"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "SDXL 1.0"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Something"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "stable_diffusion"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "stable_diffusion_inpainting"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "SwamPonyXL"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "ToonYou"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "TUNIX Pony"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Uhmami"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Unstable Ink Dream"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "URPM"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "WAI-ANI-NSFW-PONYXL"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "WAI-CUTE Pony"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "WAI-NSFW-illustrious-SDXL"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "waifu_diffusion"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Western Animation Diffusion"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Woop-Woop Photo"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Yiffy"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Z-Image-Turbo"
+        },
+        {
+          "provider": "aihorde",
+          "model_id": "Zeipher Female Model"
+        },
+        {
+          "provider": "cohere",
+          "model_id": "cohere-transcribe-03-2026"
+        },
+        {
+          "provider": "cohere",
+          "model_id": "embed-multilingual-light-v3.0"
+        },
+        {
+          "provider": "cohere",
+          "model_id": "embed-multilingual-light-v3.0-images"
+        },
+        {
+          "provider": "cohere",
+          "model_id": "embed-multilingual-v3.0"
+        },
+        {
+          "provider": "cohere",
+          "model_id": "embed-multilingual-v3.0-images"
+        },
+        {
+          "provider": "cohere",
+          "model_id": "embed-v4.0"
+        },
+        {
+          "provider": "cohere",
+          "model_id": "rerank-multilingual-v3.0"
+        },
+        {
+          "provider": "cohere",
+          "model_id": "rerank-v3.5"
+        },
+        {
+          "provider": "cohere",
+          "model_id": "rerank-v4.0-fast"
+        },
+        {
+          "provider": "cohere",
+          "model_id": "rerank-v4.0-pro"
+        },
+        {
+          "provider": "comfyui",
+          "model_id": "animatediff"
+        },
+        {
+          "provider": "comfyui",
+          "model_id": "flux-dev"
+        },
+        {
+          "provider": "comfyui",
+          "model_id": "musicgen-medium"
+        },
+        {
+          "provider": "comfyui",
+          "model_id": "sdxl"
+        },
+        {
+          "provider": "comfyui",
+          "model_id": "stable-audio-open"
+        },
+        {
+          "provider": "comfyui",
+          "model_id": "svd-xt"
+        },
+        {
+          "provider": "console.groq",
+          "model_id": "whisper-large-v3"
+        },
+        {
+          "provider": "console.groq",
+          "model_id": "whisper-large-v3-turbo"
+        },
+        {
+          "provider": "deepinfra",
+          "model_id": "BAAI/bge-base-en-v1.5"
+        },
+        {
+          "provider": "deepinfra",
+          "model_id": "BAAI/bge-large-en-v1.5"
+        },
+        {
+          "provider": "deepinfra",
+          "model_id": "BAAI/bge-m3"
+        },
+        {
+          "provider": "deepinfra",
+          "model_id": "intfloat/e5-large-v2"
+        },
+        {
+          "provider": "deepinfra",
+          "model_id": "Lightricks/LTX-2.3-Distilled"
+        },
+        {
+          "provider": "deepinfra",
+          "model_id": "Qwen/Qwen3-Embedding-0.6B"
+        },
+        {
+          "provider": "deepinfra",
+          "model_id": "Qwen/Qwen3-Embedding-4B"
+        },
+        {
+          "provider": "deepinfra",
+          "model_id": "Qwen/Qwen3-Embedding-8B"
+        },
+        {
+          "provider": "deepinfra",
+          "model_id": "Qwen/Qwen3-Reranker-0.6B"
+        },
+        {
+          "provider": "deepinfra",
+          "model_id": "Qwen/Qwen3-Reranker-4B"
+        },
+        {
+          "provider": "deepinfra",
+          "model_id": "Qwen/Qwen3-Reranker-8B"
+        },
+        {
+          "provider": "deepinfra",
+          "model_id": "thenlper/gte-large"
+        },
+        {
+          "provider": "deepinfra",
+          "model_id": "Wan-AI/Wan2.2-T2V-A14B"
+        },
+        {
+          "provider": "deepinfra",
+          "model_id": "Wan-AI/Wan2.2-TI2V-5B"
+        },
+        {
+          "provider": "deepinfra",
+          "model_id": "Wan-AI/Wan2.7-T2V"
+        },
+        {
+          "provider": "electronhub",
+          "model_id": "distil-whisper-large-v2"
+        },
+        {
+          "provider": "electronhub",
+          "model_id": "gemini-embedding-001"
+        },
+        {
+          "provider": "electronhub",
+          "model_id": "gemini-embedding-2"
+        },
+        {
+          "provider": "electronhub",
+          "model_id": "gemini-embedding-2-preview"
+        },
+        {
+          "provider": "electronhub",
+          "model_id": "omni-moderation-2024-09-26"
+        },
+        {
+          "provider": "electronhub",
+          "model_id": "omni-moderation-latest"
+        },
+        {
+          "provider": "electronhub",
+          "model_id": "tts-1"
+        },
+        {
+          "provider": "electronhub",
+          "model_id": "whisper-large-v3-turbo"
+        },
+        {
+          "provider": "experimental-ai",
+          "model_id": "eleven_multilingual_v2"
+        },
+        {
+          "provider": "experimental-ai",
+          "model_id": "eleven_turbo_v2_5"
+        },
+        {
+          "provider": "experimental-ai",
+          "model_id": "tts-1"
+        },
+        {
+          "provider": "experimental-ai",
+          "model_id": "tts-1-1106"
+        },
+        {
+          "provider": "experimental-ai",
+          "model_id": "tts-1-hd"
+        },
+        {
+          "provider": "experimental-ai",
+          "model_id": "tts-1-hd-1106"
+        },
+        {
+          "provider": "experimental-ai",
+          "model_id": "veo-3.1-fast-generate-preview"
+        },
+        {
+          "provider": "experimental-ai",
+          "model_id": "veo-3.1-generate-preview"
+        },
+        {
+          "provider": "experimental-ai",
+          "model_id": "veo-3.1-lite-generate-preview"
+        },
+        {
+          "provider": "experimental-ai",
+          "model_id": "whisper-1"
+        },
+        {
+          "provider": "fastrouter",
+          "model_id": "google/gemini-embedding-001"
+        },
+        {
+          "provider": "fastrouter",
+          "model_id": "openai/omni-moderation-latest"
+        },
+        {
+          "provider": "fastrouter",
+          "model_id": "openai/tts-1"
+        },
+        {
+          "provider": "fastrouter",
+          "model_id": "openai/tts-1-hd"
+        },
+        {
+          "provider": "fastrouter",
+          "model_id": "openai/whisper-1"
+        },
+        {
+          "provider": "fastrouter",
+          "model_id": "openai/whisper-large-v3"
+        },
+        {
+          "provider": "fastrouter",
+          "model_id": "qwen/qwen3-embedding-8b"
+        },
+        {
+          "provider": "llmgateway",
+          "model_id": "gemini-embedding-001"
+        },
+        {
+          "provider": "llmgateway",
+          "model_id": "gemini-embedding-2"
+        },
+        {
+          "provider": "llmgateway",
+          "model_id": "qwen3-embedding-0.6b"
+        },
+        {
+          "provider": "llmgateway",
+          "model_id": "qwen3-embedding-8b"
+        },
+        {
+          "provider": "llmgateway",
+          "model_id": "qwen3-tts-1.7b"
+        },
+        {
+          "provider": "llmgateway",
+          "model_id": "text-multilingual-embedding-002"
+        },
+        {
+          "provider": "llmgateway",
+          "model_id": "tts-1"
+        },
+        {
+          "provider": "llmgateway",
+          "model_id": "tts-1-hd"
+        },
+        {
+          "provider": "llmgateway",
+          "model_id": "whisper-large-v3-turbo"
+        },
+        {
+          "provider": "meganova-ai",
+          "model_id": "Byteplus/seedance-1-0-lite-i2v-250428"
+        },
+        {
+          "provider": "meganova-ai",
+          "model_id": "Byteplus/seedance-1-0-lite-t2v-250428"
+        },
+        {
+          "provider": "meganova-ai",
+          "model_id": "Byteplus/seedance-1-0-pro-250528"
+        },
+        {
+          "provider": "meganova-ai",
+          "model_id": "Byteplus/seedance-2-0-260128"
+        },
+        {
+          "provider": "meganova-ai",
+          "model_id": "Byteplus/seedance-2-0-fast-260128"
+        },
+        {
+          "provider": "meganova-ai",
+          "model_id": "Byteplus/seedance-2-0-mini-260615"
+        },
+        {
+          "provider": "meganova-ai",
+          "model_id": "Google/veo-3.1"
+        },
+        {
+          "provider": "meganova-ai",
+          "model_id": "Google/veo-3.1-fast"
+        },
+        {
+          "provider": "meganova-ai",
+          "model_id": "Google/veo-3.1-fast-i2v"
+        },
+        {
+          "provider": "meganova-ai",
+          "model_id": "Google/veo-3.1-i2v"
+        },
+        {
+          "provider": "meganova-ai",
+          "model_id": "Qwen/Qwen3-Embedding-8B"
+        },
+        {
+          "provider": "meganova-ai",
+          "model_id": "Systran/faster-whisper-large-v3"
+        },
+        {
+          "provider": "naga-ac",
+          "model_id": "assemblyai/assemblyai-tts-1"
+        },
+        {
+          "provider": "naga-ac",
+          "model_id": "assemblyai/assemblyai-tts-1-1"
+        },
+        {
+          "provider": "naga-ac",
+          "model_id": "google/gemini-embedding-001"
+        },
+        {
+          "provider": "naga-ac",
+          "model_id": "ibm/granite-embedding-278m-multilingual"
+        },
+        {
+          "provider": "naga-ac",
+          "model_id": "inworld/inworld-tts-1.5-max"
+        },
+        {
+          "provider": "naga-ac",
+          "model_id": "mistralai/mistral-moderation-2603"
+        },
+        {
+          "provider": "naga-ac",
+          "model_id": "openai/tts-1"
+        },
+        {
+          "provider": "naga-ac",
+          "model_id": "openai/tts-1-hd"
+        },
+        {
+          "provider": "naga-ac",
+          "model_id": "openai/whisper-1"
+        },
+        {
+          "provider": "naga-ac",
+          "model_id": "openai/whisper-large-v3"
+        },
+        {
+          "provider": "naga-ac",
+          "model_id": "openai/whisper-large-v3-turbo"
+        },
+        {
+          "provider": "naga-ac",
+          "model_id": "qwen/qwen3-embedding-0.6b"
+        },
+        {
+          "provider": "naga-ac",
+          "model_id": "qwen/qwen3-embedding-4b"
+        },
+        {
+          "provider": "naga-ac",
+          "model_id": "qwen/qwen3-embedding-8b"
+        },
+        {
+          "provider": "naga-ac",
+          "model_id": "qwen/qwen3-tts-1.7b"
+        },
+        {
+          "provider": "naga-ac",
+          "model_id": "qwen/qwen3.7-text-embedding"
+        },
+        {
+          "provider": "naga-ac",
+          "model_id": "rundiffusion/juggernaut-flux-lightning"
+        },
+        {
+          "provider": "naga-ac",
+          "model_id": "x-ai/grok-voice-tts-1.0"
+        },
+        {
+          "provider": "nara",
+          "model_id": "seedance-2.0-mini-turbo"
+        },
+        {
+          "provider": "nara",
+          "model_id": "seedance-2.5"
+        },
+        {
+          "provider": "nara",
+          "model_id": "seedance-2.6"
+        },
+        {
+          "provider": "nara",
+          "model_id": "seedance-2.6-flash"
+        },
+        {
+          "provider": "nara",
+          "model_id": "veo-3.1"
+        },
+        {
+          "provider": "neosantara",
+          "model_id": "gemini-embedding-001"
+        },
+        {
+          "provider": "neosantara",
+          "model_id": "gemini-embedding-2"
+        },
+        {
+          "provider": "neosantara",
+          "model_id": "nusa-embedding-0001"
+        },
+        {
+          "provider": "neosantara",
+          "model_id": "whisper-large-v3"
+        },
+        {
+          "provider": "neosantara",
+          "model_id": "whisper-large-v3-turbo"
+        },
+        {
+          "provider": "nvidia",
+          "model_id": "black-forest-labs/flux.1-dev"
+        },
+        {
+          "provider": "nvidia",
+          "model_id": "black-forest-labs/flux.1-kontext-dev"
+        },
+        {
+          "provider": "nvidia",
+          "model_id": "black-forest-labs/flux.1-schnell"
+        },
+        {
+          "provider": "nvidia",
+          "model_id": "black-forest-labs/flux.2-klein-4b"
+        },
+        {
+          "provider": "nvidia",
+          "model_id": "fastpitch"
+        },
+        {
+          "provider": "nvidia",
+          "model_id": "llama-nemotron-embed-1b-v2"
+        },
+        {
+          "provider": "nvidia",
+          "model_id": "nemotron-3-embed-1b"
+        },
+        {
+          "provider": "nvidia",
+          "model_id": "nemotron-3.5-embed-1b"
+        },
+        {
+          "provider": "nvidia",
+          "model_id": "nemotron-3.5-embed-8b"
+        },
+        {
+          "provider": "nvidia",
+          "model_id": "nv-embedqa-e5-v5"
+        },
+        {
+          "provider": "nvidia",
+          "model_id": "nv-rerankqa-mistral-4b-v3"
+        },
+        {
+          "provider": "nvidia",
+          "model_id": "openai/whisper-large-v3"
+        },
+        {
+          "provider": "nvidia",
+          "model_id": "parakeet-ctc-1.1b-asr"
+        },
+        {
+          "provider": "nvidia",
+          "model_id": "tacotron2"
+        },
+        {
+          "provider": "openrouter",
+          "model_id": "alibaba/wan-3.0"
+        },
+        {
+          "provider": "openrouter",
+          "model_id": "alibaba/wan-3.0-prime"
+        },
+        {
+          "provider": "openrouter",
+          "model_id": "baai/bge-m3"
+        },
+        {
+          "provider": "openrouter",
+          "model_id": "black-forest-labs/flux.2-flex"
+        },
+        {
+          "provider": "openrouter",
+          "model_id": "black-forest-labs/flux.2-max"
+        },
+        {
+          "provider": "openrouter",
+          "model_id": "black-forest-labs/flux.2-pro"
+        },
+        {
+          "provider": "openrouter",
+          "model_id": "bytedance/seedance-2.0"
+        },
+        {
+          "provider": "openrouter",
+          "model_id": "bytedance/seedance-2.5"
+        },
+        {
+          "provider": "openrouter",
+          "model_id": "cohere/rerank-4-fast"
+        },
+        {
+          "provider": "openrouter",
+          "model_id": "cohere/rerank-4-pro"
+        },
+        {
+          "provider": "openrouter",
+          "model_id": "cohere/rerank-v3.5"
+        },
+        {
+          "provider": "openrouter",
+          "model_id": "deepgram/nova-3"
+        },
+        {
+          "provider": "openrouter",
+          "model_id": "google/chirp-3"
+        },
+        {
+          "provider": "openrouter",
+          "model_id": "google/gemini-3-pro-image-preview"
+        },
+        {
+          "provider": "openrouter",
+          "model_id": "google/gemini-3.1-flash-image-preview"
+        },
+        {
+          "provider": "openrouter",
+          "model_id": "google/gemini-embedding-001"
+        },
+        {
+          "provider": "openrouter",
+          "model_id": "google/gemini-embedding-2"
+        },
+        {
+          "provider": "openrouter",
+          "model_id": "google/gemini-embedding-2-preview"
+        },
+        {
+          "provider": "openrouter",
+          "model_id": "google/gemini-nano-banana-2.1"
+        },
+        {
+          "provider": "openrouter",
+          "model_id": "google/gemini-nano-banana-3"
+        },
+        {
+          "provider": "openrouter",
+          "model_id": "google/veo-3.1"
+        },
+        {
+          "provider": "openrouter",
+          "model_id": "google/veo-3.1-fast"
+        },
+        {
+          "provider": "openrouter",
+          "model_id": "google/veo-3.1-lite"
+        },
+        {
+          "provider": "openrouter",
+          "model_id": "krea/k3-edit"
+        },
+        {
+          "provider": "openrouter",
+          "model_id": "kwaivgi/kling-v3.0-pro"
+        },
+        {
+          "provider": "openrouter",
+          "model_id": "kwaivgi/kling-v3.0-std"
+        },
+        {
+          "provider": "openrouter",
+          "model_id": "microsoft/mai-image-2.6"
+        },
+        {
+          "provider": "openrouter",
+          "model_id": "microsoft/mai-image-2.6-flash"
+        },
+        {
+          "provider": "openrouter",
+          "model_id": "microsoft/mai-transcribe-1.5"
+        },
+        {
+          "provider": "openrouter",
+          "model_id": "minimax/hailuo-3"
+        },
+        {
+          "provider": "openrouter",
+          "model_id": "minimax/hailuo-3-max"
+        },
+        {
+          "provider": "openrouter",
+          "model_id": "mistralai/mistral-embed-2312"
+        },
+        {
+          "provider": "openrouter",
+          "model_id": "mistralai/voxtral-mini-transcribe"
+        },
+        {
+          "provider": "openrouter",
+          "model_id": "nvidia/parakeet-tdt-0.6b-v3"
+        },
+        {
+          "provider": "openrouter",
+          "model_id": "openai/gpt-5-image-mini"
+        },
+        {
+          "provider": "openrouter",
+          "model_id": "openai/gpt-5.4-image-2"
+        },
+        {
+          "provider": "openrouter",
+          "model_id": "openai/gpt-image-2.5-flare"
+        },
+        {
+          "provider": "openrouter",
+          "model_id": "openai/gpt-image-2.5-sunburst"
+        },
+        {
+          "provider": "openrouter",
+          "model_id": "openai/gpt-image-2.6-sunburst"
+        },
+        {
+          "provider": "openrouter",
+          "model_id": "openai/sora-2-pro"
+        },
+        {
+          "provider": "openrouter",
+          "model_id": "openai/text-embedding-3-large"
+        },
+        {
+          "provider": "openrouter",
+          "model_id": "openai/text-embedding-3-small"
+        },
+        {
+          "provider": "openrouter",
+          "model_id": "openai/whisper-1"
+        },
+        {
+          "provider": "openrouter",
+          "model_id": "openai/whisper-large-v3"
+        },
+        {
+          "provider": "openrouter",
+          "model_id": "openai/whisper-large-v3-turbo"
+        },
+        {
+          "provider": "openrouter",
+          "model_id": "qwen/qwen3-asr-flash-2026-02-10"
+        },
+        {
+          "provider": "openrouter",
+          "model_id": "qwen/qwen3-embedding-4b"
+        },
+        {
+          "provider": "openrouter",
+          "model_id": "qwen/qwen3-embedding-8b"
+        },
+        {
+          "provider": "openrouter",
+          "model_id": "runway/gen-4.5"
+        },
+        {
+          "provider": "openrouter",
+          "model_id": "x-ai/grok-imagine-video-1.5"
+        },
+        {
+          "provider": "opper",
+          "model_id": "deepinfra/Qwen/Qwen3-Embedding-0.6B"
+        },
+        {
+          "provider": "opper",
+          "model_id": "deepinfra/Qwen/Qwen3-Embedding-4B"
+        },
+        {
+          "provider": "opper",
+          "model_id": "deepinfra/Qwen/Qwen3-Embedding-8B"
+        },
+        {
+          "provider": "opper",
+          "model_id": "entrim/Qwen/Qwen3-Embedding-8B"
+        },
+        {
+          "provider": "opper",
+          "model_id": "evroc/qwen3-embedding-8b"
+        },
+        {
+          "provider": "opper",
+          "model_id": "gemini/gemini-embedding-001"
+        },
+        {
+          "provider": "opper",
+          "model_id": "gemini/gemini-embedding-2"
+        },
+        {
+          "provider": "opper",
+          "model_id": "ovhcloud/Qwen3-Embedding-8B"
+        },
+        {
+          "provider": "opper",
+          "model_id": "vertexai/gemini-embedding-2"
+        },
+        {
+          "provider": "opper",
+          "model_id": "vertexai/gemini-embedding-2-preview"
+        },
+        {
+          "provider": "siliconflow",
+          "model_id": "BAAI/bge-reranker-v2-m3"
+        },
+        {
+          "provider": "siliconflow",
+          "model_id": "Qwen/Qwen3-Embedding-0.6B"
+        },
+        {
+          "provider": "siliconflow",
+          "model_id": "Qwen/Qwen3-Embedding-4B"
+        },
+        {
+          "provider": "siliconflow",
+          "model_id": "Qwen/Qwen3-Embedding-8B"
+        },
+        {
+          "provider": "siliconflow",
+          "model_id": "Qwen/Qwen3-Reranker-0.6B"
+        },
+        {
+          "provider": "siliconflow",
+          "model_id": "Qwen/Qwen3-Reranker-4B"
+        },
+        {
+          "provider": "siliconflow",
+          "model_id": "Qwen/Qwen3-Reranker-8B"
+        },
+        {
+          "provider": "tokenrouter",
+          "model_id": "dreamina-seedance-2-0-eva"
+        },
+        {
+          "provider": "tokenrouter",
+          "model_id": "dreamina-seedance-2-0-fast-eva"
+        },
+        {
+          "provider": "tokenrouter",
+          "model_id": "dreamina-seedance-2-0-mini-hc"
+        },
+        {
+          "provider": "tokenrouter",
+          "model_id": "dreamina-seedance-2-5-hc"
+        },
+        {
+          "provider": "tokenrouter",
+          "model_id": "google/gemini-embedding-001"
+        },
+        {
+          "provider": "unorouter",
+          "model_id": "plamo-embedding-1b:free"
+        },
+        {
+          "provider": "unorouter",
+          "model_id": "qwen3-embedding-0.6b:free"
+        },
+        {
+          "provider": "unorouter",
+          "model_id": "sea-lion-modernbert-embedding-300m:free"
+        },
+        {
+          "provider": "unorouter",
+          "model_id": "sea-lion-modernbert-embedding-600m:free"
+        },
+        {
+          "provider": "unorouter",
+          "model_id": "whisper-large-v3-turbo:free"
+        },
+        {
+          "provider": "unorouter",
+          "model_id": "whisper:free"
+        },
+        {
+          "provider": "veoaifree-web",
+          "model_id": "seedance"
+        },
+        {
+          "provider": "veoaifree-web",
+          "model_id": "veo"
+        },
+        {
+          "provider": "veoaifree-web",
+          "model_id": "veo-free/seedance"
+        },
+        {
+          "provider": "veoaifree-web",
+          "model_id": "veo-free/veo"
+        },
+        {
+          "provider": "wowrouter",
+          "model_id": "assemblyai/assemblyai-tts-1"
+        },
+        {
+          "provider": "wowrouter",
+          "model_id": "assemblyai/assemblyai-tts-1-1"
+        },
+        {
+          "provider": "wowrouter",
+          "model_id": "google/gemini-embedding-001"
+        },
+        {
+          "provider": "wowrouter",
+          "model_id": "google/gemini-embedding-001:floor"
+        },
+        {
+          "provider": "wowrouter",
+          "model_id": "google/gemini-embedding-001:nitro"
+        },
+        {
+          "provider": "wowrouter",
+          "model_id": "openai/whisper-1"
+        },
+        {
+          "provider": "wowrouter",
+          "model_id": "openai/whisper-large-v3"
+        },
+        {
+          "provider": "wowrouter",
+          "model_id": "openai/whisper-large-v3-turbo"
+        },
+        {
+          "provider": "wowrouter",
+          "model_id": "qwen/qwen3-embedding-4b"
+        },
+        {
+          "provider": "wowrouter",
+          "model_id": "qwen/qwen3-embedding-8b"
+        },
+        {
+          "provider": "wowrouter",
+          "model_id": "qwen/qwen3-tts-1.7b"
+        },
+        {
+          "provider": "wowrouter",
+          "model_id": "tokenrouter/dreamina-seedance-2-0-eva"
+        },
+        {
+          "provider": "wowrouter",
+          "model_id": "tokenrouter/dreamina-seedance-2-0-eva:nitro"
+        },
+        {
+          "provider": "wowrouter",
+          "model_id": "tokenrouter/dreamina-seedance-2-0-fast-eva"
+        },
+        {
+          "provider": "wowrouter",
+          "model_id": "tokenrouter/dreamina-seedance-2-0-fast-eva:nitro"
+        },
+        {
+          "provider": "wowrouter",
+          "model_id": "tokenrouter/dreamina-seedance-2-0-mini-hc"
+        },
+        {
+          "provider": "wowrouter",
+          "model_id": "tokenrouter/dreamina-seedance-2-0-mini-hc:nitro"
+        },
+        {
+          "provider": "wowrouter",
+          "model_id": "tokenrouter/dreamina-seedance-2-5-hc"
+        },
+        {
+          "provider": "wowrouter",
+          "model_id": "tokenrouter/dreamina-seedance-2-5-hc:nitro"
+        },
+        {
+          "provider": "wowrouter",
+          "model_id": "x-ai/grok-voice-tts-1.0"
+        }
+      ],
+      "added_providers": [],
+      "removed_providers": [
+        "comfyui",
+        "veoaifree-web"
+      ]
     }
   ]
 }

@@ -103,12 +103,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/providers/comfyui.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/providers/console.groq.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -313,12 +307,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/providers/veoaifree-web.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/providers/wowrouter.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -337,49 +325,13 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/526mix-animated.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/a-zovya-rpg-inpainting.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/absolutereality.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/absolutereality-free.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/abyss-orangemix.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/abyssorangemix-afterdark.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/ace-step-prompt-to-audio.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/acertainthing.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -469,31 +421,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/agnes-video-2.5.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/agnes-video-2.5-flash.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/agnes-video-v2.0.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/ai21labs-jamba-1.5-large-instruct.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/aio-pixel-art.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -679,19 +607,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/albedobase-xl-3.1.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/albedobase-xl-31-free.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/albedobase-xl-sdxl.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -1135,55 +1051,13 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/amponyxl.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/amponyxl-free.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/analog-diffusion.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/analog-madness.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/anima-turbo-v1.1.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/animagine-xl.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/animagine-xl-4.0.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/animatediff.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/anime-pencil-diffusion.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -3403,43 +3277,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/anylora.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/anything-diffusion.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/anything-diffusion-inpainting.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/anything-v3.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/anything-v5.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/anything-v5-free.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/app-icon-diffusion.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -3505,25 +3343,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/art-of-mtg.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/assemblyai-assemblyai-stt-3-7.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/assemblyai-assemblyai-tts-1.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/assemblyai-assemblyai-tts-1-1.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -3566,12 +3386,6 @@
   </url>
   <url>
     <loc>https://freeaimodels.dpdns.org/models/aura-1-free.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/aurora.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -5293,43 +5107,13 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/baai-bge-base-en-v1.5.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/baai-bge-large-en-v1.5.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/baai-bge-m3-055a7d.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/baai-bge-m3-2022e1.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/baai-bge-reranker-v2-m3.html</loc>
+    <loc>https://freeaimodels.dpdns.org/models/baai-bge-m3.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://freeaimodels.dpdns.org/models/baai-emu-3.5-image.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/babes.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -5485,18 +5269,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/bb95-furry-mix.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/bb95-furry-mix-v14.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/beam.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -5587,25 +5359,13 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/black-forest-labs-flux.1-dev-10f0da.html</loc>
+    <loc>https://freeaimodels.dpdns.org/models/black-forest-labs-flux.1-dev.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/black-forest-labs-flux.1-dev-7e41b7.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/black-forest-labs-flux.1-kontext-dev-8a2a59.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/black-forest-labs-flux.1-kontext-dev-8db525.html</loc>
+    <loc>https://freeaimodels.dpdns.org/models/black-forest-labs-flux.1-kontext-dev.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -5623,13 +5383,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/black-forest-labs-flux.1-schnell-1cb6f9.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/black-forest-labs-flux.1-schnell-c91816.html</loc>
+    <loc>https://freeaimodels.dpdns.org/models/black-forest-labs-flux.1-schnell.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -5894,12 +5648,6 @@
   </url>
   <url>
     <loc>https://freeaimodels.dpdns.org/models/bruhzwater-sapphira-l3.3-70b-0.1.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/bweshmix.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -6589,49 +6337,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/byteplus-seedance-1-0-lite-i2v-250428.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/byteplus-seedance-1-0-lite-t2v-250428.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/byteplus-seedance-1-0-pro-250528.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/byteplus-seedance-2-0-260128.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/byteplus-seedance-2-0-fast-260128.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/byteplus-seedance-2-0-mini-260615.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/callstack-apex.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/camelliamix-2.5d.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -6691,12 +6397,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/cetus-mix.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/character-ai-ovi.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -6710,12 +6410,6 @@
   </url>
   <url>
     <loc>https://freeaimodels.dpdns.org/models/chatterbox-turbo.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/cheese-daddys-landscape-mix.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -8911,24 +8605,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/cohere-rerank-4-fast.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/cohere-rerank-4-pro.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/cohere-rerank-v3.5.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/cohere-tiny-aya-earth.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -8953,12 +8629,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/cohere-transcribe-03-2026.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/cohere-transcribe-2.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -8966,12 +8636,6 @@
   </url>
   <url>
     <loc>https://freeaimodels.dpdns.org/models/cohere-transcribe-2-nano.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/comic-diffusion.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -9031,12 +8695,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/counterfeit.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/creatify-creatify-aurora.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -9067,31 +8725,13 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/cyberrealistic-pony.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/cyberrealistic-pony-free.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/cyriousmix.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/d1.3-ultra.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/dan-mumford-style.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -10112,24 +9752,6 @@
   </url>
   <url>
     <loc>https://freeaimodels.dpdns.org/models/deepinfra-qwen-qwen3-coder-480b-a35b-instruct-turbo.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/deepinfra-qwen-qwen3-embedding-0.6b.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/deepinfra-qwen-qwen3-embedding-4b.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/deepinfra-qwen-qwen3-embedding-8b.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -12091,25 +11713,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/deliberate.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/deliberate-3.0.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/deliberate-free.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/deliberate-inpainting.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -12211,12 +11815,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/distil-whisper-large-v2.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/dola-seed-2-1-turbo.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -12265,103 +11863,13 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/double-exposure-diffusion.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/dreamina-seedance-2-0-eva.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/dreamina-seedance-2-0-fast-eva.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/dreamina-seedance-2-0-mini-hc.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/dreamina-seedance-2-5-hc.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/dreamlike-diffusion.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/dreamlikesamkuvshinov.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/dreamshaper.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/dreamshaper-free.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/dreamshaper-inpainting.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/drex-max-v1.1.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/duchaiten.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/duchaiten-classic-anime.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/dungeons-and-diffusion.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/dungeons-n-waifus.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/edge-of-realism.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/eimis-anime-diffusion.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -12379,25 +11887,13 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/eleven-multilingual-v2-151f43.html</loc>
+    <loc>https://freeaimodels.dpdns.org/models/eleven-multilingual-v2.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/eleven-multilingual-v2-82c8e5.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/eleven-turbo-v2-5-4fc091.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/eleven-turbo-v2-5-a0a9ee.html</loc>
+    <loc>https://freeaimodels.dpdns.org/models/eleven-turbo-v2-5.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -12577,42 +12073,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/elysium-anime.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/embed-multilingual-light-v3.0.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/embed-multilingual-light-v3.0-images.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/embed-multilingual-v3.0.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/embed-multilingual-v3.0-images.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/embed-v4.0.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/embed-v5.0-fast.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -12679,12 +12139,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/entrim-qwen-qwen3-embedding-8b.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/entrim-qwen-qwen3.8-27b.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -12698,18 +12152,6 @@
   </url>
   <url>
     <loc>https://freeaimodels.dpdns.org/models/entrim-zai-org-glm-5.3-flash.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/epic-diffusion.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/epic-diffusion-inpainting.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -12751,12 +12193,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/ether-real-mix.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/evroc-evroc-roc.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -12776,12 +12212,6 @@
   </url>
   <url>
     <loc>https://freeaimodels.dpdns.org/models/evroc-mistralai-mistral-medium-3.5-128b.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/evroc-qwen3-embedding-8b.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -12811,12 +12241,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/experience.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/experiential-auto.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -12841,25 +12265,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/expmix-line.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/faetastic.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/fallenmerick-mn-violet-lotus-12b.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/fantasy-card-diffusion.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -12872,12 +12278,6 @@
   </url>
   <url>
     <loc>https://freeaimodels.dpdns.org/models/fashn-fashn-tryon-v1.6.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/fastpitch.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -13171,12 +12571,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/flat-2d-animerge.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/flat-2d-animerge-free.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -13393,18 +12787,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/flux-dev.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/flux.1-schnell-fp8-compact.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/free-auto.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -13441,19 +12823,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/fustercluck.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/fustercluck-free.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/galena-redux.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -14041,24 +13411,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/gemini-embedding-001.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/gemini-embedding-2.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/gemini-embedding-2-preview.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/gemini-flash-latest.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -14264,18 +13616,6 @@
   </url>
   <url>
     <loc>https://freeaimodels.dpdns.org/models/gemini-gemini-4-neon.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/gemini-gemini-embedding-001.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/gemini-gemini-embedding-2.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -15182,18 +14522,6 @@
   </url>
   <url>
     <loc>https://freeaimodels.dpdns.org/models/geodd-us-kimi-k2.6.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/ghibli-diffusion.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/ghostmix.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -16609,24 +15937,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/google-gemini-embedding-001.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/google-gemini-embedding-001-floor.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/google-gemini-embedding-001-nitro.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/google-gemini-embedding-2.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -17251,37 +16561,13 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/google-veo-3.1-96d490.html</loc>
+    <loc>https://freeaimodels.dpdns.org/models/google-veo-3.1.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/google-veo-3.1-a8563f.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/google-veo-3.1-fast-261c74.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/google-veo-3.1-fast-d931fb.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/google-veo-3.1-fast-i2v.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/google-veo-3.1-i2v.html</loc>
+    <loc>https://freeaimodels.dpdns.org/models/google-veo-3.1-fast.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -18673,12 +17959,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/grapefruit-hentai.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/greenference-gemma-4-31b-it.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -19213,12 +18493,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/gta5-artwork-diffusion.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/guardian-1-decider.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -19273,12 +18547,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/hassaku-xl.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/heabsy-mimo-v26-flash.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -19298,18 +18566,6 @@
   </url>
   <url>
     <loc>https://freeaimodels.dpdns.org/models/heabsy-qwen38-queen.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/healy-s-anime-blend.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/hentai-diffusion.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -19495,12 +18751,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/hrl.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/huawei-bayerlab-marigold-v2.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -19657,12 +18907,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/ibm-granite-embedding-278m-multilingual.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/ibm-granite-granite-4.0-h-micro.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -19717,25 +18961,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/icbinp-i-can-t-believe-it-s-not-photography.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/icbinp-i-cant-believe-its-not-photography-free.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/icomix.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/icomix-inpainting.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -20185,12 +19411,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/inkpunk-diffusion.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/intellect-4.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -20203,12 +19423,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/intfloat-e5-large-v2.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/inworld-inworld-stt-1.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -20216,12 +19430,6 @@
   </url>
   <url>
     <loc>https://freeaimodels.dpdns.org/models/inworld-inworld-stt-1.5.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/inworld-inworld-tts-1.5-max.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -20342,18 +19550,6 @@
   </url>
   <url>
     <loc>https://freeaimodels.dpdns.org/models/jev-preview.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/jim-eidomode.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/juggernaut-xl.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -20923,12 +20119,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/krea2-turbo-fp8.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/kt-midm-k-3.0-pro.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -20995,18 +20185,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/kwaivgi-kling-v3.0-pro.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/kwaivgi-kling-v3.0-std.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/l3-70b-euryale-v2.1-free.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -21055,12 +20233,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/lawlas-s-yiff-mix.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/lebrel-deepseek-v4.1-flash-uncensored.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -21103,12 +20275,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/liberty.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/lightonai-lightonocr-3-4b.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -21134,12 +20300,6 @@
   </url>
   <url>
     <loc>https://freeaimodels.dpdns.org/models/lightricks-ltx-2.3-22b-distilled.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/lightricks-ltx-2.3-distilled.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -21451,12 +20611,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/llama-nemotron-embed-1b-v2.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/llama-sea-lion-v3-8b-it.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -21601,12 +20755,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/lyriel.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/magi-2.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -21614,12 +20762,6 @@
   </url>
   <url>
     <loc>https://freeaimodels.dpdns.org/models/magicpath-juice-1.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/majicmix-realistic.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -21656,12 +20798,6 @@
   </url>
   <url>
     <loc>https://freeaimodels.dpdns.org/models/meganova-web-search.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/meinamix.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -22615,12 +21751,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/microsoft-mai-transcribe-1.5.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/microsoft-mai-transcribe-2.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -22718,12 +21848,6 @@
   </url>
   <url>
     <loc>https://freeaimodels.dpdns.org/models/microsoft-vibevoice-realtime-0.5b.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/midjourney-paintart.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -24457,12 +23581,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/mistralai-mistral-moderation-2603.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/mistralai-mistral-nemo.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -24823,12 +23941,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/modernart-diffusion.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/mongodb-voyage-4.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -24872,12 +23984,6 @@
   </url>
   <url>
     <loc>https://freeaimodels.dpdns.org/models/moondream-parakeet-ultra.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/moonmix-fantasy.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -25568,12 +24674,6 @@
   </url>
   <url>
     <loc>https://freeaimodels.dpdns.org/models/motif-technologies-motif-3-nitro.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/movie-diffusion.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -26323,12 +25423,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/musicgen-medium.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/mytho-max-l2-13b.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -26569,12 +25663,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/nemotron-3.5-embed-8b.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/nemotron-3.5-lightning.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -26684,18 +25772,6 @@
   </url>
   <url>
     <loc>https://freeaimodels.dpdns.org/models/netayume-lumina-image-2.0-v40.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/neurogen.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/neverending-dream.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -27709,25 +26785,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/nova-anime-xl.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/nova-anime-xl-free.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/nova-flat-xl.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/nova-furry-pony.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -28075,12 +27133,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/ntr-mix-il-noob-xl.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/ntr-mix-il-noob-xl-free.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -28117,31 +27169,13 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/nusa-embedding-0001.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/nv-embed-v1.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/nv-embedqa-e5-v5.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/nv-mistralai-mistral-nemo-12b-instruct.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/nv-rerankqa-mistral-4b-v3.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -28730,18 +27764,6 @@
   </url>
   <url>
     <loc>https://freeaimodels.dpdns.org/models/object-removal.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/omni-moderation-2024-09-26.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/omni-moderation-latest.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -31225,24 +30247,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/openai-gpt-image-2.5-flare.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/openai-gpt-image-2.5-sunburst.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/openai-gpt-image-2.6-sunburst.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/openai-gpt-live-1.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -31663,12 +30667,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/openai-omni-moderation-latest.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/openai-particle-1-uncensored-free.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -31789,36 +30787,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/openai-sora-2-pro.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/openai-text-embedding-3-large.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/openai-text-embedding-3-small.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/openai-tts-1.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/openai-tts-1-hd.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/openai-typhoon-v2-5-30b-a3b-instruct.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -31850,24 +30818,6 @@
   </url>
   <url>
     <loc>https://freeaimodels.dpdns.org/models/openai-ultrafast-gpt-6.2-sol.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/openai-whisper-1.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/openai-whisper-large-v3.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/openai-whisper-large-v3-turbo.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -32251,12 +31201,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/ovhcloud-qwen3-embedding-8b.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/ovhcloud-qwen3-vl-30b-a3b.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -32300,12 +31244,6 @@
   </url>
   <url>
     <loc>https://freeaimodels.dpdns.org/models/paperinstruments-ultramarine-1-flash.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/parakeet-ctc-1.1b-asr.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -32455,12 +31393,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/pastel-mix.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/perceptron-isaac-0.1.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -32534,12 +31466,6 @@
   </url>
   <url>
     <loc>https://freeaimodels.dpdns.org/models/perceptron-perceptron-mk1.5-none.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/perfect-world.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -32827,12 +31753,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/photon.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/pika-pika-v2-2.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -32954,12 +31874,6 @@
   </url>
   <url>
     <loc>https://freeaimodels.dpdns.org/models/plamo-3.1-prime-free.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/plamo-embedding-1b-free.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -33253,12 +32167,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/pony-realism.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/poolside-laguna-s-2.1.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -33278,18 +32186,6 @@
   </url>
   <url>
     <loc>https://freeaimodels.dpdns.org/models/pplx-embed-v2-context-9b.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/ppp.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/prefect-pony.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -33344,12 +32240,6 @@
   </url>
   <url>
     <loc>https://freeaimodels.dpdns.org/models/preset-cline-sol62-blog47-20261117-openai-r1.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/pretty-2.5d.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -33434,12 +32324,6 @@
   </url>
   <url>
     <loc>https://freeaimodels.dpdns.org/models/prism-ml-ternary-bonsai-27b.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/project-unreal-engine-5.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -33536,12 +32420,6 @@
   </url>
   <url>
     <loc>https://freeaimodels.dpdns.org/models/prunaai-p-video-upscale-turbo.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/quiet-goodnight-xl.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -33728,12 +32606,6 @@
   </url>
   <url>
     <loc>https://freeaimodels.dpdns.org/models/qwen-image-edit-2511.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/qwen-image-fp8.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -34231,12 +33103,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/qwen-qwen3-asr-flash-2026-02-10.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/qwen-qwen3-coder.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -34321,42 +33187,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/qwen-qwen3-embedding-0.6b-c2f33f.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/qwen-qwen3-embedding-0.6b-cdca07.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/qwen-qwen3-embedding-4b-8c3e15.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/qwen-qwen3-embedding-4b-d9a75f.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/qwen-qwen3-embedding-8b-6dcf4c.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/qwen-qwen3-embedding-8b-c7bcbd.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/qwen-qwen3-next-80b-a3b-instruct.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -34375,31 +33205,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/qwen-qwen3-reranker-0.6b.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/qwen-qwen3-reranker-4b.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/qwen-qwen3-reranker-8b.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/qwen-qwen3-tts-0.6b.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/qwen-qwen3-tts-1.7b.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -34922,12 +33728,6 @@
   </url>
   <url>
     <loc>https://freeaimodels.dpdns.org/models/qwen-qwen3.7-plus-nitro.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/qwen-qwen3.7-text-embedding.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -35629,31 +34429,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/qwen3-embedding-0.6b.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/qwen3-embedding-0.6b-free.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/qwen3-embedding-8b.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/qwen3-next-80b-a3b-thinking.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/qwen3-tts-1.7b.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -36091,31 +34867,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/real-dos-mix.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/real-esrgan-video.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/realbiter.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/realistic-vision.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/realistic-vision-inpainting.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -36517,36 +35269,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/reliberate.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/rerank-multilingual-v3.0.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/rerank-v3.5.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/rerank-v4.0-fast.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/rerank-v4.0-pro.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/resemble-ai-chatterbox.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -36637,12 +35359,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/rev-animated.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/rev-animated-free.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -36674,12 +35390,6 @@
   </url>
   <url>
     <loc>https://freeaimodels.dpdns.org/models/riva-translate-4b-instruct-v2-free.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/rpg.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -36758,12 +35468,6 @@
   </url>
   <url>
     <loc>https://freeaimodels.dpdns.org/models/rundiffusion-juggernaut-flux-base.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/rundiffusion-juggernaut-flux-lightning.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -37147,12 +35851,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/sci-fi-diffusion.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/scribe-v2-262427.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -37219,31 +35917,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/sd-silicon.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/sdxl.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/sdxl-1.0.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/sea-lion-modernbert-embedding-300m-free.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/sea-lion-modernbert-embedding-600m-free.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -37303,12 +35977,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/seedance.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/seedance-2-0.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -37346,30 +36014,6 @@
   </url>
   <url>
     <loc>https://freeaimodels.dpdns.org/models/seedance-2-6-flash.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/seedance-2.0-mini-turbo.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/seedance-2.5.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/seedance-2.6.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/seedance-2.6-flash.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -37639,12 +36283,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/something.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/sonar.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -37778,24 +36416,6 @@
   </url>
   <url>
     <loc>https://freeaimodels.dpdns.org/models/stabilityai-sdxl.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/stable-audio-open.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/stable-diffusion.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/stable-diffusion-inpainting.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -38077,18 +36697,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/svd-xt.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/swamponyxl.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/swamponyxl-free.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -38162,18 +36770,6 @@
   </url>
   <url>
     <loc>https://freeaimodels.dpdns.org/models/sync-sync-react-1.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/systran-faster-whisper-large-v3.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/tacotron2.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -38713,12 +37309,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/text-multilingual-embedding-002.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/thedrummer-artemis-31b-v1.2.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -38792,12 +37382,6 @@
   </url>
   <url>
     <loc>https://freeaimodels.dpdns.org/models/thedrummer-unslopnemo-12b-nitro.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/thenlper-gte-large.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -39103,54 +37687,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/tokenrouter-dreamina-seedance-2-0-eva.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/tokenrouter-dreamina-seedance-2-0-eva-nitro.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/tokenrouter-dreamina-seedance-2-0-fast-eva.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/tokenrouter-dreamina-seedance-2-0-fast-eva-nitro.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/tokenrouter-dreamina-seedance-2-0-mini-hc.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/tokenrouter-dreamina-seedance-2-0-mini-hc-nitro.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/tokenrouter-dreamina-seedance-2-5-hc.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/tokenrouter-dreamina-seedance-2-5-hc-nitro.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/tokenrouter-happyhorse-1-0-i2v.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -39248,12 +37784,6 @@
   </url>
   <url>
     <loc>https://freeaimodels.dpdns.org/models/tongyi-mai-z-image-turbo.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/toonyou.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -39361,36 +37891,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/tts-1.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/tts-1-1106.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/tts-1-hd.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/tts-1-hd-1106.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/tunix-pony.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/tunix-pony-free.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -39469,12 +37969,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/uhmami.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/undi95-remm-slerp-l2-13b.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -39506,12 +38000,6 @@
   </url>
   <url>
     <loc>https://freeaimodels.dpdns.org/models/uniboshi-kimi-k3-abliterated-v1-none.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/unstable-ink-dream.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -39667,12 +38155,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/urpm.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/veed-fabric-1-0.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -39775,18 +38257,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/veo.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/veo-3.1.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/veo-3.1-fast-generate-preview.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -39794,24 +38264,6 @@
   </url>
   <url>
     <loc>https://freeaimodels.dpdns.org/models/veo-3.1-generate-preview.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/veo-3.1-lite-generate-preview.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/veo-free-seedance.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/veo-free-veo.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -40693,19 +39145,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/vertexai-gemini-embedding-2.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/vertexai-gemini-embedding-2-eu.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/vertexai-gemini-embedding-2-preview.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -41119,37 +39559,13 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/wai-ani-nsfw-ponyxl.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/wai-cute-pony.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/wai-cute-pony-free.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/wai-nsfw-illustrious-sdxl.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/wai-nsfw-illustrious-sdxl-free.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/waifu-diffusion.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -41185,24 +39601,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/wan-ai-wan2.2-t2v-a14b.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/wan-ai-wan2.2-ti2v-5b.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/wan-ai-wan2.7-t2v.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/wan3.0-video.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -41228,48 +39626,6 @@
   </url>
   <url>
     <loc>https://freeaimodels.dpdns.org/models/wanx-wan-v3-0.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/western-animation-diffusion.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/whisper-1.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/whisper-free.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/whisper-large-v3.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/whisper-large-v3-turbo.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/whisper-large-v3-turbo-free.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/woop-woop-photo.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -41707,12 +40063,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/x-ai-grok-voice-tts-1.0.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/xai-eu-priority-grok-4.3.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -42128,12 +40478,6 @@
   </url>
   <url>
     <loc>https://freeaimodels.dpdns.org/models/xingchenagi-xing4.1-preview.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/yiffy.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -42997,12 +41341,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://freeaimodels.dpdns.org/models/z-image-turbo-554883.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://freeaimodels.dpdns.org/models/zai-glm-5.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -43190,12 +41528,6 @@
   </url>
   <url>
     <loc>https://freeaimodels.dpdns.org/models/zai-org-glm-5v-turbo.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://freeaimodels.dpdns.org/models/zeipher-female-model.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
