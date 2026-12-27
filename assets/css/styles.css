@@ -2057,10 +2057,17 @@ button.stat-pill[aria-pressed="true"] {
   font-size: 0.86rem;
 }
 .seo-list a {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
   color: #dfe6fb;
   font-weight: 600;
   text-decoration: none;
   overflow-wrap: anywhere;
+}
+.seo-list .model-icon {
+  width: 16px;
+  height: 16px;
 }
 .seo-list a:hover {
   color: #fff;
