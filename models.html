@@ -80,7 +80,7 @@
       </div>
       <h1>Free AI <span class="gradient-text">Models</span></h1>
       <p class="hero-sub">
-        Search and filter free AI models by reasoning, tool calling, vision and thinking support — or switch to the A–Z index.
+        Search and filter free AI models by reasoning, tool calling, vision and thinking support — or switch to the A–Z index or provider table.
       </p>
       <div class="hero-stats" id="hero-stats" aria-label="Directory summary"><!-- SEO:HERO-STATS:START -->
 <div class="stat-pill"><span class="stat-value">40</span><span class="stat-label">Models</span></div><div class="stat-pill"><span class="stat-value">45</span><span class="stat-label">Listings</span></div><div class="stat-pill"><span class="stat-value">11</span><span class="stat-label">Providers</span></div><button class="stat-pill" type="button" data-cap="reasoning" aria-pressed="false" title="Filter by Reasoning"><span class="stat-dot" aria-hidden="true"></span><span class="stat-value">40</span><span class="stat-label">Reasoning</span></button><button class="stat-pill" type="button" data-cap="tool_calling" aria-pressed="false" title="Filter by Tool calling"><span class="stat-dot" aria-hidden="true"></span><span class="stat-value">40</span><span class="stat-label">Tool calling</span></button><button class="stat-pill" type="button" data-cap="vision" aria-pressed="false" title="Filter by Vision"><span class="stat-dot" aria-hidden="true"></span><span class="stat-value">14</span><span class="stat-label">Vision</span></button><button class="stat-pill" type="button" data-cap="thinking" aria-pressed="false" title="Filter by Thinking"><span class="stat-dot" aria-hidden="true"></span><span class="stat-value">2</span><span class="stat-label">Thinking</span></button>
@@ -91,6 +91,7 @@ Data refreshed <time datetime="2026-12-27T10:18:46Z">27 December 2026</time> · 
       <div class="view-switch glass" role="group" aria-label="Switch models view">
         <button class="view-tab is-active" type="button" data-view-tab="directory" aria-pressed="true" aria-controls="models">Directory</button>
         <button class="view-tab" type="button" data-view-tab="index" aria-pressed="false" aria-controls="all-models">Index</button>
+        <button class="view-tab" type="button" data-view-tab="table" aria-pressed="false" aria-controls="models-table-section">Table</button>
       </div>
     </section>
 
@@ -226,6 +227,38 @@ Data refreshed <time datetime="2026-12-27T10:18:46Z">27 December 2026</time> · 
       </div>
     </section>
 <!-- SEO:ALL-MODELS:END -->
+
+    <section id="models-table-section" class="container info-section table-section" aria-labelledby="models-table-title" hidden>
+      <div class="section-head">
+        <div>
+          <span class="section-kicker">Table</span>
+          <h2 id="models-table-title">Free AI models table</h2>
+          <p class="section-sub">Provider-level summary of supported capabilities, free limits, maximum context window, maximum output tokens and website.</p>
+        </div>
+        <div class="index-stats">
+          <span class="result-count" id="models-table-count"></span>
+        </div>
+      </div>
+
+      <div class="table-scroll glass models-table-wrap">
+        <table class="cap-table models-table" id="models-table">
+          <thead>
+            <tr>
+              <th scope="col">PROVIDER</th>
+              <th scope="col" class="cap-col">REASONING</th>
+              <th scope="col" class="cap-col">TOOL CALLING</th>
+              <th scope="col" class="cap-col">VISION</th>
+              <th scope="col" class="cap-col">THINKING</th>
+              <th scope="col">FREE LIMITS</th>
+              <th scope="col">Context window</th>
+              <th scope="col">Max output token</th>
+              <th scope="col">WEBSITE</th>
+            </tr>
+          </thead>
+          <tbody id="models-table-body"></tbody>
+        </table>
+      </div>
+    </section>
 
     <section class="container info-section" aria-label="Trust and safety">
 <!-- SEO:TRUST-WARNING:START -->

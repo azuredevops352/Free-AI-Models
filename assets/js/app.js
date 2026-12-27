@@ -35,6 +35,7 @@
     loaded: false,
     view: "directory",
     setView: null,
+    providers: {},
   };
 
   const $ = (id) => document.getElementById(id);
@@ -53,6 +54,8 @@
     emptyText: $("empty-text"),
     emptyAction: $("empty-action"),
     resultCount: $("result-count"),
+    tableBody: $("models-table-body"),
+    tableCount: $("models-table-count"),
     showcaseGrid: $("showcase-grid"),
     showcaseEmpty: $("showcase-empty"),
     toast: $("toast"),
@@ -111,6 +114,24 @@
       );
     } catch {
       return date.toLocaleDateString();
+    }
+  }
+
+  function formatTokens(value) {
+    const n = Number(value);
+    if (!Number.isFinite(n) || n <= 0) return "—";
+    return n.toLocaleString("en-US");
+  }
+
+  function formatInlineCode(value) {
+    return escapeHtml(value).replace(/`([^`]+)`/g, "<code>$1</code>");
+  }
+
+  function websiteLabel(url) {
+    try {
+      return new URL(url).hostname.replace(/^www\./, "");
+    } catch {
+      return String(url || "");
     }
   }
 
@@ -288,9 +309,94 @@
       </article>`;
   }
 
+  function providerTableRows(list) {
+    const map = new Map();
+    for (const model of list) {
+      const provider = String(model.provider || "unknown");
+      let row = map.get(provider);
+      if (!row) {
+        row = {
+          provider,
+          providerSlug: String(model.provider_slug || ""),
+          reasoning: false,
+          tool_calling: false,
+          vision: false,
+          thinking: false,
+          contextWindow: 0,
+          maxOutput: 0,
+          website: "",
+          modelCount: 0,
+        };
+        map.set(provider, row);
+      }
+      row.modelCount += 1;
+      for (const cap of CAPS) {
+        if (model[cap.key]) row[cap.key] = true;
+      }
+      const context = Math.max(
+        Number(model.context_length) || 0,
+        Number(model.max_input_tokens) || 0
+      );
+      if (context > row.contextWindow) row.contextWindow = context;
+      const maxOutput = Number(model.max_output_tokens) || 0;
+      if (maxOutput > row.maxOutput) row.maxOutput = maxOutput;
+      if (!row.website) row.website = String(model.provider_url || "").trim();
+      if (!row.providerSlug && model.provider_slug) {
+        row.providerSlug = String(model.provider_slug);
+      }
+    }
+    return [...map.values()]
+      .map((row) => {
+        const meta = state.providers[row.provider] || {};
+        return {
+          ...row,
+          freeLimits: String(meta.free_limits || "Unknown"),
+          website: String(meta.website || row.website || "").trim(),
+        };
+      })
+      .sort((a, b) => a.provider.localeCompare(b.provider));
+  }
+
+  function renderTable(list) {
+    if (!els.tableBody) return;
+    const rows = providerTableRows(Array.isArray(list) ? list : filteredModels());
+    if (els.tableCount) {
+      const listings = rows.reduce((total, row) => total + row.modelCount, 0);
+      els.tableCount.textContent = `${rows.length} providers · ${listings} listings`;
+    }
+    if (!rows.length) {
+      els.tableBody.innerHTML =
+        '<tr><td colspan="9">No models match the current filters.</td></tr>';
+      return;
+    }
+    els.tableBody.innerHTML = rows
+      .map((row) => {
+        const providerCell = row.providerSlug
+          ? `<a href="providers/${encodeURIComponent(row.providerSlug)}.html">${escapeHtml(row.provider)}</a>`
+          : escapeHtml(row.provider);
+        const capCells = CAPS.map((cap) => {
+          const on = Boolean(row[cap.key]);
+          return `<td class="cap-cell"><span class="${on ? "yes" : "no"}">${on ? "Yes" : "No"}</span></td>`;
+        }).join("");
+        const websiteCell = row.website
+          ? `<a class="provider-url" href="${escapeHtml(row.website)}" target="_blank" rel="noopener noreferrer" title="${escapeHtml(row.website)}">${escapeHtml(websiteLabel(row.website))}${ICONS.external}</a>`
+          : '<span class="no">Not listed</span>';
+        return `<tr>
+        <td class="provider-cell">${providerCell}</td>
+        ${capCells}
+        <td class="free-limits-cell">${formatInlineCode(row.freeLimits)}</td>
+        <td class="token-cell">${formatTokens(row.contextWindow)}</td>
+        <td class="token-cell">${formatTokens(row.maxOutput)}</td>
+        <td class="website-cell">${websiteCell}</td>
+      </tr>`;
+      })
+      .join("");
+  }
+
   function renderGrid() {
     if (!els.grid) return;
     const list = filteredModels();
+    renderTable(list);
     const total = state.models.length;
     const hasFilters =
       state.query.trim() !== "" || state.provider !== "" || state.caps.size > 0;
@@ -399,7 +505,9 @@
 
   function toggleCap(key) {
     if (!key || !els.grid) return;
-    if (state.view === "index" && state.setView) state.setView("directory", true);
+    if (state.view !== "directory" && state.setView) {
+      state.setView("directory", true);
+    }
     if (state.caps.has(key)) state.caps.delete(key);
     else state.caps.add(key);
     renderGrid();
@@ -550,29 +658,36 @@
     });
   }
 
-  /* ---------- view switch (Directory / Index) ---------- */
+  /* ---------- view switch (Directory / Index / Table) ---------- */
 
   function initViewSwitch() {
     const tabs = document.querySelectorAll("[data-view-tab]");
     if (!tabs.length) return;
     const directory = $("models");
     const index = $("all-models");
+    const table = $("models-table-section");
 
     function setView(view, updateUrl) {
-      const showIndex = view === "index";
-      state.view = showIndex ? "index" : "directory";
+      const next =
+        view === "index" || view === "table" ? view : "directory";
+      state.view = next;
       tabs.forEach((tab) => {
         const active = tab.getAttribute("data-view-tab") === state.view;
         tab.classList.toggle("is-active", active);
         tab.setAttribute("aria-pressed", String(active));
       });
-      if (directory) directory.hidden = showIndex;
-      if (index) index.hidden = !showIndex;
+      if (directory) directory.hidden = next !== "directory";
+      if (index) index.hidden = next !== "index";
+      if (table) table.hidden = next !== "table";
+      if (next === "table") renderTable();
       if (updateUrl) {
         try {
           const url = new URL(window.location.href);
-          if (showIndex) url.searchParams.set("view", "index");
-          else url.searchParams.delete("view");
+          if (next === "index" || next === "table") {
+            url.searchParams.set("view", next);
+          } else {
+            url.searchParams.delete("view");
+          }
           url.hash = "";
           window.history.replaceState(
             null,
@@ -596,11 +711,18 @@
     try {
       const params = new URLSearchParams(window.location.search);
       if (params.get("view") === "index") initial = "index";
+      if (params.get("view") === "table") initial = "table";
       if (
         window.location.hash === "#all-models" ||
         window.location.hash === "#index"
       ) {
         initial = "index";
+      }
+      if (
+        window.location.hash === "#table" ||
+        window.location.hash === "#models-table-section"
+      ) {
+        initial = "table";
       }
     } catch {
       /* ignore */
@@ -623,15 +745,19 @@
     });
   }
 
-  function applyData(data) {
+  function applyData(data, providers) {
     state.models = Array.isArray(data.models) ? data.models : [];
     state.generatedAt = data.generated_at || null;
     state.totalFetched = Number(data.total_fetched) || state.models.length;
+    if (providers && typeof providers === "object") {
+      state.providers = providers.providers || providers;
+    }
     state.loaded = true;
     renderProviderOptions();
     renderStats();
     renderMeta();
     renderGrid();
+    renderTable();
     renderShowcase();
   }
 
@@ -671,6 +797,19 @@
     console.error("Failed to load model data:", error);
   }
 
+  async function loadProviders() {
+    try {
+      const response = await fetch("data/providers.json", {
+        cache: "no-store",
+      });
+      if (!response.ok) return {};
+      const data = await response.json();
+      return data && typeof data === "object" ? data : {};
+    } catch {
+      return {};
+    }
+  }
+
   async function loadData() {
     if (els.grid) els.grid.setAttribute("aria-busy", "true");
     if (els.empty) els.empty.hidden = true;
@@ -685,9 +824,12 @@
     }
 
     try {
-      const response = await fetch("data/models.json", { cache: "no-store" });
+      const [response, providers] = await Promise.all([
+        fetch("data/models.json", { cache: "no-store" }),
+        loadProviders(),
+      ]);
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
-      applyData(await response.json());
+      applyData(await response.json(), providers);
     } catch (error) {
       if (hasEmbedded) {
         applyData(embedded);

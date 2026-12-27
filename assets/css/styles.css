@@ -1923,6 +1923,55 @@ button.stat-pill[aria-pressed="true"] {
   color: var(--muted-2);
 }
 
+/* ---------- Table view (provider summary) ---------- */
+
+.table-section {
+  padding-top: clamp(34px, 4.5vw, 54px);
+}
+.models-table-wrap {
+  margin-top: 16px;
+  padding: 4px 12px;
+  border-radius: 18px;
+}
+.models-table {
+  min-width: 1040px;
+  margin: 0;
+}
+.models-table th,
+.models-table td {
+  padding: 12px 14px;
+}
+.models-table th.cap-col,
+.models-table td.cap-cell {
+  text-align: center;
+  white-space: nowrap;
+}
+.models-table td.provider-cell {
+  white-space: nowrap;
+  font-weight: 650;
+}
+.models-table td.free-limits-cell {
+  min-width: 240px;
+  max-width: 360px;
+  line-height: 1.5;
+  color: var(--muted);
+  font-size: 0.84rem;
+}
+.models-table td.token-cell {
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.models-table td.website-cell {
+  white-space: nowrap;
+}
+.models-table code {
+  font-size: 0.82em;
+}
+.view-switch {
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
 .detail-list {
   display: grid;
   grid-template-columns: auto 1fr;
