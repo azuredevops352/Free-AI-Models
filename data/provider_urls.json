@@ -1,9 +1,10 @@
 {
-  "updated_at": "2026-12-27T06:47:31Z",
+  "updated_at": "2026-12-27T17:28:49Z",
   "providers": {
     "agnes": "https://agnes-ai.com",
     "aihorde": "https://aihorde.net",
     "api-airforce": "https://api.airforce",
+    "bazaarlink.ai": "https://bazaarlink.ai",
     "beatapi": "https://beatapi.io",
     "cline": "https://cline.bot",
     "cloudcode-one": "https://cloudcode.one",
@@ -37,6 +38,8 @@
     "openrouter": "https://openrouter.ai",
     "opper": "https://opper.ai",
     "plugsky": "https://plugsky.com",
+    "requesty": "https://requesty.ai",
+    "routeway": "https://routeway.ai",
     "sandbase": "https://sandbase.ai",
     "siliconflow": "https://siliconflow.com",
     "tokenharbor": "https://tokenharbor.ai",

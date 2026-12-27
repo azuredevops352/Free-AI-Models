@@ -970,6 +970,68 @@
       "last_checked": "2026-12-27",
       "notes": "Listed in the catalog without a website URL; no public provider details were found.",
       "sources": []
+    },
+    "bazaarlink.ai": {
+      "display_name": "BazaarLink",
+      "website": "https://bazaarlink.ai",
+      "base_url": "https://api.bazaarlink.ai/v1",
+      "signup_url": "https://bazaarlink.ai/login",
+      "docs_url": "https://bazaarlink.ai/en/docs",
+      "api_key_required": "yes",
+      "account_required": "yes",
+      "card_required": "no",
+      "openai_compatible": "yes",
+      "free_limits": "5 enabled free models with a shared account-wide allowance: 10 RPM and 60 weighted units/day without credit (20 RPM and 120 weighted units/day with credit), reset daily at 00:00 UTC; 2 concurrent requests per account, plus an IP guard. No credit card required.",
+      "rate_limit": "10 requests/minute (free models, no credit); 20 requests/minute with credit",
+      "daily_limit": "60 weighted units/day shared across free models (120 with credit), resets at 00:00 UTC",
+      "last_checked": "2026-12-27",
+      "notes": "Free models include `deepseek/deepseek-flash-free` and `auto:free`, which always routes to a free model. API keys start with `sk-bl-` and are created at bazaarlink.ai/keys. The legacy base URL `https://bazaarlink.ai/api/v1` is also supported.",
+      "sources": [
+        "https://bazaarlink.ai/free",
+        "https://bazaarlink.ai/en/docs",
+        "https://bazaarlink.ai/en"
+      ]
+    },
+    "requesty": {
+      "display_name": "Requesty",
+      "website": "https://requesty.ai",
+      "base_url": "https://router.requesty.ai/v1",
+      "signup_url": "https://app.requesty.ai/sign-up",
+      "docs_url": "https://docs.requesty.ai/quickstart",
+      "api_key_required": "yes",
+      "account_required": "yes",
+      "card_required": "no",
+      "openai_compatible": "yes",
+      "free_limits": "Free plan: free models only (for example `google/gemma-4-31b-it`), 200 requests/day; no credit card required and free models work with a zero balance.",
+      "rate_limit": "unknown",
+      "daily_limit": "200 requests/day on Free (1,000/day on pay-as-you-go)",
+      "last_checked": "2026-12-27",
+      "notes": "Create an inference key under API Keys in the app. Paid models require credits and add a 5% service fee. EU data residency uses `https://router.eu.requesty.ai/v1`.",
+      "sources": [
+        "https://docs.requesty.ai/quickstart",
+        "https://www.requesty.ai/pricing"
+      ]
+    },
+    "routeway": {
+      "display_name": "Routeway",
+      "website": "https://routeway.ai",
+      "base_url": "https://api.routeway.ai/v1",
+      "signup_url": "https://routeway.ai/dashboard",
+      "docs_url": "https://docs.routeway.ai/getting-started/introduction",
+      "api_key_required": "yes",
+      "account_required": "yes",
+      "card_required": "unknown",
+      "openai_compatible": "yes",
+      "free_limits": "Starter plan is free: 200 requests/day, access to experimental models, a shared low-priority queue, a single concurrent request and community channels.",
+      "rate_limit": "unknown",
+      "daily_limit": "200 requests/day (Starter free plan)",
+      "last_checked": "2026-12-27",
+      "notes": "One OpenAI-compatible API for 280+ models; create an API key in the dashboard. Paid plans list separate daily free-model allowances (Core 250/day, Core Pro 300/day).",
+      "sources": [
+        "https://routeway.ai",
+        "https://routeway.ai/pricing",
+        "https://docs.routeway.ai/getting-started/introduction"
+      ]
     }
   }
 }

@@ -1,4 +1,6 @@
 provider,model_id,reasoning,tool_calling,vision,thinking,context_length,max_input_tokens,max_output_tokens
+bazaarlink.ai,auto:free,True,True,False,False,128000,,
+bazaarlink.ai,deepseek-flash-free,True,True,False,False,1048576,1048576,
 cloudcode-one,qwen3.8-flash-free,True,True,False,False,,,
 combo,deepseek4.1,True,True,False,False,1048576,1048576,
 fastrouter,google/gemma4-26b:free,True,True,True,False,262144,262144,32768
@@ -37,6 +39,11 @@ openrouter,prime-intellect/intellect-4:free-high,True,True,False,False,1048576,,
 openrouter,prime-intellect/intellect-4:free-low,True,True,False,False,1048576,,131072
 openrouter,recursive/flint-v1.1:free,True,True,False,False,262144,262144,235929
 openrouter,~recursive/flint-latest:free,True,True,False,False,262144,262144,235929
+requesty,nvidia/nemotron-3-nano-omni-30b-a3b-reasoning,True,True,False,False,131072,131072,20480
+requesty,nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-high,True,True,False,False,131072,,20480
+routeway,gemma-4-26b-a4b-it-chimerax:free,True,True,True,False,62000,62000,
+routeway,gemma-4-26b-a4b-it-darksoul:free,True,True,True,False,62000,62000,
+routeway,gemma-4-26b-a4b-it-musica:free,True,True,True,False,62000,62000,
 tokenharbor,deepseek-v4-flash:free,True,True,False,True,1000000,1000000,384000
 tokenharbor,deepseek-v4.1-flash:free,True,True,False,False,,,
 tokenharbor,deepseek-v4.1-flash:free-high,True,True,False,False,,,

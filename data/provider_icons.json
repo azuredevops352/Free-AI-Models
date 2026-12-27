@@ -1,6 +1,7 @@
 {
   "updated_at": "2026-12-27",
   "icons": {
+    "bazaarlink.ai": "assets/provider-icons/bazaarlink.ai.png",
     "cloudcode-one": "assets/provider-icons/cloudcode-one.jpg",
     "fastrouter": "assets/provider-icons/fastrouter.png",
     "kilocode": "assets/provider-icons/kilocode.png",
@@ -9,6 +10,8 @@
     "numes": "assets/provider-icons/numes.png",
     "nvidia": "assets/provider-icons/nvidia.png",
     "openrouter": "assets/provider-icons/openrouter.png",
+    "requesty": "assets/provider-icons/requesty.png",
+    "routeway": "assets/provider-icons/routeway.png",
     "tokenharbor": "assets/provider-icons/tokenharbor.png",
     "wowrouter": "assets/provider-icons/wowrouter.png"
   }
