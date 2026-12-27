@@ -1,0 +1,15 @@
+{
+  "updated_at": "2026-12-27",
+  "icons": {
+    "cloudcode-one": "assets/provider-icons/cloudcode-one.jpg",
+    "fastrouter": "assets/provider-icons/fastrouter.png",
+    "kilocode": "assets/provider-icons/kilocode.png",
+    "mixlayer": "assets/provider-icons/mixlayer.png",
+    "naga-ac": "assets/provider-icons/naga-ac.png",
+    "numes": "assets/provider-icons/numes.png",
+    "nvidia": "assets/provider-icons/nvidia.png",
+    "openrouter": "assets/provider-icons/openrouter.png",
+    "tokenharbor": "assets/provider-icons/tokenharbor.png",
+    "wowrouter": "assets/provider-icons/wowrouter.png"
+  }
+}

@@ -37,6 +37,7 @@
     setView: null,
     providers: {},
     modelIcons: {},
+    providerIcons: {},
   };
 
   const $ = (id) => document.getElementById(id);
@@ -147,6 +148,12 @@
       }
     }
     return String(config.default || "");
+  }
+
+  function providerIcon(provider) {
+    const config = state.providerIcons || {};
+    const icons = config.icons && typeof config.icons === "object" ? config.icons : config;
+    return String(icons[provider] || "");
   }
 
   function showToast(message) {
@@ -297,6 +304,10 @@
     const iconHtml = icon
       ? `<img class="model-icon" src="${escapeHtml(icon)}" alt="" width="18" height="18" loading="lazy">`
       : "";
+    const pIcon = providerIcon(provider);
+    const avatar = pIcon
+      ? `<span class="provider-avatar has-icon" aria-hidden="true"><img src="${escapeHtml(pIcon)}" alt="" width="24" height="24" loading="lazy"></span>`
+      : `<span class="provider-avatar" aria-hidden="true">${escapeHtml(initial)}</span>`;
     const chips = CAPS.map((cap) => {
       const on = Boolean(model[cap.key]);
       return `<span class="cap-chip ${on ? "is-on" : "is-off"}" data-cap="${cap.key}" title="${cap.label} ${
@@ -313,7 +324,7 @@
       <article class="model-card glass" style="--delay:${Math.min(index, 12) * 45}ms; --hue:${hue}">
         <div class="card-top">
           <div class="provider">
-            <span class="provider-avatar" aria-hidden="true">${escapeHtml(initial)}</span>
+            ${avatar}
             <div class="provider-meta">
               <span class="provider-name" title="${escapeHtml(provider)}">${escapeHtml(provider)}</span>
               <span class="cap-count">${count}/${CAPS.length} capabilities</span>
@@ -762,7 +773,7 @@
     });
   }
 
-  function applyData(data, providers, modelIcons) {
+  function applyData(data, providers, modelIcons, providerIcons) {
     state.models = Array.isArray(data.models) ? data.models : [];
     state.generatedAt = data.generated_at || null;
     state.totalFetched = Number(data.total_fetched) || state.models.length;
@@ -771,6 +782,9 @@
     }
     if (modelIcons && typeof modelIcons === "object") {
       state.modelIcons = modelIcons;
+    }
+    if (providerIcons && typeof providerIcons === "object") {
+      state.providerIcons = providerIcons;
     }
     state.loaded = true;
     renderProviderOptions();
@@ -843,6 +857,19 @@
     }
   }
 
+  async function loadProviderIcons() {
+    try {
+      const response = await fetch("data/provider_icons.json", {
+        cache: "no-store",
+      });
+      if (!response.ok) return {};
+      const data = await response.json();
+      return data && typeof data === "object" ? data : {};
+    } catch {
+      return {};
+    }
+  }
+
   async function loadData() {
     if (els.grid) els.grid.setAttribute("aria-busy", "true");
     if (els.empty) els.empty.hidden = true;
@@ -857,13 +884,15 @@
     }
 
     try {
-      const [response, providers, modelIcons] = await Promise.all([
-        fetch("data/models.json", { cache: "no-store" }),
-        loadProviders(),
-        loadModelIcons(),
-      ]);
+      const [response, providers, modelIcons, providerIcons] =
+        await Promise.all([
+          fetch("data/models.json", { cache: "no-store" }),
+          loadProviders(),
+          loadModelIcons(),
+          loadProviderIcons(),
+        ]);
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
-      applyData(await response.json(), providers, modelIcons);
+      applyData(await response.json(), providers, modelIcons, providerIcons);
     } catch (error) {
       if (hasEmbedded) {
         applyData(embedded);
