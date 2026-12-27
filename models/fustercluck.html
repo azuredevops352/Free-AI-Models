@@ -110,11 +110,11 @@
 
           <h2>How to use fustercluck with an OpenAI-compatible API</h2>
           <p>
-            Set <code>OPENAI_BASE_URL</code> to the base URL of a provider that lists
-            <code>fustercluck</code> and <code>OPENAI_API_KEY</code> to your key for
-            that provider, then send a chat completion request with
-            <code>"model": "fustercluck"</code>.
+            Set <code>OPENAI_BASE_URL</code> to one of the base URLs below, set
+            <code>OPENAI_API_KEY</code> to a key from the matching provider, then send a
+            chat completion request with <code>"model": "fustercluck"</code>.
           </p>
+          <div class="table-scroll"><table class="cap-table provider-setup-table"><thead><tr><th scope="col">Provider</th><th scope="col">Base URL</th><th scope="col">API key</th><th scope="col">Free limits</th></tr></thead><tbody><tr><td><a href="../providers/unorouter.html">unorouter</a></td><td><code>https://api.unorouter.com/v1</code></td><td><a href="https://unorouter.com" target="_blank" rel="noopener noreferrer">Get API key</a></td><td>1 request/minute on most free text models (5 on some)</td></tr></tbody></table></div>
         </div>
 
         <aside class="detail-side">
@@ -147,10 +147,10 @@
       <div class="glass panel snippet-panel">
         <div class="snippet-head">
           <span class="snippet-dot" aria-hidden="true"></span>
-          cURL example using fustercluck
+          cURL example using fustercluck via unorouter
         </div>
-        <pre><code>curl "$OPENAI_BASE_URL/chat/completions" \
-  -H "Authorization: Bearer $OPENAI_API_KEY" \
+        <pre><code>curl "https://api.unorouter.com/v1/chat/completions" \
+  -H "Authorization: Bearer YOUR_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{
     "model": "fustercluck",

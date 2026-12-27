@@ -110,11 +110,11 @@
 
           <h2>How to use gemma-4-31b-it with an OpenAI-compatible API</h2>
           <p>
-            Set <code>OPENAI_BASE_URL</code> to the base URL of a provider that lists
-            <code>gemma-4-31b-it</code> and <code>OPENAI_API_KEY</code> to your key for
-            that provider, then send a chat completion request with
-            <code>"model": "gemma-4-31b-it"</code>.
+            Set <code>OPENAI_BASE_URL</code> to one of the base URLs below, set
+            <code>OPENAI_API_KEY</code> to a key from the matching provider, then send a
+            chat completion request with <code>"model": "gemma-4-31b-it"</code>.
           </p>
+          <div class="table-scroll"><table class="cap-table provider-setup-table"><thead><tr><th scope="col">Provider</th><th scope="col">Base URL</th><th scope="col">API key</th><th scope="col">Free limits</th></tr></thead><tbody><tr><td><a href="../providers/cline.html">cline</a></td><td><span class="no">Unknown</span></td><td><span class="no">Not listed</span></td><td><span class="no">Unknown</span></td></tr><tr><td><a href="../providers/electronhub.html">electronhub</a></td><td><code>https://api.electronhub.ai/v1</code></td><td><a href="https://app.electronhub.ai" target="_blank" rel="noopener noreferrer">Get API key</a></td><td>120 requests/minute · 10,000 API requests/day</td></tr><tr><td><a href="../providers/naga-ac.html">naga-ac</a></td><td><code>https://api.naga.ac/v1</code></td><td><a href="https://naga.ac" target="_blank" rel="noopener noreferrer">Get API key</a></td><td><span class="no">Unknown</span></td></tr><tr><td><a href="../providers/wowrouter.html">wowrouter</a></td><td><code>https://api.wowrouter.org/v1</code></td><td><a href="https://wowrouter.org/register" target="_blank" rel="noopener noreferrer">Get API key</a></td><td>1,000 requests/minute per API key · No daily limit on free models</td></tr><tr><td><a href="../providers/zerolimitai.html">zerolimitai</a></td><td><code>https://www.zerolimitai.com/api/v1</code></td><td><a href="https://www.zerolimitai.com/register" target="_blank" rel="noopener noreferrer">Get API key</a></td><td>25 calls/day on the free key · 25 calls/day for the first 7 days</td></tr></tbody></table></div>
         </div>
 
         <aside class="detail-side">
@@ -147,10 +147,10 @@
       <div class="glass panel snippet-panel">
         <div class="snippet-head">
           <span class="snippet-dot" aria-hidden="true"></span>
-          cURL example using gemma-4-31b-it
+          cURL example using gemma-4-31b-it via electronhub
         </div>
-        <pre><code>curl "$OPENAI_BASE_URL/chat/completions" \
-  -H "Authorization: Bearer $OPENAI_API_KEY" \
+        <pre><code>curl "https://api.electronhub.ai/v1/chat/completions" \
+  -H "Authorization: Bearer YOUR_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{
     "model": "gemma-4-31b-it",

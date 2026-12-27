@@ -1,0 +1,284 @@
+{
+  "updated_at": "2026-12-27",
+  "providers": {
+    "cline": {
+      "display_name": "Cline",
+      "website": "https://cline.bot",
+      "base_url": "",
+      "signup_url": "",
+      "docs_url": "https://docs.cline.bot/",
+      "api_key_required": "unknown",
+      "account_required": "unknown",
+      "card_required": "unknown",
+      "openai_compatible": "unknown",
+      "free_limits": "Unknown — Cline account sign-ups closed in December 2026; Cline credits and ClinePass are being retired in January 2027.",
+      "rate_limit": "unknown",
+      "daily_limit": "unknown",
+      "last_checked": "2026-12-27",
+      "notes": "Cline is an AI coding agent rather than a documented OpenAI-compatible API provider. No public base URL was found.",
+      "sources": [
+        "https://docs.cline.bot/",
+        "https://cline.bot"
+      ]
+    },
+    "combo": {
+      "display_name": "Combo",
+      "website": "",
+      "base_url": "",
+      "signup_url": "",
+      "docs_url": "",
+      "api_key_required": "unknown",
+      "account_required": "unknown",
+      "card_required": "unknown",
+      "openai_compatible": "unknown",
+      "free_limits": "Unknown — no public website or documentation was found.",
+      "rate_limit": "unknown",
+      "daily_limit": "unknown",
+      "last_checked": "2026-12-27",
+      "notes": "Listed in the catalog without a website URL; no public provider details were found.",
+      "sources": []
+    },
+    "dash.anyapi.ai": {
+      "display_name": "AnyAPI",
+      "website": "https://anyapi.ai",
+      "base_url": "https://api.anyapi.ai/v1",
+      "signup_url": "https://dash.anyapi.ai",
+      "docs_url": "https://docs.anyapi.ai/",
+      "api_key_required": "yes",
+      "account_required": "yes",
+      "card_required": "unknown",
+      "openai_compatible": "yes",
+      "free_limits": "Free tier: 100 requests/minute and 100K daily Anytokens, reset every 24 hours.",
+      "rate_limit": "100 requests/minute (free tier)",
+      "daily_limit": "100K Anytokens/day (free tier)",
+      "last_checked": "2026-12-27",
+      "notes": "Create a free account in the dashboard and generate an API key.",
+      "sources": [
+        "https://docs.anyapi.ai/get-started/quick-start.md",
+        "https://docs.anyapi.ai/get-started/faq.md"
+      ]
+    },
+    "electronhub": {
+      "display_name": "Electron Hub",
+      "website": "https://electronhub.ai",
+      "base_url": "https://api.electronhub.ai/v1",
+      "signup_url": "https://app.electronhub.ai",
+      "docs_url": "https://docs.electronhub.ai/",
+      "api_key_required": "yes",
+      "account_required": "yes",
+      "card_required": "unknown",
+      "openai_compatible": "yes",
+      "free_limits": "Free account: 120 requests/minute and 10,000 API requests/day; 3-minute cooldown after a 429. Some Pro models require a paid plan or credits.",
+      "rate_limit": "120 requests/minute",
+      "daily_limit": "10,000 API requests/day",
+      "last_checked": "2026-12-27",
+      "notes": "Create a free account at app.electronhub.ai and generate a key in the API Keys section.",
+      "sources": [
+        "https://docs.electronhub.ai/getting-started/rate-limits",
+        "https://docs.electronhub.ai/getting-started/quickstart",
+        "https://docs.electronhub.ai/api-reference/chat/completions"
+      ]
+    },
+    "fastrouter": {
+      "display_name": "FastRouter",
+      "website": "https://fastrouter.ai",
+      "base_url": "https://api.fastrouter.ai/api/v1",
+      "signup_url": "https://fastrouter.ai/signup",
+      "docs_url": "https://docs.fastrouter.ai/",
+      "api_key_required": "yes",
+      "account_required": "yes",
+      "card_required": "yes",
+      "openai_compatible": "yes",
+      "free_limits": "Free `:free` models: up to 10 requests per organization per day; requires a positive credit balance.",
+      "rate_limit": "unknown",
+      "daily_limit": "10 requests/day per organization (free models)",
+      "last_checked": "2026-12-27",
+      "notes": "Docs state free-model eligibility requires a positive credit balance; paid credits may be needed.",
+      "sources": [
+        "https://docs.fastrouter.ai/explore-features/free-model-router.md",
+        "https://docs.fastrouter.ai/readme.md"
+      ]
+    },
+    "naga-ac": {
+      "display_name": "NagaAI",
+      "website": "https://naga.ac",
+      "base_url": "https://api.naga.ac/v1",
+      "signup_url": "https://naga.ac",
+      "docs_url": "https://docs.naga.ac/",
+      "api_key_required": "yes",
+      "account_required": "yes",
+      "card_required": "unknown",
+      "openai_compatible": "yes",
+      "free_limits": "Models whose ID ends in `:free` cost no credits. Paid models require prepaid credits (minimum 0.05 credits).",
+      "rate_limit": "unknown",
+      "daily_limit": "unknown",
+      "last_checked": "2026-12-27",
+      "notes": "Supports OpenAI and Anthropic API formats. Create a key at naga.ac/dashboard/api-keys.",
+      "sources": [
+        "https://docs.naga.ac/get-started/quickstart.md",
+        "https://docs.naga.ac/concepts/pricing.md"
+      ]
+    },
+    "numes": {
+      "display_name": "Numes",
+      "website": "https://numes.ai",
+      "base_url": "https://api.numes.ai/api/v1",
+      "signup_url": "https://numes.ai/dashboard/keys",
+      "docs_url": "https://numes.ai/docs/quickstart",
+      "api_key_required": "yes",
+      "account_required": "yes",
+      "card_required": "unknown",
+      "openai_compatible": "yes",
+      "free_limits": "Append `:free` to try free endpoints. Paid requests are charged per request from a USD or BTC balance.",
+      "rate_limit": "unknown",
+      "daily_limit": "unknown",
+      "last_checked": "2026-12-27",
+      "notes": "Model IDs are canonical `author/model` slugs (for example `openai/gpt-6-luna`). Create keys at numes.ai/dashboard/keys.",
+      "sources": [
+        "https://numes.ai/docs/quickstart"
+      ]
+    },
+    "openrouter": {
+      "display_name": "OpenRouter",
+      "website": "https://openrouter.ai",
+      "base_url": "https://openrouter.ai/api/v1",
+      "signup_url": "https://openrouter.ai/keys",
+      "docs_url": "https://openrouter.ai/docs",
+      "api_key_required": "yes",
+      "account_required": "yes",
+      "card_required": "no",
+      "openai_compatible": "yes",
+      "free_limits": "Free `:free` models: 20 requests/minute and 50 requests/day; 1,000 requests/day after purchasing at least $10 in credits.",
+      "rate_limit": "20 requests/minute (free models)",
+      "daily_limit": "50 requests/day; 1,000/day after $10 credits",
+      "last_checked": "2026-12-27",
+      "notes": "Free model IDs end in `:free`. Create API keys at openrouter.ai/keys.",
+      "sources": [
+        "https://openrouter.ai/pricing",
+        "https://openrouter.ai/docs/faq",
+        "https://openrouter.ai/docs/api-reference/overview"
+      ]
+    },
+    "sandbase": {
+      "display_name": "SandBase",
+      "website": "https://sandbase.ai",
+      "base_url": "https://api.sandbase.ai/v1",
+      "signup_url": "https://www.sandbase.ai/login",
+      "docs_url": "https://sandbase.ai/docs",
+      "api_key_required": "yes",
+      "account_required": "yes",
+      "card_required": "unknown",
+      "openai_compatible": "yes",
+      "free_limits": "Default (Bronze) free-model limits: 20 requests/minute and 200 requests/day per organization. Paid top-ups raise limits.",
+      "rate_limit": "20 requests/minute (free models, default Bronze)",
+      "daily_limit": "200 requests/day (free models, default Bronze)",
+      "last_checked": "2026-12-27",
+      "notes": "Sign in with GitHub or Google and create an API key in the console. Free daily quota is shared by the workspace.",
+      "sources": [
+        "https://sandbase.ai/docs/guides/rate-limiting",
+        "https://sandbase.ai/docs/getting-started/quickstart"
+      ]
+    },
+    "tokenharbor": {
+      "display_name": "Token Harbor",
+      "website": "https://tokenharbor.ai",
+      "base_url": "https://tokenharbor.ai/v1",
+      "signup_url": "https://tokenharbor.ai",
+      "docs_url": "https://tokenharbor.ai/docs",
+      "api_key_required": "yes",
+      "account_required": "yes",
+      "card_required": "no",
+      "openai_compatible": "yes",
+      "free_limits": "Free account: 60 requests/minute and 1,800 requests/hour per account (100/min and 3,000/hour per IP). Models ending in `:free` never charge your balance; no card needed.",
+      "rate_limit": "60 requests/minute and 1,800 requests/hour per account",
+      "daily_limit": "unknown",
+      "last_checked": "2026-12-27",
+      "notes": "Supports OpenAI and Anthropic API formats; sign in to create a key.",
+      "sources": [
+        "https://tokenharbor.ai/docs/api/rate-limits",
+        "https://tokenharbor.ai/docs/getting-started/quickstart",
+        "https://tokenharbor.ai/docs/integrations"
+      ]
+    },
+    "tokenrouter": {
+      "display_name": "TokenRouter",
+      "website": "https://www.tokenrouter.com",
+      "base_url": "https://api.tokenrouter.io/v1",
+      "signup_url": "https://www.tokenrouter.com",
+      "docs_url": "https://docs.tokenrouter.io/",
+      "api_key_required": "yes",
+      "account_required": "yes",
+      "card_required": "unknown",
+      "openai_compatible": "yes",
+      "free_limits": "Rate limits vary by plan; see the dashboard. Free-model access depends on the plan.",
+      "rate_limit": "Varies by plan (see dashboard)",
+      "daily_limit": "Varies by plan (see dashboard)",
+      "last_checked": "2026-12-27",
+      "notes": "Docs list the base URL as https://api.tokenrouter.io; OpenAI-compatible SDKs use the /v1 path.",
+      "sources": [
+        "https://docs.tokenrouter.io/api-reference/overview",
+        "https://www.tokenrouter.io/docs/from-openai"
+      ]
+    },
+    "unorouter": {
+      "display_name": "UnoRouter",
+      "website": "https://unorouter.com",
+      "base_url": "https://api.unorouter.com/v1",
+      "signup_url": "https://unorouter.com",
+      "docs_url": "https://unorouter.com/en/docs",
+      "api_key_required": "yes",
+      "account_required": "yes",
+      "card_required": "no",
+      "openai_compatible": "yes",
+      "free_limits": "Free models: 1 request/minute on most text models (5 on some); image/audio 1/hour, embeddings 1 per 30 minutes, video 1 per 6 hours. Paid models have no UnoRouter-imposed limits.",
+      "rate_limit": "1 request/minute on most free text models (5 on some)",
+      "daily_limit": "unknown",
+      "last_checked": "2026-12-27",
+      "notes": "Sign up free with no card and create a key on the API Keys page. The built-in chat can use free models without signup.",
+      "sources": [
+        "https://unorouter.com/en/docs/platform/quickstart",
+        "https://unorouter.com/en/docs/platform/errors-and-rate-limits"
+      ]
+    },
+    "wowrouter": {
+      "display_name": "WowRouter",
+      "website": "https://wowrouter.org",
+      "base_url": "https://api.wowrouter.org/v1",
+      "signup_url": "https://wowrouter.org/register",
+      "docs_url": "https://wowrouter.org/docs",
+      "api_key_required": "yes",
+      "account_required": "yes",
+      "card_required": "no",
+      "openai_compatible": "yes",
+      "free_limits": "Free models: 1,000 requests/minute per API key, no daily request limit, no TPM cap. Free account uses email/password; no card or balance needed.",
+      "rate_limit": "1,000 requests/minute per API key",
+      "daily_limit": "No daily limit on free models",
+      "last_checked": "2026-12-27",
+      "notes": "Create an account and key; free models run with a zero balance.",
+      "sources": [
+        "https://wowrouter.org/free",
+        "https://wowrouter.org/docs",
+        "https://wowrouter.org/faq"
+      ]
+    },
+    "zerolimitai": {
+      "display_name": "ZeroLimitAI",
+      "website": "https://www.zerolimitai.com",
+      "base_url": "https://www.zerolimitai.com/api/v1",
+      "signup_url": "https://www.zerolimitai.com/register",
+      "docs_url": "https://www.zerolimitai.com",
+      "api_key_required": "yes",
+      "account_required": "yes",
+      "card_required": "no",
+      "openai_compatible": "yes",
+      "free_limits": "Free key: 25 calls/day for 7 days, no card required. After that, $99/year or $99 once.",
+      "rate_limit": "25 calls/day on the free key",
+      "daily_limit": "25 calls/day for the first 7 days",
+      "last_checked": "2026-12-27",
+      "notes": "Model `auto` routes to the best available free model; tool calling is supported, embeddings are not yet.",
+      "sources": [
+        "https://www.zerolimitai.com"
+      ]
+    }
+  }
+}

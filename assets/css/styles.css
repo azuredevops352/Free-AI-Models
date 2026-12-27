@@ -2483,6 +2483,24 @@ button.stat-pill[aria-pressed="true"] {
   margin-bottom: 0;
 }
 
+.provider-meta-table th[scope="row"] {
+  width: 32%;
+  white-space: nowrap;
+  text-transform: none;
+  letter-spacing: 0;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--muted);
+}
+.provider-meta-table td,
+.provider-setup-table td {
+  overflow-wrap: anywhere;
+}
+.provider-meta-table code,
+.provider-setup-table code {
+  white-space: nowrap;
+}
+
 @media (max-width: 900px) {
   .detail-grid {
     grid-template-columns: 1fr;

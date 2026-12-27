@@ -81,18 +81,33 @@
       <div class="glass panel">
         <ul class="seo-list"><li><a href="../models/deepseek-v4.1-flash.html">deepseek-v4.1-flash</a><span class="meta">sandbase</span></li><li><a href="../models/deepseek-v4.1-flash-1214.html">deepseek-v4.1-flash-1214</a><span class="meta">sandbase</span></li></ul>
       </div>
+      <div class="glass panel">
+        <h2 class="detail-h2">Provider details</h2>
+        <div class="table-scroll"><table class="cap-table provider-meta-table"><tbody><tr><th scope="row">Provider</th><td>SandBase</td></tr><tr><th scope="row">API base URL</th><td><code>https://api.sandbase.ai/v1</code></td></tr><tr><th scope="row">Sign up / API keys</th><td><a href="https://www.sandbase.ai/login" target="_blank" rel="noopener noreferrer">https://www.sandbase.ai/login</a></td></tr><tr><th scope="row">Documentation</th><td><a href="https://sandbase.ai/docs" target="_blank" rel="noopener noreferrer">https://sandbase.ai/docs</a></td></tr><tr><th scope="row">API key required</th><td><span class="yes">Yes</span></td></tr><tr><th scope="row">Account required</th><td><span class="yes">Yes</span></td></tr><tr><th scope="row">Card required</th><td><span class="no">Unknown</span></td></tr><tr><th scope="row">OpenAI-compatible</th><td><span class="yes">Yes</span></td></tr><tr><th scope="row">Free limits</th><td>Default (Bronze) free-model limits: 20 requests/minute and 200 requests/day per organization. Paid top-ups raise limits.</td></tr><tr><th scope="row">Rate limit</th><td>20 requests/minute (free models, default Bronze)</td></tr><tr><th scope="row">Daily limit</th><td>200 requests/day (free models, default Bronze)</td></tr><tr><th scope="row">Last checked</th><td><time datetime="2026-12-27">27 December 2026</time></td></tr><tr><th scope="row">Notes</th><td>Sign in with GitHub or Google and create an API key in the console. Free daily quota is shared by the workspace.</td></tr></tbody></table></div>
+      </div>
       <div class="glass panel prose detail-prose">
         <h2>How to use sandbase free models</h2>
         <p>
           Each model above links to its detail page with its model ID, capability flags and
-          a ready-to-copy cURL example. Model IDs are shown without the <code>:free</code>
-          suffix; pass the bare model ID to an OpenAI-compatible client configured with
-          sandbase's base URL and API key.
+          a ready-to-copy cURL example. Point an OpenAI-compatible client at <code>https://api.sandbase.ai/v1</code> and use an API key from <a href="https://www.sandbase.ai/login" target="_blank" rel="noopener noreferrer">the signup page</a>. Model IDs are shown without the <code>:free</code> suffix; pass the bare model ID to the client.
         </p>
         <p>
           Free availability is based on the <code>:free</code> list at the last refresh
           (26 December 2026) and can change at any time. Check sandbase's terms before use.
         </p>
+      </div>
+      <div class="glass panel snippet-panel">
+        <div class="snippet-head">
+          <span class="snippet-dot" aria-hidden="true"></span>
+          cURL example using sandbase and deepseek-v4.1-flash
+        </div>
+        <pre><code>curl "https://api.sandbase.ai/v1/chat/completions" \
+  -H "Authorization: Bearer YOUR_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "model": "deepseek-v4.1-flash",
+    "messages": [{"role": "user", "content": "Hello!"}]
+  }'</code></pre>
       </div>
       <div class="glass panel trust-warning" role="note" aria-label="Trust and safety warning">
   <h2>Before you use these models</h2>

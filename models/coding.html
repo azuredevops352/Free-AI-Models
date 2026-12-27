@@ -110,11 +110,11 @@
 
           <h2>How to use coding with an OpenAI-compatible API</h2>
           <p>
-            Set <code>OPENAI_BASE_URL</code> to the base URL of a provider that lists
-            <code>coding</code> and <code>OPENAI_API_KEY</code> to your key for
-            that provider, then send a chat completion request with
-            <code>"model": "coding"</code>.
+            Set <code>OPENAI_BASE_URL</code> to one of the base URLs below, set
+            <code>OPENAI_API_KEY</code> to a key from the matching provider, then send a
+            chat completion request with <code>"model": "coding"</code>.
           </p>
+          <div class="table-scroll"><table class="cap-table provider-setup-table"><thead><tr><th scope="col">Provider</th><th scope="col">Base URL</th><th scope="col">API key</th><th scope="col">Free limits</th></tr></thead><tbody><tr><td><a href="../providers/combo.html">combo</a></td><td><span class="no">Unknown</span></td><td><span class="no">Not listed</span></td><td><span class="no">Unknown</span></td></tr></tbody></table></div>
         </div>
 
         <aside class="detail-side">
@@ -150,7 +150,7 @@
           cURL example using coding
         </div>
         <pre><code>curl "$OPENAI_BASE_URL/chat/completions" \
-  -H "Authorization: Bearer $OPENAI_API_KEY" \
+  -H "Authorization: Bearer YOUR_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{
     "model": "coding",

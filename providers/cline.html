@@ -81,18 +81,33 @@
       <div class="glass panel">
         <ul class="seo-list"><li><a href="../models/gemma-4-26b-a4b-it.html">gemma-4-26b-a4b-it</a><span class="meta">cline</span></li><li><a href="../models/gemma-4-31b-it.html">gemma-4-31b-it</a><span class="meta">cline</span></li><li><a href="../models/glm-5.3.html">glm-5.3</a><span class="meta">cline</span></li><li><a href="../models/glm-latest.html">glm-latest</a><span class="meta">cline</span></li><li><a href="../models/toolcall.html">toolcall</a><span class="meta">cline</span></li></ul>
       </div>
+      <div class="glass panel">
+        <h2 class="detail-h2">Provider details</h2>
+        <div class="table-scroll"><table class="cap-table provider-meta-table"><tbody><tr><th scope="row">Provider</th><td>Cline</td></tr><tr><th scope="row">API base URL</th><td><span class="no">Not listed</span></td></tr><tr><th scope="row">Sign up / API keys</th><td><span class="no">Not listed</span></td></tr><tr><th scope="row">Documentation</th><td><a href="https://docs.cline.bot/" target="_blank" rel="noopener noreferrer">https://docs.cline.bot/</a></td></tr><tr><th scope="row">API key required</th><td><span class="no">Unknown</span></td></tr><tr><th scope="row">Account required</th><td><span class="no">Unknown</span></td></tr><tr><th scope="row">Card required</th><td><span class="no">Unknown</span></td></tr><tr><th scope="row">OpenAI-compatible</th><td><span class="no">Unknown</span></td></tr><tr><th scope="row">Free limits</th><td>Unknown — Cline account sign-ups closed in December 2026; Cline credits and ClinePass are being retired in January 2027.</td></tr><tr><th scope="row">Rate limit</th><td><span class="no">Unknown</span></td></tr><tr><th scope="row">Daily limit</th><td><span class="no">Unknown</span></td></tr><tr><th scope="row">Last checked</th><td><time datetime="2026-12-27">27 December 2026</time></td></tr><tr><th scope="row">Notes</th><td>Cline is an AI coding agent rather than a documented OpenAI-compatible API provider. No public base URL was found.</td></tr></tbody></table></div>
+      </div>
       <div class="glass panel prose detail-prose">
         <h2>How to use cline free models</h2>
         <p>
           Each model above links to its detail page with its model ID, capability flags and
-          a ready-to-copy cURL example. Model IDs are shown without the <code>:free</code>
-          suffix; pass the bare model ID to an OpenAI-compatible client configured with
-          cline's base URL and API key.
+          a ready-to-copy cURL example. No public OpenAI-compatible base URL was found for cline. Model IDs are shown without the <code>:free</code> suffix; pass the bare model ID to a client configured for this provider.
         </p>
         <p>
           Free availability is based on the <code>:free</code> list at the last refresh
           (26 December 2026) and can change at any time. Check cline's terms before use.
         </p>
+      </div>
+      <div class="glass panel snippet-panel">
+        <div class="snippet-head">
+          <span class="snippet-dot" aria-hidden="true"></span>
+          cURL example using cline and gemma-4-26b-a4b-it
+        </div>
+        <pre><code>curl "$OPENAI_BASE_URL/chat/completions" \
+  -H "Authorization: Bearer YOUR_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "model": "gemma-4-26b-a4b-it",
+    "messages": [{"role": "user", "content": "Hello!"}]
+  }'</code></pre>
       </div>
       <div class="glass panel trust-warning" role="note" aria-label="Trust and safety warning">
   <h2>Before you use these models</h2>

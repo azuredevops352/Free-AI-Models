@@ -81,18 +81,33 @@
       <div class="glass panel">
         <ul class="seo-list"><li><a href="../models/flint-latest.html">flint-latest</a><span class="meta">openrouter</span></li><li><a href="../models/flint-v1.1.html">flint-v1.1</a><span class="meta">openrouter</span></li><li><a href="../models/gemma-4-26b-a4b-it.html">gemma-4-26b-a4b-it</a><span class="meta">openrouter</span></li><li><a href="../models/glm-5.3.html">glm-5.3</a><span class="meta">openrouter</span></li><li><a href="../models/glm-latest.html">glm-latest</a><span class="meta">openrouter</span></li><li><a href="../models/intellect-4.html">intellect-4</a><span class="meta">openrouter</span></li><li><a href="../models/lfm-3-1.7b.html">lfm-3-1.7b</a><span class="meta">openrouter</span></li><li><a href="../models/lingdt-decision-fast-1.0.html">lingdt-decision-fast-1.0</a><span class="meta">openrouter</span></li><li><a href="../models/nemotron-3-nano-omni-30b-a3b-reasoning.html">nemotron-3-nano-omni-30b-a3b-reasoning</a><span class="meta">openrouter</span></li><li><a href="../models/nemotron-3-ultra-550b-a55b.html">nemotron-3-ultra-550b-a55b</a><span class="meta">openrouter</span></li><li><a href="../models/nemotron-3.5-lightning.html">nemotron-3.5-lightning</a><span class="meta">openrouter</span></li><li><a href="../models/nemotron-3.5-super-vl.html">nemotron-3.5-super-vl</a><span class="meta">openrouter</span></li><li><a href="../models/particle-1.html">particle-1</a><span class="meta">openrouter</span></li><li><a href="../models/pplx-decider-flash-latest.html">pplx-decider-flash-latest</a><span class="meta">openrouter</span></li><li><a href="../models/pplx-decider-flash-v1.3.html">pplx-decider-flash-v1.3</a><span class="meta">openrouter</span></li><li><a href="../models/pplx-decider-latest.html">pplx-decider-latest</a><span class="meta">openrouter</span></li><li><a href="../models/pplx-decider-v1.3.html">pplx-decider-v1.3</a><span class="meta">openrouter</span></li><li><a href="../models/raven-1.html">raven-1</a><span class="meta">openrouter</span></li><li><a href="../models/span-01-lite.html">span-01-lite</a><span class="meta">openrouter</span></li><li><a href="../models/toolcall.html">toolcall</a><span class="meta">openrouter</span></li></ul>
       </div>
+      <div class="glass panel">
+        <h2 class="detail-h2">Provider details</h2>
+        <div class="table-scroll"><table class="cap-table provider-meta-table"><tbody><tr><th scope="row">Provider</th><td>OpenRouter</td></tr><tr><th scope="row">API base URL</th><td><code>https://openrouter.ai/api/v1</code></td></tr><tr><th scope="row">Sign up / API keys</th><td><a href="https://openrouter.ai/keys" target="_blank" rel="noopener noreferrer">https://openrouter.ai/keys</a></td></tr><tr><th scope="row">Documentation</th><td><a href="https://openrouter.ai/docs" target="_blank" rel="noopener noreferrer">https://openrouter.ai/docs</a></td></tr><tr><th scope="row">API key required</th><td><span class="yes">Yes</span></td></tr><tr><th scope="row">Account required</th><td><span class="yes">Yes</span></td></tr><tr><th scope="row">Card required</th><td><span class="no">No</span></td></tr><tr><th scope="row">OpenAI-compatible</th><td><span class="yes">Yes</span></td></tr><tr><th scope="row">Free limits</th><td>Free <code>:free</code> models: 20 requests/minute and 50 requests/day; 1,000 requests/day after purchasing at least $10 in credits.</td></tr><tr><th scope="row">Rate limit</th><td>20 requests/minute (free models)</td></tr><tr><th scope="row">Daily limit</th><td>50 requests/day; 1,000/day after $10 credits</td></tr><tr><th scope="row">Last checked</th><td><time datetime="2026-12-27">27 December 2026</time></td></tr><tr><th scope="row">Notes</th><td>Free model IDs end in <code>:free</code>. Create API keys at openrouter.ai/keys.</td></tr></tbody></table></div>
+      </div>
       <div class="glass panel prose detail-prose">
         <h2>How to use openrouter free models</h2>
         <p>
           Each model above links to its detail page with its model ID, capability flags and
-          a ready-to-copy cURL example. Model IDs are shown without the <code>:free</code>
-          suffix; pass the bare model ID to an OpenAI-compatible client configured with
-          openrouter's base URL and API key.
+          a ready-to-copy cURL example. Point an OpenAI-compatible client at <code>https://openrouter.ai/api/v1</code> and use an API key from <a href="https://openrouter.ai/keys" target="_blank" rel="noopener noreferrer">the signup page</a>. Model IDs are shown without the <code>:free</code> suffix; pass the bare model ID to the client.
         </p>
         <p>
           Free availability is based on the <code>:free</code> list at the last refresh
           (26 December 2026) and can change at any time. Check openrouter's terms before use.
         </p>
+      </div>
+      <div class="glass panel snippet-panel">
+        <div class="snippet-head">
+          <span class="snippet-dot" aria-hidden="true"></span>
+          cURL example using openrouter and flint-latest
+        </div>
+        <pre><code>curl "https://openrouter.ai/api/v1/chat/completions" \
+  -H "Authorization: Bearer YOUR_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "model": "flint-latest",
+    "messages": [{"role": "user", "content": "Hello!"}]
+  }'</code></pre>
       </div>
       <div class="glass panel trust-warning" role="note" aria-label="Trust and safety warning">
   <h2>Before you use these models</h2>
