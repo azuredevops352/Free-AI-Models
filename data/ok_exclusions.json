@@ -1,72 +1,12 @@
 {
   "updated_at": "2026-12-28",
-  "note": "Temporary OK-filter exclusions. An exclusion applies while today (UTC) is before 'until' and is revoked automatically on that date.",
+  "note": "Temporary OK-filter exclusions. An exclusion applies while today (UTC) is before 'until' and is revoked automatically on that date. Provider-level entries (model_id '*') cover every model of that provider automatically, including models added later; excluded models are skipped by test_models.py until then.",
   "exclusions": [
     {
       "provider": "freemodel.in",
-      "model_id": "claude-haiku-5.5",
+      "model_id": "*",
       "until": "2027-01-28",
-      "reason": "FreeModel free 1M-token monthly quota exhausted by OK testing; resets Jan 27, 2027 13:39 UTC."
-    },
-    {
-      "provider": "freemodel.in",
-      "model_id": "claude-haiku-5.5-high",
-      "until": "2027-01-28",
-      "reason": "FreeModel free 1M-token monthly quota exhausted by OK testing; resets Jan 27, 2027 13:39 UTC."
-    },
-    {
-      "provider": "freemodel.in",
-      "model_id": "claude-haiku-5.5-low",
-      "until": "2027-01-28",
-      "reason": "FreeModel free 1M-token monthly quota exhausted by OK testing; resets Jan 27, 2027 13:39 UTC."
-    },
-    {
-      "provider": "freemodel.in",
-      "model_id": "claude-haiku-5.5-medium",
-      "until": "2027-01-28",
-      "reason": "FreeModel free 1M-token monthly quota exhausted by OK testing; resets Jan 27, 2027 13:39 UTC."
-    },
-    {
-      "provider": "freemodel.in",
-      "model_id": "claude-haiku-5.5-xhigh",
-      "until": "2027-01-28",
-      "reason": "FreeModel free 1M-token monthly quota exhausted by OK testing; resets Jan 27, 2027 13:39 UTC."
-    },
-    {
-      "provider": "freemodel.in",
-      "model_id": "deepseek-v4.1-flash-1017",
-      "until": "2027-01-28",
-      "reason": "FreeModel free 1M-token monthly quota exhausted by OK testing; resets Jan 27, 2027 13:39 UTC."
-    },
-    {
-      "provider": "freemodel.in",
-      "model_id": "glm-5.3-flash",
-      "until": "2027-01-28",
-      "reason": "FreeModel free 1M-token monthly quota exhausted by OK testing; resets Jan 27, 2027 13:39 UTC."
-    },
-    {
-      "provider": "freemodel.in",
-      "model_id": "gpt-6-luna",
-      "until": "2027-01-28",
-      "reason": "FreeModel free 1M-token monthly quota exhausted by OK testing; resets Jan 27, 2027 13:39 UTC."
-    },
-    {
-      "provider": "freemodel.in",
-      "model_id": "gpt-6.2-astra",
-      "until": "2027-01-28",
-      "reason": "FreeModel free 1M-token monthly quota exhausted by OK testing; resets Jan 27, 2027 13:39 UTC."
-    },
-    {
-      "provider": "freemodel.in",
-      "model_id": "grok-4.7",
-      "until": "2027-01-28",
-      "reason": "FreeModel free 1M-token monthly quota exhausted by OK testing; resets Jan 27, 2027 13:39 UTC."
-    },
-    {
-      "provider": "freemodel.in",
-      "model_id": "no-think/claude-haiku-5.5",
-      "until": "2027-01-28",
-      "reason": "FreeModel free 1M-token monthly quota exhausted by OK testing; resets Jan 27, 2027 13:39 UTC."
+      "reason": "FreeModel free 1M-token monthly quota exhausted by OK testing; resets Jan 27, 2027 13:39 UTC. Do not test this provider until the exclusion expires."
     }
   ]
 }
