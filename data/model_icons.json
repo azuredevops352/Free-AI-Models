@@ -1,46 +1,186 @@
 {
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "default": "assets/icons/generic.svg",
   "rules": [
-    { "match": "deepseek", "icon": "assets/icons/deepseek.svg" },
-    { "match": "nemotron", "icon": "assets/icons/nvidia.svg" },
-    { "match": "nvidia/", "icon": "assets/icons/nvidia.svg" },
-    { "match": "qwen", "icon": "assets/icons/qwen.svg" },
-    { "match": "gemma", "icon": "assets/icons/google.svg" },
-    { "match": "gemini", "icon": "assets/icons/gemini.svg" },
-    { "match": "google/", "icon": "assets/icons/google.svg" },
-    { "match": "gpt-oss", "icon": "assets/icons/openai.svg" },
-    { "match": "openai/", "icon": "assets/icons/openai.svg" },
-    { "match": "openrouter/", "icon": "assets/icons/openrouter.svg" },
-    { "match": "lfm-", "icon": "assets/icons/liquid.svg" },
-    { "match": "liquid/", "icon": "assets/icons/liquid.svg" },
-    { "match": "laguna-", "icon": "assets/icons/poolside.svg" },
-    { "match": "poolside/", "icon": "assets/icons/poolside.svg" },
-    { "match": "claude", "icon": "assets/icons/anthropic.svg" },
-    { "match": "anthropic/", "icon": "assets/icons/anthropic.svg" },
-    { "match": "kimi", "icon": "assets/icons/kimi.svg" },
-    { "match": "moonshot", "icon": "assets/icons/moonshot.svg" },
-    { "match": "minimax", "icon": "assets/icons/minimax.svg" },
-    { "match": "mistral", "icon": "assets/icons/mistral.svg" },
-    { "match": "glm", "icon": "assets/icons/zhipu.svg" },
-    { "match": "z-ai/", "icon": "assets/icons/zhipu.svg" },
-    { "match": "grok", "icon": "assets/icons/xai.svg" },
-    { "match": "x-ai/", "icon": "assets/icons/xai.svg" },
-    { "match": "cohere", "icon": "assets/icons/cohere.svg" },
-    { "match": "command-", "icon": "assets/icons/cohere.svg" },
-    { "match": "llama", "icon": "assets/icons/meta.svg" },
-    { "match": "meta/", "icon": "assets/icons/meta.svg" },
-    { "match": "step-", "icon": "assets/icons/stepfun.svg" },
-    { "match": "ernie", "icon": "assets/icons/baidu.svg" },
-    { "match": "solar", "icon": "assets/icons/upstage.svg" },
-    { "match": "tencent/", "icon": "assets/icons/tencent.svg" },
-    { "match": "hy3", "icon": "assets/icons/tencent.svg" },
-    { "match": "hy4", "icon": "assets/icons/tencent.svg" },
-    { "match": "arcee", "icon": "assets/icons/arcee-ai.svg" },
-    { "match": "inclusionai", "icon": "assets/icons/inclusionai.svg" },
-    { "match": "ling-", "icon": "assets/icons/inclusionai.svg" },
-    { "match": "sensenova", "icon": "assets/icons/sensenova.svg" },
-    { "match": "granite", "icon": "assets/icons/ibm.svg" },
-    { "match": "yi-", "icon": "assets/icons/yi.svg" }
+    {
+      "match": "deepseek",
+      "icon": "assets/icons/deepseek.svg"
+    },
+    {
+      "match": "nemotron",
+      "icon": "assets/icons/nvidia.svg"
+    },
+    {
+      "match": "nvidia/",
+      "icon": "assets/icons/nvidia.svg"
+    },
+    {
+      "match": "qwen",
+      "icon": "assets/icons/qwen.svg"
+    },
+    {
+      "match": "gemma",
+      "icon": "assets/icons/google.svg"
+    },
+    {
+      "match": "gemini",
+      "icon": "assets/icons/gemini.svg"
+    },
+    {
+      "match": "google/",
+      "icon": "assets/icons/google.svg"
+    },
+    {
+      "match": "gpt-oss",
+      "icon": "assets/icons/openai.svg"
+    },
+    {
+      "match": "openai/",
+      "icon": "assets/icons/openai.svg"
+    },
+    {
+      "match": "openrouter/",
+      "icon": "assets/icons/openrouter.svg"
+    },
+    {
+      "match": "lfm-",
+      "icon": "assets/icons/liquid.svg"
+    },
+    {
+      "match": "liquid/",
+      "icon": "assets/icons/liquid.svg"
+    },
+    {
+      "match": "laguna-",
+      "icon": "assets/icons/poolside.svg"
+    },
+    {
+      "match": "poolside/",
+      "icon": "assets/icons/poolside.svg"
+    },
+    {
+      "match": "claude",
+      "icon": "assets/icons/anthropic.svg"
+    },
+    {
+      "match": "anthropic/",
+      "icon": "assets/icons/anthropic.svg"
+    },
+    {
+      "match": "kimi",
+      "icon": "assets/icons/kimi.svg"
+    },
+    {
+      "match": "moonshot",
+      "icon": "assets/icons/moonshot.svg"
+    },
+    {
+      "match": "minimax",
+      "icon": "assets/icons/minimax.svg"
+    },
+    {
+      "match": "mistral",
+      "icon": "assets/icons/mistral.svg"
+    },
+    {
+      "match": "glm",
+      "icon": "assets/icons/zhipu.svg"
+    },
+    {
+      "match": "z-ai/",
+      "icon": "assets/icons/zhipu.svg"
+    },
+    {
+      "match": "grok",
+      "icon": "assets/icons/xai.svg"
+    },
+    {
+      "match": "x-ai/",
+      "icon": "assets/icons/xai.svg"
+    },
+    {
+      "match": "cohere",
+      "icon": "assets/icons/cohere.svg"
+    },
+    {
+      "match": "command-",
+      "icon": "assets/icons/cohere.svg"
+    },
+    {
+      "match": "llama",
+      "icon": "assets/icons/meta.svg"
+    },
+    {
+      "match": "meta/",
+      "icon": "assets/icons/meta.svg"
+    },
+    {
+      "match": "step-",
+      "icon": "assets/icons/stepfun.svg"
+    },
+    {
+      "match": "ernie",
+      "icon": "assets/icons/baidu.svg"
+    },
+    {
+      "match": "solar",
+      "icon": "assets/icons/upstage.svg"
+    },
+    {
+      "match": "tencent/",
+      "icon": "assets/icons/tencent.svg"
+    },
+    {
+      "match": "hy3",
+      "icon": "assets/icons/tencent.svg"
+    },
+    {
+      "match": "hy4",
+      "icon": "assets/icons/tencent.svg"
+    },
+    {
+      "match": "arcee",
+      "icon": "assets/icons/arcee-ai.svg"
+    },
+    {
+      "match": "inclusionai",
+      "icon": "assets/icons/inclusionai.svg"
+    },
+    {
+      "match": "ling-",
+      "icon": "assets/icons/inclusionai.svg"
+    },
+    {
+      "match": "sensenova",
+      "icon": "assets/icons/sensenova.svg"
+    },
+    {
+      "match": "granite",
+      "icon": "assets/icons/ibm.svg"
+    },
+    {
+      "match": "yi-",
+      "icon": "assets/icons/yi.svg"
+    },
+    {
+      "match": "sarvam",
+      "icon": "assets/icons/sarvam.svg"
+    },
+    {
+      "match": "particle",
+      "icon": "assets/icons/particle.png"
+    },
+    {
+      "match": "prime-intellect",
+      "icon": "assets/icons/prime-intellect.ico"
+    },
+    {
+      "match": "recursive/",
+      "icon": "assets/icons/recursive.png"
+    },
+    {
+      "match": "flint",
+      "icon": "assets/icons/recursive.png"
+    }
   ]
 }

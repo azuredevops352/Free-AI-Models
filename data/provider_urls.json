@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T17:28:49Z",
+  "updated_at": "2026-12-28T05:29:24Z",
   "providers": {
     "agnes": "https://agnes-ai.com",
     "aihorde": "https://aihorde.net",
@@ -29,12 +29,14 @@
     "meganova-ai": "https://meganova.ai",
     "minimax-code": "https://code.minimax.io",
     "mixlayer": "https://www.mixlayer.com",
+    "morph": "https://www.morphllm.com",
     "muniti-ai": "https://munito.ai",
     "naga-ac": "https://naga.ac",
     "neosantara": "https://www.neosantara.xyz",
     "novita.ai": "https://novita.ai",
     "numes": "https://numes.ai",
     "nvidia": "https://build.nvidia.com",
+    "openadapter": "https://openadapter.dev",
     "openrouter": "https://openrouter.ai",
     "opper": "https://opper.ai",
     "plugsky": "https://plugsky.com",
