@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "icons": {
     "bazaarlink.ai": "assets/provider-icons/bazaarlink.ai.png",
     "cloudcode-one": "assets/provider-icons/cloudcode-one.jpg",
@@ -13,6 +13,7 @@
     "requesty": "assets/provider-icons/requesty.png",
     "routeway": "assets/provider-icons/routeway.png",
     "tokenharbor": "assets/provider-icons/tokenharbor.png",
-    "wowrouter": "assets/provider-icons/wowrouter.png"
+    "wowrouter": "assets/provider-icons/wowrouter.png",
+    "freemodel.in": "assets/provider-icons/freemodel.in.png"
   }
 }

@@ -181,6 +181,10 @@
     {
       "match": "flint",
       "icon": "assets/icons/recursive.png"
+    },
+    {
+      "match": "gpt-",
+      "icon": "assets/icons/openai.svg"
     }
   ]
 }

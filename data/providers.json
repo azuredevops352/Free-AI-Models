@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T05:29:36Z",
+  "updated_at": "2026-12-28T14:01:32Z",
   "providers": {
     "Gonaka-Broker": {
       "display_name": "Gonka Broker",
@@ -457,6 +457,28 @@
         "https://freeaiapikey.com",
         "https://freeaiapikey.com/docs",
         "https://freeaiapikey.com/pricing"
+      ]
+    },
+    "freemodel.in": {
+      "display_name": "FreeModel",
+      "website": "https://freemodel.in",
+      "base_url": "https://freemodel.in/v1",
+      "signup_url": "https://freemodel.in/dashboard",
+      "docs_url": "https://freemodel.in/docs/getting-started",
+      "api_key_required": "yes",
+      "account_required": "yes",
+      "card_required": "no",
+      "openai_compatible": "yes",
+      "free_limits": "Free plan includes 1M tokens per month and 6 free models: GPT-6.2 Astra, GPT-6 Luna, Grok 4.7, Claude Haiku 5.5, GLM-5.3 Flash and DeepSeek V4.1 Flash 1017. One-time Telegram verification is required. No card needed.",
+      "rate_limit": "unknown - speed limits apply across all keys and models on the account.",
+      "daily_limit": "unknown",
+      "last_checked": "2026-12-28",
+      "notes": "FreeModel exposes an OpenAI-compatible API at https://freemodel.in/v1 and an Anthropic-format API at https://freemodel.in. The same API key works with both formats for the free models. Create an API key in the dashboard console.",
+      "sources": [
+        "https://freemodel.in/docs/getting-started",
+        "https://freemodel.in/docs/free-plan",
+        "https://freemodel.in/blog/free-plan-explained",
+        "https://freemodel.in/"
       ]
     },
     "freepi": {

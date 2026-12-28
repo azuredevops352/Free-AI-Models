@@ -61,6 +61,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://freeaimodels.dpdns.org/providers/freemodel.in.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://freeaimodels.dpdns.org/providers/kilocode.html</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
@@ -127,6 +133,30 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://freeaimodels.dpdns.org/models/claude-haiku-5.5.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://freeaimodels.dpdns.org/models/claude-haiku-5.5-high.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://freeaimodels.dpdns.org/models/claude-haiku-5.5-low.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://freeaimodels.dpdns.org/models/claude-haiku-5.5-medium.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://freeaimodels.dpdns.org/models/deepseek-deepseek-v4-1-flash-1214-free.html</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
@@ -164,6 +194,12 @@
   </url>
   <url>
     <loc>https://freeaimodels.dpdns.org/models/deepseek-v4-flash-free.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://freeaimodels.dpdns.org/models/deepseek-v4.1-flash-1017.html</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -223,7 +259,25 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://freeaimodels.dpdns.org/models/glm-5.3-flash.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://freeaimodels.dpdns.org/models/google-gemma4-26b-free.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://freeaimodels.dpdns.org/models/gpt-6-luna.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://freeaimodels.dpdns.org/models/gpt-6.2-astra.html</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
