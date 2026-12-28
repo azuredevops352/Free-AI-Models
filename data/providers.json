@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T15:28:10Z",
+  "updated_at": "2026-12-28T18:11:27Z",
   "providers": {
     "Gonaka-Broker": {
       "display_name": "Gonka Broker",
@@ -360,6 +360,27 @@
         "https://cli.devin.ai"
       ]
     },
+    "dl.new": {
+      "display_name": "dl.new",
+      "website": "https://dl.new",
+      "base_url": "https://api.dl.new/v1",
+      "signup_url": "https://dl.new/keys",
+      "docs_url": "https://dl.new/docs",
+      "api_key_required": "yes",
+      "account_required": "yes",
+      "card_required": "no",
+      "openai_compatible": "yes",
+      "free_limits": "Free account: 10M DeepSeek V4.1 Flash tokens per week with a GitHub sign-in, no card required. Paid plans from $3/mo.",
+      "rate_limit": "unknown",
+      "daily_limit": "unknown",
+      "last_checked": "2026-12-28",
+      "notes": "OpenAI-compatible API at https://api.dl.new/v1 (Anthropic-compatible at https://api.dl.new/anthropic). Create an API key at dl.new/keys; the free tier uses GitHub sign-in. The weekly allowance resets Monday 00:00 UTC.",
+      "sources": [
+        "https://dl.new/free",
+        "https://dl.new/pricing",
+        "https://dl.new/docs"
+      ]
+    },
     "duckduckgo-web": {
       "display_name": "DuckDuckGo (Duck.ai)",
       "website": "https://duck.ai",
@@ -541,6 +562,28 @@
       "notes": "AI coding CLI, not an inference API provider; bring your own provider key (Anthropic, OpenAI, Ollama).",
       "sources": [
         "https://helix-mind.ai/en"
+      ]
+    },
+    "inferway.ai": {
+      "display_name": "Inferway",
+      "website": "https://inferway.ai",
+      "base_url": "https://api.inferway.ai/v1",
+      "signup_url": "https://inferway.ai",
+      "docs_url": "https://inferway.ai/docs",
+      "api_key_required": "yes",
+      "account_required": "yes",
+      "card_required": "no",
+      "openai_compatible": "yes",
+      "free_limits": "Daily free allowance for `qwen/qwen4-35b-a3b-uncensored` and `inferway/qwen3.8-27b-uncensored` (works with no spendable balance); other models require wallet credit. Free requests support up to 500,000 input tokens and 65,536 output tokens; top up for the full 1M context. One account per person per day on the free allowance.",
+      "rate_limit": "unknown",
+      "daily_limit": "unknown",
+      "last_checked": "2026-12-28",
+      "notes": "OpenAI-compatible and Anthropic-compatible API; create an API key in the Console. Without wallet balance, only models with a daily free allowance respond; paid models return 402 Payment required.",
+      "sources": [
+        "https://inferway.ai/docs",
+        "https://inferway.ai/model/qwen4-35b-a3b-uncensored",
+        "https://inferway.ai/contact/daily-free-allowance-multiple-accounts",
+        "https://inferway.ai"
       ]
     },
     "kilocode": {

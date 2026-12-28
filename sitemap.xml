@@ -55,6 +55,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://freeaimodels.dpdns.org/providers/dl.new.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://freeaimodels.dpdns.org/providers/fastrouter.html</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
@@ -68,6 +74,12 @@
   </url>
   <url>
     <loc>https://freeaimodels.dpdns.org/providers/freemodel.in.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://freeaimodels.dpdns.org/providers/inferway.ai.html</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -217,6 +229,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://freeaimodels.dpdns.org/models/deepseek-deepseek-v4.1-flash-1214.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://freeaimodels.dpdns.org/models/deepseek-deepseek-v4.1-flash-free-high.html</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
@@ -338,6 +356,12 @@
   </url>
   <url>
     <loc>https://freeaimodels.dpdns.org/models/grok-4.7.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://freeaimodels.dpdns.org/models/inferway-qwen3.8-27b-uncensored.html</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -488,6 +512,12 @@
   </url>
   <url>
     <loc>https://freeaimodels.dpdns.org/models/qwen-qwen3.5-4b-free-none.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://freeaimodels.dpdns.org/models/qwen-qwen4-35b-a3b-uncensored.html</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>

@@ -1,15 +1,17 @@
 window.MODELS_DATA = {
-  "generated_at": "2026-12-28T15:28:16Z",
+  "generated_at": "2026-12-28T18:10:38Z",
   "source": "Free AI Models",
-  "total_fetched": 21206,
-  "count": 70,
+  "total_fetched": 24208,
+  "count": 73,
   "providers": [
     "bazaarlink.ai",
     "cloudcode-one",
     "combo",
+    "dl.new",
     "fastrouter",
     "freeai.com",
     "freemodel.in",
+    "inferway.ai",
     "kilocode",
     "mixlayer",
     "naga-ac",
@@ -76,6 +78,20 @@ window.MODELS_DATA = {
       "max_output_tokens": null,
       "slug": "deepseek4.1",
       "provider_slug": "combo"
+    },
+    {
+      "provider": "dl.new",
+      "model_id": "deepseek/deepseek-v4.1-flash-1214",
+      "reasoning": true,
+      "tool_calling": true,
+      "vision": true,
+      "thinking": false,
+      "context_length": 1048576,
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 65536,
+      "slug": "deepseek-deepseek-v4.1-flash-1214",
+      "provider_slug": "dl.new",
+      "provider_url": "https://dl.new"
     },
     {
       "provider": "fastrouter",
@@ -398,6 +414,34 @@ window.MODELS_DATA = {
       "slug": "no-think-claude-haiku-5.5",
       "provider_slug": "freemodel.in",
       "provider_url": "https://freemodel.in"
+    },
+    {
+      "provider": "inferway.ai",
+      "model_id": "inferway/qwen3.8-27b-uncensored",
+      "reasoning": true,
+      "tool_calling": true,
+      "vision": false,
+      "thinking": false,
+      "context_length": 262144,
+      "max_input_tokens": 262144,
+      "max_output_tokens": null,
+      "slug": "inferway-qwen3.8-27b-uncensored",
+      "provider_slug": "inferway.ai",
+      "provider_url": "https://inferway.ai"
+    },
+    {
+      "provider": "inferway.ai",
+      "model_id": "qwen/qwen4-35b-a3b-uncensored",
+      "reasoning": true,
+      "tool_calling": true,
+      "vision": false,
+      "thinking": false,
+      "context_length": 1048576,
+      "max_input_tokens": 1048576,
+      "max_output_tokens": null,
+      "slug": "qwen-qwen4-35b-a3b-uncensored",
+      "provider_slug": "inferway.ai",
+      "provider_url": "https://inferway.ai"
     },
     {
       "provider": "kilocode",

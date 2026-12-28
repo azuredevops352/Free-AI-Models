@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T15:27:03Z",
+  "updated_at": "2026-12-28T18:11:27Z",
   "providers": {
     "agnes": "https://agnes-ai.com",
     "aihorde": "https://aihorde.net",
@@ -16,6 +16,7 @@
     "dash.anyapi.ai": "https://anyapi.ai",
     "deepinfra": "https://deepinfra.com",
     "devin-cli-agentic": "https://devin.ai/cli",
+    "dl.new": "https://dl.new",
     "duckduckgo-web": "https://duck.ai",
     "electronhub": "https://electronhub.ai",
     "fastrouter": "https://fastrouter.ai",
@@ -25,6 +26,7 @@
     "freepi": "https://freepi.ai",
     "Gonaka-Broker": "https://gonka.broker",
     "helixmind": "https://helix-mind.ai",
+    "inferway.ai": "https://inferway.ai",
     "kilocode": "https://kilocode.ai",
     "lebrel": "https://lebrel.ai",
     "llmgateway": "https://llmgateway.io",

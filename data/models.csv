@@ -3,6 +3,7 @@ bazaarlink.ai,auto:free,True,True,False,False,128000,,
 bazaarlink.ai,deepseek-flash-free,True,True,False,False,1048576,1048576,
 cloudcode-one,qwen3.8-flash-free,True,True,False,False,,,
 combo,deepseek4.1,True,True,False,False,1048576,1048576,
+dl.new,deepseek/deepseek-v4.1-flash-1214,True,True,True,False,1048576,1048576,65536
 fastrouter,google/gemma4-26b:free,True,True,True,False,262144,262144,32768
 fastrouter,nvidia/nemotron-3-super:free,True,True,False,False,262144,262144,32768
 fastrouter,openai/gpt-oss-120b:free,True,True,False,False,131072,131072,32768
@@ -26,6 +27,8 @@ freemodel.in,gpt-6-luna,True,True,True,True,1000000,1000000,128000
 freemodel.in,gpt-6.2-astra,True,True,True,True,1050000,1050000,128000
 freemodel.in,grok-4.7,True,True,True,False,128000,,
 freemodel.in,no-think/claude-haiku-5.5,True,True,True,False,1000000,1000000,128000
+inferway.ai,inferway/qwen3.8-27b-uncensored,True,True,False,False,262144,262144,
+inferway.ai,qwen/qwen4-35b-a3b-uncensored,True,True,False,False,1048576,1048576,
 kilocode,openrouter/free,True,True,False,False,,,
 mixlayer,qwen/qwen3.5-4b-free,True,True,True,False,262144,262144,262144
 mixlayer,qwen/qwen3.5-4b-free-medium,True,True,True,False,262144,,262144
