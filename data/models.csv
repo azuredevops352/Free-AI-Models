@@ -12,10 +12,13 @@ freemodel.in,claude-haiku-5.5,True,True,True,True,1000000,1000000,128000
 freemodel.in,claude-haiku-5.5-high,True,True,True,True,1000000,1000000,128000
 freemodel.in,claude-haiku-5.5-low,True,True,True,True,1000000,1000000,128000
 freemodel.in,claude-haiku-5.5-medium,True,True,True,True,1000000,1000000,128000
+freemodel.in,claude-haiku-5.5-xhigh,True,True,True,True,1000000,1000000,128000
 freemodel.in,deepseek-v4.1-flash-1017,True,True,True,False,1000000,1000000,
 freemodel.in,glm-5.3-flash,True,True,True,True,1000000,1000000,131072
 freemodel.in,gpt-6-luna,True,True,True,True,1000000,1000000,128000
 freemodel.in,gpt-6.2-astra,True,True,True,True,1050000,1050000,128000
+freemodel.in,grok-4.7,True,True,True,False,128000,,
+freemodel.in,no-think/claude-haiku-5.5,True,True,True,False,1000000,1000000,128000
 kilocode,openrouter/free,True,True,False,False,,,
 mixlayer,qwen/qwen3.5-4b-free,True,True,True,False,262144,262144,262144
 mixlayer,qwen/qwen3.5-4b-free-medium,True,True,True,False,262144,,262144

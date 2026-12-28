@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T14:01:44Z",
+  "updated_at": "2026-12-28T14:06:30Z",
   "entries": [
     {
       "date": "2026-12-27T06:30:07Z",
@@ -68659,6 +68659,36 @@
         "unorouter",
         "zerolimitai"
       ]
+    },
+    {
+      "date": "2026-12-28T14:06:30Z",
+      "initial": false,
+      "models_count": 57,
+      "listings_count": 63,
+      "providers_count": 15,
+      "added_models": [
+        "claude-haiku-5.5-xhigh",
+        "grok-4.7",
+        "no-think/claude-haiku-5.5"
+      ],
+      "removed_models": [],
+      "added_listings": [
+        {
+          "provider": "freemodel.in",
+          "model_id": "claude-haiku-5.5-xhigh"
+        },
+        {
+          "provider": "freemodel.in",
+          "model_id": "grok-4.7"
+        },
+        {
+          "provider": "freemodel.in",
+          "model_id": "no-think/claude-haiku-5.5"
+        }
+      ],
+      "removed_listings": [],
+      "added_providers": [],
+      "removed_providers": []
     }
   ]
 }

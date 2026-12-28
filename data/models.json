@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-28T14:01:44Z",
+  "generated_at": "2026-12-28T14:06:30Z",
   "source": "Free AI Models",
-  "total_fetched": 21214,
-  "count": 60,
+  "total_fetched": 21207,
+  "count": 63,
   "providers": [
     "bazaarlink.ai",
     "cloudcode-one",
@@ -204,6 +204,20 @@
     },
     {
       "provider": "freemodel.in",
+      "model_id": "claude-haiku-5.5-xhigh",
+      "reasoning": true,
+      "tool_calling": true,
+      "vision": true,
+      "thinking": true,
+      "context_length": 1000000,
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 128000,
+      "slug": "claude-haiku-5.5-xhigh",
+      "provider_slug": "freemodel.in",
+      "provider_url": "https://freemodel.in"
+    },
+    {
+      "provider": "freemodel.in",
       "model_id": "deepseek-v4.1-flash-1017",
       "reasoning": true,
       "tool_calling": true,
@@ -255,6 +269,34 @@
       "max_input_tokens": 1050000,
       "max_output_tokens": 128000,
       "slug": "gpt-6.2-astra",
+      "provider_slug": "freemodel.in",
+      "provider_url": "https://freemodel.in"
+    },
+    {
+      "provider": "freemodel.in",
+      "model_id": "grok-4.7",
+      "reasoning": true,
+      "tool_calling": true,
+      "vision": true,
+      "thinking": false,
+      "context_length": 128000,
+      "max_input_tokens": null,
+      "max_output_tokens": null,
+      "slug": "grok-4.7",
+      "provider_slug": "freemodel.in",
+      "provider_url": "https://freemodel.in"
+    },
+    {
+      "provider": "freemodel.in",
+      "model_id": "no-think/claude-haiku-5.5",
+      "reasoning": true,
+      "tool_calling": true,
+      "vision": true,
+      "thinking": false,
+      "context_length": 1000000,
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 128000,
+      "slug": "no-think-claude-haiku-5.5",
       "provider_slug": "freemodel.in",
       "provider_url": "https://freemodel.in"
     },

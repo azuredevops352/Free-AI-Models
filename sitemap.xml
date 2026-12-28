@@ -157,6 +157,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://freeaimodels.dpdns.org/models/claude-haiku-5.5-xhigh.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://freeaimodels.dpdns.org/models/deepseek-deepseek-v4-1-flash-1214-free.html</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
@@ -283,7 +289,19 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://freeaimodels.dpdns.org/models/grok-4.7.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://freeaimodels.dpdns.org/models/liquid-lfm-3-1.7b-free.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://freeaimodels.dpdns.org/models/no-think-claude-haiku-5.5.html</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
