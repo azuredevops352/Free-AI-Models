@@ -8,6 +8,13 @@ fastrouter,nvidia/nemotron-3-super:free,True,True,False,False,262144,262144,3276
 fastrouter,openai/gpt-oss-120b:free,True,True,False,False,131072,131072,32768
 fastrouter,openai/gpt-oss-20b:free,True,True,False,False,131072,131072,32768
 fastrouter,sarvam/sarvam-105b:free,True,True,False,False,128000,128000,128000
+freeai.com,auto/chat:free,True,True,False,False,128000,128000,
+freeai.com,auto/coding:free,True,True,False,False,128000,128000,
+freeai.com,auto/reasoning:free,True,True,False,False,128000,128000,
+freeai.com,cheaperinference/beam-contributor,True,True,False,False,1048576,1048576,131072
+freeai.com,cheaperinference/flint-v1.1,True,True,False,False,262144,262144,262144
+freeai.com,cheaperinference/glyph-cluster,True,True,False,False,256000,256000,256000
+freeai.com,cheaperinference/nemotron-3.5-lightning-free,True,True,False,False,1000000,1000000,65000
 freemodel.in,claude-haiku-5.5,True,True,True,True,1000000,1000000,128000
 freemodel.in,claude-haiku-5.5-high,True,True,True,True,1000000,1000000,128000
 freemodel.in,claude-haiku-5.5-low,True,True,True,True,1000000,1000000,128000

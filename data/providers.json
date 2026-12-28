@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T14:01:32Z",
+  "updated_at": "2026-12-28T15:28:10Z",
   "providers": {
     "Gonaka-Broker": {
       "display_name": "Gonka Broker",
@@ -436,6 +436,29 @@
       "sources": [
         "https://docs.fastrouter.ai/explore-features/free-model-router.md",
         "https://docs.fastrouter.ai/readme.md"
+      ]
+    },
+    "freeai.com": {
+      "display_name": "FreeAI",
+      "website": "https://www.freeai.com",
+      "base_url": "https://www.freeai.com/api/v1",
+      "signup_url": "https://www.freeai.com",
+      "docs_url": "https://www.freeai.com/docs",
+      "api_key_required": "yes",
+      "account_required": "yes",
+      "card_required": "no",
+      "openai_compatible": "yes",
+      "free_limits": "Free API tokens call the free models (`auto/coding:free`, `auto/chat:free`, `auto/reasoning:free` and other models marked free in `GET /api/v1/models`). No credit card required. API tokens share a limit of 100 chat requests per minute with no daily cap.",
+      "rate_limit": "100 chat requests/minute shared across API tokens",
+      "daily_limit": "no daily cap stated",
+      "last_checked": "2026-12-28",
+      "notes": "Create a free API token in Settings -> API. OpenAI-compatible Chat Completions API at https://www.freeai.com/api/v1; also offers a free coding agent with a cloud sandbox. Its `cheaperinference/*` models are served under the same free provider.",
+      "sources": [
+        "https://www.freeai.com/docs",
+        "https://www.freeai.com/docs/quickstart",
+        "https://www.freeai.com/docs/errors",
+        "https://www.freeai.com/free-coding-api",
+        "https://www.freeai.com/free-ai-api-limits"
       ]
     },
     "freeaiapikey": {

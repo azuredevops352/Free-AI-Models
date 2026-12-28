@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T14:01:15Z",
+  "updated_at": "2026-12-28T15:27:03Z",
   "providers": {
     "agnes": "https://agnes-ai.com",
     "aihorde": "https://aihorde.net",
@@ -19,6 +19,7 @@
     "duckduckgo-web": "https://duck.ai",
     "electronhub": "https://electronhub.ai",
     "fastrouter": "https://fastrouter.ai",
+    "freeai.com": "https://www.freeai.com",
     "freeaiapikey": "https://freeaiapikey.com",
     "freemodel.in": "https://freemodel.in",
     "freepi": "https://freepi.ai",
