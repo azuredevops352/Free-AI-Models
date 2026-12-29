@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T18:11:27Z",
+  "updated_at": "2026-12-29T06:30:04Z",
   "providers": {
     "Gonaka-Broker": {
       "display_name": "Gonka Broker",
@@ -562,6 +562,28 @@
       "notes": "AI coding CLI, not an inference API provider; bring your own provider key (Anthropic, OpenAI, Ollama).",
       "sources": [
         "https://helix-mind.ai/en"
+      ]
+    },
+    "inferaft": {
+      "display_name": "Inferaft",
+      "website": "https://inferaft.com",
+      "base_url": "https://inferaft.com/v1",
+      "signup_url": "https://inferaft.com/dashboard/keys",
+      "docs_url": "https://inferaft.com/docs",
+      "api_key_required": "yes",
+      "account_required": "yes",
+      "card_required": "no",
+      "openai_compatible": "yes",
+      "free_limits": "Sign in with Google for up to 10M DeepSeek V4.1 Flash tokens a day through Jan 8 (UTC), with up to 4M in any 5 hours; limited to the first 25,000 workspaces, subject to capacity. Standard limits resume Jan 9 (UTC). Other models require a plan or credits and return 402 without one.",
+      "rate_limit": "Up to 1,200 requests can start per minute per workspace; concurrent text requests: 2 on free daily tokens (3 Lite, 5 Pro, 10 Credits/Max/Ultra, 25 Scale). Requests may wait up to 120 seconds when a model is busy.",
+      "daily_limit": "10M DeepSeek V4.1 Flash tokens per day on free daily tokens (up to 4M in any 5 hours), through Jan 8 (UTC).",
+      "last_checked": "2026-12-29",
+      "notes": "OpenAI-compatible API at https://inferaft.com/v1 (Anthropic Messages at https://inferaft.com and stateless Responses at /v1/responses, with `store: false`). Create a key at inferaft.com/dashboard/keys. Reasoning is off by default. Without a plan, only `deepseek-v4.1-flash` is free; every other text model returns 402 `subscription_required`. On 2026-12-29 the free model did not complete the site's 20s OK check (responses were slow under load).",
+      "sources": [
+        "https://inferaft.com/docs",
+        "https://inferaft.com/docs/agents/opencode",
+        "https://inferaft.com/pricing",
+        "https://inferaft.com"
       ]
     },
     "inferway.ai": {

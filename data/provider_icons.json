@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "icons": {
     "bazaarlink.ai": "assets/provider-icons/bazaarlink.ai.png",
     "cloudcode-one": "assets/provider-icons/cloudcode-one.jpg",
@@ -17,6 +17,7 @@
     "freemodel.in": "assets/provider-icons/freemodel.in.png",
     "freeai.com": "assets/provider-icons/freeai.com.svg",
     "dl.new": "assets/provider-icons/dl.new.png",
-    "inferway.ai": "assets/provider-icons/inferway.ai.png"
+    "inferway.ai": "assets/provider-icons/inferway.ai.png",
+    "inferaft": "assets/provider-icons/inferaft.svg"
   }
 }
