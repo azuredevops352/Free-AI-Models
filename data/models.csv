@@ -65,6 +65,8 @@ requesty,nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-high,True,True,False,Fals
 routeway,gemma-4-26b-a4b-it-chimerax:free,True,True,True,False,62000,62000,
 routeway,gemma-4-26b-a4b-it-darksoul:free,True,True,True,False,62000,62000,
 routeway,gemma-4-26b-a4b-it-musica:free,True,True,True,False,62000,62000,
+std.ai,st/MiniMaxAI/MiniMax-M2.7:FREE,True,True,False,False,128000,,
+std.ai,st/zai-org/GLM-5.3-Flash:FREE,True,True,True,False,128000,,
 tokenharbor,deepseek-v4-flash:free,True,True,False,True,1000000,1000000,384000
 tokenharbor,deepseek-v4.1-flash:free,True,True,False,False,,,
 tokenharbor,deepseek-v4.1-flash:free-high,True,True,False,False,,,

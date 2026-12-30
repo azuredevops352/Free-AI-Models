@@ -1,8 +1,8 @@
 window.MODELS_DATA = {
-  "generated_at": "2026-12-29T06:25:35Z",
+  "generated_at": "2026-12-30T06:47:07Z",
   "source": "Free AI Models",
-  "total_fetched": 24354,
-  "count": 73,
+  "total_fetched": 24403,
+  "count": 75,
   "providers": [
     "bazaarlink.ai",
     "cloudcode-one",
@@ -20,6 +20,7 @@ window.MODELS_DATA = {
     "openrouter",
     "requesty",
     "routeway",
+    "std.ai",
     "tokenharbor",
     "wowrouter"
   ],
@@ -946,6 +947,34 @@ window.MODELS_DATA = {
       "slug": "gemma-4-26b-a4b-it-musica-free",
       "provider_slug": "routeway",
       "provider_url": "https://routeway.ai"
+    },
+    {
+      "provider": "std.ai",
+      "model_id": "st/MiniMaxAI/MiniMax-M2.7:FREE",
+      "reasoning": true,
+      "tool_calling": true,
+      "vision": false,
+      "thinking": false,
+      "context_length": 128000,
+      "max_input_tokens": null,
+      "max_output_tokens": null,
+      "slug": "st-minimaxai-minimax-m2.7-free",
+      "provider_slug": "std.ai",
+      "provider_url": "https://std.ai.id"
+    },
+    {
+      "provider": "std.ai",
+      "model_id": "st/zai-org/GLM-5.3-Flash:FREE",
+      "reasoning": true,
+      "tool_calling": true,
+      "vision": true,
+      "thinking": false,
+      "context_length": 128000,
+      "max_input_tokens": null,
+      "max_output_tokens": null,
+      "slug": "st-zai-org-glm-5.3-flash-free",
+      "provider_slug": "std.ai",
+      "provider_url": "https://std.ai.id"
     },
     {
       "provider": "tokenharbor",

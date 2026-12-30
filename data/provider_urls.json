@@ -1,6 +1,7 @@
 {
-  "updated_at": "2026-12-29T06:30:04Z",
+  "updated_at": "2026-12-30T06:45:57Z",
   "providers": {
+    "100milionseek.top": "https://100milionseek.top",
     "agnes": "https://agnes-ai.com",
     "aihorde": "https://aihorde.net",
     "api-airforce": "https://api.airforce",
@@ -13,6 +14,7 @@
     "cohere": "https://cohere.com",
     "comfyui": "https://comfy.org",
     "console.groq": "https://console.groq.com",
+    "crazyrouter": "https://crazyrouter.com",
     "dash.anyapi.ai": "https://anyapi.ai",
     "deepinfra": "https://deepinfra.com",
     "devin-cli-agentic": "https://devin.ai/cli",
@@ -49,9 +51,12 @@
     "routeway": "https://routeway.ai",
     "sandbase": "https://sandbase.ai",
     "siliconflow": "https://siliconflow.com",
+    "std.ai": "https://std.ai.id",
+    "teamorouter": "https://teamorouter.com",
     "tokenharbor": "https://tokenharbor.ai",
     "tokenrouter": "https://www.tokenrouter.com",
     "unorouter": "https://unorouter.com",
+    "vercel.com": "https://vercel.com",
     "wowrouter": "https://wowrouter.org",
     "zerolimitai": "https://zerolimitai.com"
   },
