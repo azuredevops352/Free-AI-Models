@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T05:57:11Z",
+  "updated_at": "2026-12-31T17:44:10Z",
   "providers": {
     "100milionseek.top": "https://100milionseek.top",
     "agnes": "https://agnes-ai.com",
@@ -32,6 +32,7 @@
     "inferway.ai": "https://inferway.ai",
     "kilocode": "https://kilocode.ai",
     "lebrel": "https://lebrel.ai",
+    "literouter": "https://literouter.com",
     "llmgateway": "https://llmgateway.io",
     "meganova-ai": "https://meganova.ai",
     "minimax-code": "https://code.minimax.io",

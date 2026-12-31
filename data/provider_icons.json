@@ -19,6 +19,7 @@
     "dl.new": "assets/provider-icons/dl.new.png",
     "inferway.ai": "assets/provider-icons/inferway.ai.png",
     "inferaft": "assets/provider-icons/inferaft.svg",
-    "std.ai": "assets/provider-icons/std.ai.png"
+    "std.ai": "assets/provider-icons/std.ai.png",
+    "literouter": "assets/provider-icons/literouter.png"
   }
 }

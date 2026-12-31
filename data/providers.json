@@ -1305,6 +1305,26 @@
         "https://rapidrouter.ai/docs",
         "https://rapidrouter.ai/docs/free-tier"
       ]
+    },
+    "literouter": {
+      "display_name": "LiteRouter",
+      "website": "https://literouter.com",
+      "base_url": "https://api.literouter.com/v1",
+      "signup_url": "https://literouter.com/register_form.php",
+      "docs_url": "https://docs.literouter.com",
+      "api_key_required": "yes",
+      "account_required": "yes",
+      "card_required": "no",
+      "openai_compatible": "yes",
+      "free_limits": "65 of its 420 models are free; each free request is limited to 15,000 input tokens (longer prompts are summarized automatically). Free models are intended for interactive personal use.",
+      "rate_limit": "Basic (free) plan: 1 concurrent free-model request with a 7-second cooldown; 50 daily premium credits for non-free models.",
+      "daily_limit": "Basic plan: unlimited daily requests for some free models; 50 daily premium credits (about $0.01/day).",
+      "last_checked": "2026-12-31",
+      "notes": "OpenAI-compatible gateway: use base URL `https://api.literouter.com/v1` and an API key from the dashboard API keys page. No credit card is required to sign up. The provider's terms restrict scripted workloads to pay-as-you-go models.",
+      "sources": [
+        "https://literouter.com",
+        "https://docs.literouter.com"
+      ]
     }
   }
 }

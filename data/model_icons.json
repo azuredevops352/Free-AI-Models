@@ -3,6 +3,14 @@
   "default": "assets/icons/generic.svg",
   "rules": [
     {
+      "match": "magistral",
+      "icon": "assets/icons/mistral.svg"
+    },
+    {
+      "match": "ministral",
+      "icon": "assets/icons/mistral.svg"
+    },
+    {
       "match": "deepseek",
       "icon": "assets/icons/deepseek.svg"
     },
