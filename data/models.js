@@ -1,7 +1,7 @@
 window.MODELS_DATA = {
-  "generated_at": "2026-12-30T06:47:07Z",
+  "generated_at": "2026-12-31T05:57:39Z",
   "source": "Free AI Models",
-  "total_fetched": 24403,
+  "total_fetched": 25672,
   "count": 75,
   "providers": [
     "bazaarlink.ai",
@@ -421,7 +421,7 @@ window.MODELS_DATA = {
       "model_id": "inferway/qwen3.8-27b-uncensored",
       "reasoning": true,
       "tool_calling": true,
-      "vision": false,
+      "vision": true,
       "thinking": false,
       "context_length": 262144,
       "max_input_tokens": 262144,
@@ -435,7 +435,7 @@ window.MODELS_DATA = {
       "model_id": "qwen/qwen4-35b-a3b-uncensored",
       "reasoning": true,
       "tool_calling": true,
-      "vision": false,
+      "vision": true,
       "thinking": false,
       "context_length": 1048576,
       "max_input_tokens": 1048576,

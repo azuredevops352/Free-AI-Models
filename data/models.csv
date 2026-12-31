@@ -27,8 +27,8 @@ freemodel.in,gpt-6-luna,True,True,True,True,1000000,1000000,128000
 freemodel.in,gpt-6.2-astra,True,True,True,True,1050000,1050000,128000
 freemodel.in,grok-4.7,True,True,True,False,128000,,
 freemodel.in,no-think/claude-haiku-5.5,True,True,True,False,1000000,1000000,128000
-inferway.ai,inferway/qwen3.8-27b-uncensored,True,True,False,False,262144,262144,
-inferway.ai,qwen/qwen4-35b-a3b-uncensored,True,True,False,False,1048576,1048576,
+inferway.ai,inferway/qwen3.8-27b-uncensored,True,True,True,False,262144,262144,
+inferway.ai,qwen/qwen4-35b-a3b-uncensored,True,True,True,False,1048576,1048576,
 kilocode,openrouter/free,True,True,False,False,,,
 mixlayer,qwen/qwen3.5-4b-free,True,True,True,False,262144,262144,262144
 mixlayer,qwen/qwen3.5-4b-free-medium,True,True,True,False,262144,,262144
