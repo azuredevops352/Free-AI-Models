@@ -1,7 +1,7 @@
 window.MODELS_DATA = {
-  "generated_at": "2026-12-31T17:53:49Z",
+  "generated_at": "2026-12-31T18:11:22Z",
   "source": "Free AI Models",
-  "total_fetched": 28993,
+  "total_fetched": 29023,
   "count": 94,
   "providers": [
     "bazaarlink.ai",

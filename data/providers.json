@@ -1325,6 +1325,27 @@
         "https://literouter.com",
         "https://docs.literouter.com"
       ]
+    },
+    "unlid.ai": {
+      "display_name": "Unlid.ai",
+      "website": "https://unlid.ai",
+      "base_url": "https://api.unlid.ai/v1",
+      "signup_url": "https://unlid.ai/signup",
+      "docs_url": "https://unlid.ai/docs.md",
+      "api_key_required": "yes",
+      "account_required": "yes",
+      "card_required": "no",
+      "openai_compatible": "yes",
+      "free_limits": "One free model (`deepseek-v4.1-flash-abliterated:free`) with 15 free requests per day; no card needed. The free tier has a 16,384-token context window.",
+      "rate_limit": "unknown",
+      "daily_limit": "15 free requests per day on the free model.",
+      "last_checked": "2026-12-31",
+      "notes": "OpenAI-compatible pay-per-token gateway for uncensored open-weight models at `https://api.unlid.ai/v1`; prepaid USD balance, no subscription or platform fee. The free model's 16,384-token context window is smaller than the opencode test prompt (about 38K tokens), so it fails the 20s OK test even though a small direct request replies OK.",
+      "sources": [
+        "https://unlid.ai",
+        "https://unlid.ai/docs.md",
+        "https://unlid.ai/signup"
+      ]
     }
   }
 }
