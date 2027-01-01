@@ -659,13 +659,16 @@
     meta.content = ads.client;
     document.head.appendChild(meta);
 
-    const script = document.createElement("script");
-    script.async = true;
-    script.src =
-      "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=" +
-      encodeURIComponent(ads.client);
-    script.crossOrigin = "anonymous";
-    document.head.appendChild(script);
+    // The loader tag is already in the static <head>; only inject it if absent.
+    if (!document.querySelector('script[src*="adsbygoogle.js"]')) {
+      const script = document.createElement("script");
+      script.async = true;
+      script.src =
+        "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=" +
+        encodeURIComponent(ads.client);
+      script.crossOrigin = "anonymous";
+      document.head.appendChild(script);
+    }
 
     document.querySelectorAll("[data-ad-region]").forEach((region) => {
       const key = region.getAttribute("data-ad-region");

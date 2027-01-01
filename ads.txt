@@ -1,2 +1,1 @@
-# Replace pub-XXXXXXXXXXXXXXXX with your AdSense publisher ID (digits only, no "ca-" prefix).
-google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+google.com, pub-8072533501244078, DIRECT, f08c47fec0942fa0
