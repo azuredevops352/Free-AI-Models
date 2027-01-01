@@ -6,9 +6,9 @@ window.SITE_CONFIG = {
   githubUrl: "",
 
   // Google AdSense.
-  // The AdSense loader tag is included in the <head> of every page.
-  // Optional: create responsive display ad units and paste their slot IDs
-  // below to render in-page ad regions.
+  // The loader tag is in the <head> and Ad unit 1 (slot 1458983790) is
+  // placed statically on every page. The slots below are optional dynamic
+  // regions rendered by app.js; leave zeros to disable them.
   adsense: {
     enabled: true,
     client: "ca-pub-8072533501244078",

@@ -671,6 +671,7 @@
     }
 
     document.querySelectorAll("[data-ad-region]").forEach((region) => {
+      if (region.querySelector(".adsbygoogle")) return;
       const key = region.getAttribute("data-ad-region");
       const slot = String((ads.slots && ads.slots[key]) || "");
       if (!slot || /^0+$/.test(slot)) return;
