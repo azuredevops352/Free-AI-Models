@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-31T18:11:22Z",
+  "generated_at": "2027-01-01T06:32:06Z",
   "source": "Free AI Models",
-  "total_fetched": 29023,
-  "count": 94,
+  "total_fetched": 29286,
+  "count": 92,
   "providers": [
     "bazaarlink.ai",
     "cloudcode-one",
@@ -461,20 +461,6 @@
     },
     {
       "provider": "literouter",
-      "model_id": "deepseek-v4-flash-0731-thinking:free",
-      "reasoning": true,
-      "tool_calling": true,
-      "vision": false,
-      "thinking": true,
-      "context_length": 1048576,
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 384000,
-      "slug": "deepseek-v4-flash-0731-thinking-free",
-      "provider_slug": "literouter",
-      "provider_url": "https://literouter.com"
-    },
-    {
-      "provider": "literouter",
       "model_id": "deepseek-v4-pro-0813:free",
       "reasoning": true,
       "tool_calling": true,
@@ -512,20 +498,6 @@
       "max_input_tokens": 1048576,
       "max_output_tokens": 393216,
       "slug": "deepseek-v4.1-flash-1214-thinking-free",
-      "provider_slug": "literouter",
-      "provider_url": "https://literouter.com"
-    },
-    {
-      "provider": "literouter",
-      "model_id": "deepseek-v4.1-flash-1214-unrestricted:free",
-      "reasoning": true,
-      "tool_calling": true,
-      "vision": true,
-      "thinking": false,
-      "context_length": null,
-      "max_input_tokens": null,
-      "max_output_tokens": null,
-      "slug": "deepseek-v4.1-flash-1214-unrestricted-free",
       "provider_slug": "literouter",
       "provider_url": "https://literouter.com"
     },
@@ -608,7 +580,7 @@
       "thinking": false,
       "context_length": 131072,
       "max_input_tokens": 131072,
-      "max_output_tokens": 65536,
+      "max_output_tokens": 117964,
       "slug": "gpt-oss-safeguard-20b-free",
       "provider_slug": "literouter",
       "provider_url": "https://literouter.com"
