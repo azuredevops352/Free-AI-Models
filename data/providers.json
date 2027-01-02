@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T06:50:00Z",
+  "updated_at": "2027-01-02T15:55:00Z",
   "providers": {
     "Gonaka-Broker": {
       "display_name": "Gonka Broker",
@@ -1387,6 +1387,29 @@
       "sources": [
         "https://dreamprompting.com/about",
         "https://dreamprompting.com/api-docs"
+      ]
+    },
+    "crowllm": {
+      "display_name": "CrowLLM",
+      "website": "https://crowllm.com",
+      "base_url": "https://crowllm.com/v1",
+      "signup_url": "https://crowllm.com/sign-up",
+      "docs_url": "https://crowllm.com/docs",
+      "api_key_required": "yes",
+      "account_required": "yes",
+      "card_required": "no",
+      "openai_compatible": "yes",
+      "free_limits": "A free shelf of models priced at zero stays open indefinitely: no card, no trial timer. The free catalogue lists 11 zero-priced models (e.g. `laguna-xs-2.1:free`, `glm-5.3-flash:free`, `nemotron-3.5-lightning-30b-a3b:free`, `step-5-preview:free`). No numeric daily or monthly token quota is published.",
+      "rate_limit": "Free accounts run with a low per-minute request ceiling and no burst headroom while requests are queued; the exact number is not published. A paid pass lifts the per-minute ceiling.",
+      "daily_limit": "unknown",
+      "last_checked": "2027-01-02",
+      "notes": "OpenAI-compatible gateway at `https://crowllm.com/v1` (also exposes Anthropic Messages at `https://crowllm.com` and Gemini at `https://crowllm.com/v1beta`). Free sign-up with Google, GitHub or Discord; no payment method asked for. Create an API key in the console. The model catalogue is readable without a key at `https://crowllm.com/v1/models`. Paid models bill per token from a wallet.",
+      "sources": [
+        "https://crowllm.com/llms.txt",
+        "https://crowllm.com/pricing",
+        "https://crowllm.com/models",
+        "https://crowllm.com/api/pricing",
+        "https://github.com/mvalentsev/awesome-free-ai-coding/blob/main/providers/crowllm.md"
       ]
     }
   }

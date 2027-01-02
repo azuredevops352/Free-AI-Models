@@ -55,6 +55,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://freeaimodels.dpdns.org/providers/crowllm.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://freeaimodels.dpdns.org/providers/dl.new.html</loc>
     <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
@@ -469,6 +475,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://freeaimodels.dpdns.org/models/inkling-2-mini-free.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://freeaimodels.dpdns.org/models/kimi-k2.6-cheap-free.html</loc>
     <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
@@ -482,6 +494,12 @@
   </url>
   <url>
     <loc>https://freeaimodels.dpdns.org/models/kimi-k3.2-flash-cheap-free.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://freeaimodels.dpdns.org/models/laguna-xs-2.1-free.html</loc>
     <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -512,6 +530,12 @@
   </url>
   <url>
     <loc>https://freeaimodels.dpdns.org/models/ministral-3-14b-instruct-free.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://freeaimodels.dpdns.org/models/nemotron-3.5-lightning-30b-a3b-free.html</loc>
     <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>

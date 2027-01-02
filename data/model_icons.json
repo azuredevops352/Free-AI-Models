@@ -159,6 +159,10 @@
       "icon": "assets/icons/inclusionai.svg"
     },
     {
+      "match": "inkling",
+      "icon": "assets/icons/thinkingmachines.png"
+    },
+    {
       "match": "ling-",
       "icon": "assets/icons/inclusionai.svg"
     },

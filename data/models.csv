@@ -6,6 +6,9 @@ aihubmix,coding-glm-5-free,True,True,False,False,,,
 bazaarlink.ai,auto:free,True,True,False,False,128000,,
 bazaarlink.ai,deepseek-flash-free,True,True,False,False,1048576,1048576,
 combo,deepseek4.1,True,True,False,False,1048576,1048576,
+crowllm,inkling-2-mini:free,True,True,False,False,128000,,
+crowllm,laguna-xs-2.1:free,True,True,False,False,128000,,
+crowllm,nemotron-3.5-lightning-30b-a3b:free,True,True,False,False,128000,,
 dl.new,deepseek/deepseek-v4.1-flash-1214,True,True,True,False,1048576,1048576,65536
 fastrouter,google/gemma4-26b:free,True,True,True,False,262144,262144,32768
 fastrouter,nvidia/nemotron-3-super:free,True,True,False,False,262144,262144,32768

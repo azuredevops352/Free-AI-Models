@@ -23,6 +23,7 @@
     "std.ai": "assets/provider-icons/std.ai.png",
     "tokenharbor": "assets/provider-icons/tokenharbor.png",
     "unlid.ai": "assets/provider-icons/unlid.ai.png",
-    "wowrouter": "assets/provider-icons/wowrouter.png"
+    "wowrouter": "assets/provider-icons/wowrouter.png",
+    "crowllm": "assets/provider-icons/crowllm.svg"
   }
 }

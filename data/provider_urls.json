@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T06:34:46Z",
+  "updated_at": "2027-01-02T15:54:38Z",
   "providers": {
     "100milionseek.top": "https://100milionseek.top",
     "agnes": "https://agnes-ai.com",
@@ -16,6 +16,7 @@
     "comfyui": "https://comfy.org",
     "console.groq": "https://console.groq.com",
     "crazyrouter": "https://crazyrouter.com",
+    "crowllm": "https://crowllm.com",
     "dash.anyapi.ai": "https://anyapi.ai",
     "deepinfra": "https://deepinfra.com",
     "devin-cli-agentic": "https://devin.ai/cli",
