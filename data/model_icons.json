@@ -3,6 +3,10 @@
   "default": "assets/icons/generic.svg",
   "rules": [
     {
+      "match": "agents-a1",
+      "icon": "assets/icons/internscience.webp"
+    },
+    {
       "match": "magistral",
       "icon": "assets/icons/mistral.svg"
     },

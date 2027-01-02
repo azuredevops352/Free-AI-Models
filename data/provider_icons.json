@@ -1,10 +1,18 @@
 {
-  "updated_at": "2026-12-29",
+  "updated_at": "2027-01-02",
   "icons": {
+    "aihubmix": "assets/provider-icons/aihubmix.png",
     "bazaarlink.ai": "assets/provider-icons/bazaarlink.ai.png",
     "cloudcode-one": "assets/provider-icons/cloudcode-one.jpg",
+    "dl.new": "assets/provider-icons/dl.new.png",
+    "dreamprompting": "assets/provider-icons/dreamprompting.png",
     "fastrouter": "assets/provider-icons/fastrouter.png",
+    "freeai.com": "assets/provider-icons/freeai.com.svg",
+    "freemodel.in": "assets/provider-icons/freemodel.in.png",
+    "inferaft": "assets/provider-icons/inferaft.svg",
+    "inferway.ai": "assets/provider-icons/inferway.ai.png",
     "kilocode": "assets/provider-icons/kilocode.png",
+    "literouter": "assets/provider-icons/literouter.png",
     "mixlayer": "assets/provider-icons/mixlayer.png",
     "naga-ac": "assets/provider-icons/naga-ac.png",
     "numes": "assets/provider-icons/numes.png",
@@ -12,15 +20,9 @@
     "openrouter": "assets/provider-icons/openrouter.png",
     "requesty": "assets/provider-icons/requesty.png",
     "routeway": "assets/provider-icons/routeway.png",
-    "tokenharbor": "assets/provider-icons/tokenharbor.png",
-    "wowrouter": "assets/provider-icons/wowrouter.png",
-    "freemodel.in": "assets/provider-icons/freemodel.in.png",
-    "freeai.com": "assets/provider-icons/freeai.com.svg",
-    "dl.new": "assets/provider-icons/dl.new.png",
-    "inferway.ai": "assets/provider-icons/inferway.ai.png",
-    "inferaft": "assets/provider-icons/inferaft.svg",
     "std.ai": "assets/provider-icons/std.ai.png",
-    "literouter": "assets/provider-icons/literouter.png",
-    "unlid.ai": "assets/provider-icons/unlid.ai.png"
+    "tokenharbor": "assets/provider-icons/tokenharbor.png",
+    "unlid.ai": "assets/provider-icons/unlid.ai.png",
+    "wowrouter": "assets/provider-icons/wowrouter.png"
   }
 }

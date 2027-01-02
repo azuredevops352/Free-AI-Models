@@ -1346,6 +1346,48 @@
         "https://unlid.ai/docs.md",
         "https://unlid.ai/signup"
       ]
+    },
+    "aihubmix": {
+      "display_name": "AIHubMix",
+      "website": "https://aihubmix.com",
+      "base_url": "https://aihubmix.com/v1",
+      "signup_url": "https://aihubmix.com/register",
+      "docs_url": "https://docs.aihubmix.com",
+      "api_key_required": "yes",
+      "account_required": "yes",
+      "card_required": "no",
+      "openai_compatible": "yes",
+      "free_limits": "40 free models, each with its own per-minute and daily request cap (typically 100 requests/day and 10 requests/min; some models 50/day and 5/min). Every account starts with 10 trial calls to free models that do not expire; a one-time top-up of at least $1 switches free models to recurring daily quotas reset every day.",
+      "rate_limit": "Per-model limits published on the free models page, e.g. 100 requests/day and 10 requests/min (some models 50/day and 5/min).",
+      "daily_limit": "Free trial accounts: 10 trial calls in total. After any $1+ top-up: per-model daily quotas (typically 100 requests/day).",
+      "last_checked": "2027-01-02",
+      "notes": "OpenAI-compatible gateway at `https://aihubmix.com/v1` (also supports Anthropic Messages and Gemini/Responses wire protocols). Create an API key in the console at `https://console.aihubmix.com/workspaces/default/keys`. No credit card is required to sign up; free models answer all three protocols.",
+      "sources": [
+        "https://aihubmix.com/models/free",
+        "https://docs.aihubmix.com/en/quick-start",
+        "https://aihubmix.com/developers",
+        "https://docs.aihubmix.com/en/blogs/free-ai-models"
+      ]
+    },
+    "dreamprompting": {
+      "display_name": "DreamPrompting",
+      "website": "https://dreamprompting.com",
+      "base_url": "https://dreamprompting.com/api/v1",
+      "signup_url": "https://dreamprompting.com/account",
+      "docs_url": "https://dreamprompting.com/api-docs",
+      "api_key_required": "yes",
+      "account_required": "yes",
+      "card_required": "no",
+      "openai_compatible": "yes",
+      "free_limits": "Free account with no credit card. Each API key gets 500,000 tokens and 5,000 requests on a rolling 24-hour window; usage is shared across all keys of the account.",
+      "rate_limit": "unknown",
+      "daily_limit": "500,000 tokens and 5,000 requests per key on a rolling 24-hour window.",
+      "last_checked": "2027-01-02",
+      "notes": "Free OpenAI-compatible gateway that routes requests across the free tiers of upstream providers with automatic failover. Use base URL `https://dreamprompting.com/api/v1` and `Authorization: Bearer <key>`; `model` can be `auto` (default) or a pinned `provider/model` id. Create a key on the account page at `https://dreamprompting.com/account`.",
+      "sources": [
+        "https://dreamprompting.com/about",
+        "https://dreamprompting.com/api-docs"
+      ]
     }
   }
 }

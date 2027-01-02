@@ -1,11 +1,11 @@
 {
-  "generated_at": "2027-01-01T06:32:06Z",
+  "generated_at": "2027-01-02T06:40:18Z",
   "source": "Free AI Models",
-  "total_fetched": 29286,
-  "count": 92,
+  "total_fetched": 29916,
+  "count": 97,
   "providers": [
+    "aihubmix",
     "bazaarlink.ai",
-    "cloudcode-one",
     "combo",
     "dl.new",
     "fastrouter",
@@ -26,6 +26,62 @@
     "wowrouter"
   ],
   "models": [
+    {
+      "provider": "aihubmix",
+      "model_id": "agents-a1-free",
+      "reasoning": true,
+      "tool_calling": true,
+      "vision": false,
+      "thinking": false,
+      "context_length": null,
+      "max_input_tokens": null,
+      "max_output_tokens": null,
+      "slug": "agents-a1-free",
+      "provider_slug": "aihubmix",
+      "provider_url": "https://aihubmix.com"
+    },
+    {
+      "provider": "aihubmix",
+      "model_id": "coding-glm-4.6-free",
+      "reasoning": true,
+      "tool_calling": true,
+      "vision": false,
+      "thinking": false,
+      "context_length": null,
+      "max_input_tokens": null,
+      "max_output_tokens": null,
+      "slug": "coding-glm-4.6-free",
+      "provider_slug": "aihubmix",
+      "provider_url": "https://aihubmix.com"
+    },
+    {
+      "provider": "aihubmix",
+      "model_id": "coding-glm-4.7-free",
+      "reasoning": true,
+      "tool_calling": true,
+      "vision": false,
+      "thinking": false,
+      "context_length": null,
+      "max_input_tokens": null,
+      "max_output_tokens": null,
+      "slug": "coding-glm-4.7-free",
+      "provider_slug": "aihubmix",
+      "provider_url": "https://aihubmix.com"
+    },
+    {
+      "provider": "aihubmix",
+      "model_id": "coding-glm-5-free",
+      "reasoning": true,
+      "tool_calling": true,
+      "vision": false,
+      "thinking": false,
+      "context_length": null,
+      "max_input_tokens": null,
+      "max_output_tokens": null,
+      "slug": "coding-glm-5-free",
+      "provider_slug": "aihubmix",
+      "provider_url": "https://aihubmix.com"
+    },
     {
       "provider": "bazaarlink.ai",
       "model_id": "auto:free",
@@ -53,20 +109,6 @@
       "slug": "deepseek-flash-free",
       "provider_slug": "bazaarlink.ai",
       "provider_url": "https://bazaarlink.ai"
-    },
-    {
-      "provider": "cloudcode-one",
-      "model_id": "qwen3.8-flash-free",
-      "reasoning": true,
-      "tool_calling": true,
-      "vision": false,
-      "thinking": false,
-      "context_length": null,
-      "max_input_tokens": null,
-      "max_output_tokens": null,
-      "slug": "qwen3.8-flash-free",
-      "provider_slug": "cloudcode-one",
-      "provider_url": "https://cloudcode.one"
     },
     {
       "provider": "combo",
@@ -461,6 +503,20 @@
     },
     {
       "provider": "literouter",
+      "model_id": "deepseek-v4-flash-0731-thinking:free",
+      "reasoning": true,
+      "tool_calling": true,
+      "vision": false,
+      "thinking": true,
+      "context_length": 1048576,
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 384000,
+      "slug": "deepseek-v4-flash-0731-thinking-free",
+      "provider_slug": "literouter",
+      "provider_url": "https://literouter.com"
+    },
+    {
+      "provider": "literouter",
       "model_id": "deepseek-v4-pro-0813:free",
       "reasoning": true,
       "tool_calling": true,
@@ -498,6 +554,20 @@
       "max_input_tokens": 1048576,
       "max_output_tokens": 393216,
       "slug": "deepseek-v4.1-flash-1214-thinking-free",
+      "provider_slug": "literouter",
+      "provider_url": "https://literouter.com"
+    },
+    {
+      "provider": "literouter",
+      "model_id": "deepseek-v4.1-flash-1214-unrestricted:free",
+      "reasoning": true,
+      "tool_calling": true,
+      "vision": true,
+      "thinking": false,
+      "context_length": null,
+      "max_input_tokens": null,
+      "max_output_tokens": null,
+      "slug": "deepseek-v4.1-flash-1214-unrestricted-free",
       "provider_slug": "literouter",
       "provider_url": "https://literouter.com"
     },
@@ -552,7 +622,7 @@
       "thinking": true,
       "context_length": 204800,
       "max_input_tokens": 204800,
-      "max_output_tokens": 65535,
+      "max_output_tokens": 131072,
       "slug": "glm-5.1-cheap-free",
       "provider_slug": "literouter",
       "provider_url": "https://literouter.com"

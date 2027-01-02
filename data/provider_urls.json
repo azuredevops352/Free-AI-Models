@@ -1,9 +1,10 @@
 {
-  "updated_at": "2026-12-31T18:11:15Z",
+  "updated_at": "2027-01-02T06:34:46Z",
   "providers": {
     "100milionseek.top": "https://100milionseek.top",
     "agnes": "https://agnes-ai.com",
     "aihorde": "https://aihorde.net",
+    "aihubmix": "https://aihubmix.com",
     "api-airforce": "https://api.airforce",
     "bazaarlink.ai": "https://bazaarlink.ai",
     "beatapi": "https://beatapi.io",
@@ -19,6 +20,7 @@
     "deepinfra": "https://deepinfra.com",
     "devin-cli-agentic": "https://devin.ai/cli",
     "dl.new": "https://dl.new",
+    "dreamprompting": "https://dreamprompting.com",
     "duckduckgo-web": "https://duck.ai",
     "electronhub": "https://electronhub.ai",
     "fastrouter": "https://fastrouter.ai",
